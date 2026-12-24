@@ -11,6 +11,8 @@ const base = process.env.ASTRO_BASE_PATH ?? '/jk';
 export default defineConfig({
   site: 'https://www.joshka.net',
   base,
+  // Astro 7's default JSX whitespace rules join words across line breaks next to inline elements.
+  compressHTML: true,
 
   vite: {
     plugins: [tailwindcss()],
