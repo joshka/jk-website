@@ -27,6 +27,6 @@
     }
   },
   "devDependencies": {
-    "@shikijs/themes": "^4.2.0"
+    "@shikijs/themes": "4.2.0"
   }
 }
