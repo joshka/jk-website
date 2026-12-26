@@ -19,7 +19,7 @@ pnpm build
 pnpm check:site
 ```
 
-Requires Node 22.12 or newer.
+Requires Node 22.23.4 or newer. CI builds with the current LTS release, Node 26.
 
 ## Manual
 
