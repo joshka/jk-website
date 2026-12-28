@@ -1,7 +1,7 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import { chapters } from '../../lib/manual';
-import { media } from '../../lib/manual-media';
+import { media, recordingsAreCurrent } from '../../lib/manual-media';
 import ManualRecording from '../../components/ManualRecording.astro';
 
 export function getStaticPaths() {
@@ -10,7 +10,10 @@ export function getStaticPaths() {
 const { chapter } = Astro.props;
 const { Content, getHeadings } = chapter.document;
 const headings = getHeadings();
-const recordings = media.scenarios.filter((scenario) => scenario.manual_slugs.includes(chapter.slug));
+// Recordings of an older release would show keys that this chapter no longer teaches.
+const recordings = recordingsAreCurrent
+  ? media.scenarios.filter((scenario) => scenario.manual_slugs.includes(chapter.slug))
+  : [];
 const firstRecording = recordings.find((recording) => recording.id === `manual-${chapter.slug}`) ?? recordings[0];
 const otherRecordings = recordings.filter((recording) => recording !== firstRecording);
 ---

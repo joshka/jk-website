@@ -2,11 +2,12 @@
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import { commands, coverage, supportLabel } from '../../lib/manual-data';
 import { manualLink } from '../../lib/manual';
+import { recordingsAreCurrent } from '../../lib/manual-media';
 const families = [...new Set(commands.map((command) => command.family))];
 ---
 
 <ManualLayout title="Command reference" slug="reference"
-  description="Find an implemented command, its operands and options, and the workflow that demonstrates it.">
+  description="Look up a command: its keys, options and effects, and whether jk has a screen for it.">
   <p>This reference describes jk {coverage.source_version} with jj {coverage.jj_version}.
     <strong>Native</strong> means jk provides the interaction. <strong>Command mode</strong> means
     an explicit command can run through <code>:</code>. <strong>Outside jk</strong> identifies forms
@@ -54,7 +55,7 @@ const families = [...new Set(commands.map((command) => command.family))];
       </details>
       <p class="manual-reference-links">
         <a href={manualLink(command.manual_slug)}>Read the workflow →</a>
-        {command.scenario_ids.length > 0 && <span> · <a href={`${manualLink('recordings')}#${command.scenario_ids[0]}`}>Recording</a></span>}
+        {recordingsAreCurrent && command.scenario_ids.length > 0 && <span> · <a href={`${manualLink('recordings')}#${command.scenario_ids[0]}`}>Recording</a></span>}
         {command.finding_ids.map((id) => <span> · <a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></span>)}
       </p>
     </section>

@@ -7,10 +7,9 @@ const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
 ---
 
 <ManualLayout title="Coverage map" slug="coverage"
-  description="Trace each implemented form from its manual chapter to recorded scenarios, repository checks, and UX findings.">
-  <p>The inventory is checked against jk's command builders, CLI arguments, and interaction routes.
-    Native support, explicit command-mode alternatives, and unavailable forms are separate.
-    Each recording includes checks of the resulting repository.</p>
+  description="Which commands jk supports, and how each is tested.">
+  <p>Every command and option jk has a screen for, the ones it leaves to <code>:</code>, and the
+    ones it can’t run, with the recording that exercises each.</p>
   <p>{commands.length} command, option, and interaction entries · {coverage.scenarios.length} scenarios ·
     {' '}{recorded.size} permanent recordings.</p>
   <p>Command mode forwards explicit jj commands. Illustrative forwarded forms without a scenario link
@@ -18,7 +17,7 @@ const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
   <div class="manual-table-scroll" role="region" aria-label="Command coverage" tabindex="0">
   <table>
     <caption class="sr-only">Command forms, support, workflow guides, scenarios, and UX findings</caption>
-    <thead><tr><th scope="col">Form</th><th scope="col">Support and guide</th><th scope="col">Scenarios</th><th scope="col">Findings</th></tr></thead>
+    <thead><tr><th scope="col">Form</th><th scope="col">Support and guide</th><th scope="col">Scenarios</th><th scope="col">Known issues</th></tr></thead>
     <tbody>{commands.map((command) => (
       <tr>
         <td><a href={`${manualLink('reference')}#${command.id}`}>{command.title}</a><br /><code>{command.jj_form}</code></td>
@@ -28,7 +27,7 @@ const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
           : command.support === 'unavailable' ? 'Outside the native workflow' : 'Forwarded example; no exact-form recording'}</td>
         <td>{command.finding_ids.length > 0
           ? command.finding_ids.map((id) => <p><a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></p>)
-          : 'No finding linked'}</td>
+          : 'None'}</td>
       </tr>
     ))}</tbody>
   </table>

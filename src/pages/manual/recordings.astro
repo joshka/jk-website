@@ -1,21 +1,23 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import ManualRecording from '../../components/ManualRecording.astro';
-import { media } from '../../lib/manual-media';
+import { media, recordedVersion, recordingsAreCurrent } from '../../lib/manual-media';
 import { commands } from '../../lib/manual-data';
 import { manualLink } from '../../lib/manual';
+import { jkVersion } from '../../lib/release';
 const groups = [...new Set(media.scenarios.map((scenario) => scenario.group))];
 const headings = groups.map((group) => ({ depth: 2, slug: group, text: group.replaceAll('-', ' ') }));
 ---
 
-<ManualLayout title="Recorded workflows" slug="recordings" headings={headings}
-  description="Watch realistic repository tasks at a readable pace, then inspect the screenshots, terminal state, and outcome checks.">
-  <p>Every recording starts in a fresh disposable repository with isolated jj configuration and
-    signing disabled. Videos use the source-built jk binary. Checkpoints retain both PNG pixels
-    and terminal JSON, including styled spans. Assertions inspect the resulting repository.</p>
-  <p>The full collection runs on every jk pull request. Those galleries belong to the PR and may
-    expire; the reviewed recordings below are permanent website assets. Their provenance identifies
-    the exact binary, source files, and tool versions.</p>
+<ManualLayout title="Recordings" slug="recordings" headings={headings}
+  description="Watch jk do each task in a real repository.">
+  {!recordingsAreCurrent && <div class="manual-callout">
+    <strong>These show jk {recordedVersion}</strong>
+    <p>jk {jkVersion} looks different and many of its keys moved. The results are still right, but
+      follow the <a href={manualLink()}>manual</a> for the keys.</p>
+  </div>}
+  <p>Each one starts in a new throwaway repository, and checks at the end that the repository
+    changed as it should. Open one for its screenshots, terminal text and the exact versions used.</p>
   <div class="manual-filter">
     <label>Find a recorded task<input type="search" placeholder="squash, bookmark, recovery…" data-recording-search /></label>
   </div>

@@ -73,6 +73,16 @@ change through the existing Pages workflow.
 - Store generated screenshots, GIFs, and videos under `public/assets/`.
 - Keep image and video assets Git LFS-backed.
 - Do not copy these assets into the main `jk` repository.
-- Regenerate the homepage workflow GIF with `betamax run tapes/homepage.tape`.
+- The homepage and manual stills come from `tapes/`. Record them with a released jk and
+  [Betamax](https://www.joshka.net/betamax/) 0.6 or newer, as older versions show jk's plain look:
+
+  ```sh
+  JK_BIN=/path/to/jk JK_SOURCE_REPO=/path/to/jk-checkout scripts/record-media.sh
+  ```
+
+  Look at the results in `target/media/`, then copy the ones the site uses to
+  `public/assets/v<version>/`.
+- For a new jk release, change `jkVersion` in `src/lib/release.ts`. Manual chapters show recordings
+  only when they were made with that version.
 - After publishing an asset, verify the served URL returns real media bytes rather than a Git LFS
   pointer file.

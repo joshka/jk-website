@@ -12,20 +12,17 @@ const columns = [
       { label: 'Install', href: `${base}#install` },
       { label: 'Manual', href: `${base}manual/` },
       { label: 'Command reference', href: `${base}manual/reference/` },
-      { label: 'Recorded workflows', href: `${base}manual/recordings/` },
-      { label: 'Workflow', href: `${base}#workflow` },
-      { label: 'Usage', href: `${base}#usage` },
-      { label: 'Commands', href: `${base}#commands` },
-      { label: 'Docs', href: `${base}#docs` },
-      { label: 'Media', href: `${base}#media` },
+      { label: 'Recordings', href: `${base}manual/recordings/` },
+      { label: 'Keys', href: `${base}#keys` },
+      { label: 'What it doesn’t do yet', href: `${base}#limits` },
     ],
   },
   {
     title: 'Resources',
     links: [
       { label: 'jk repository', href: 'https://github.com/joshka/jk' },
-      { label: 'Product plan', href: 'https://github.com/joshka/jk/blob/main/docs/product-plan.md' },
-      { label: 'Roadmap doc', href: 'https://github.com/joshka/jk/blob/main/docs/roadmap.md' },
+      { label: 'Changelog', href: 'https://github.com/joshka/jk/blob/main/CHANGELOG.md' },
+      { label: 'Roadmap', href: 'https://github.com/joshka/jk/blob/main/docs/roadmap.md' },
       { label: 'Jujutsu', href: 'https://github.com/jj-vcs/jj' },
     ],
   },
@@ -38,7 +35,7 @@ const columns = [
       <div>
         <Logo />
         <p class="mt-3 max-w-xs text-sm leading-relaxed text-fg-3">
-          A jj-native terminal UI for Jujutsu that preserves the <code>jj</code> output you already trust.
+          A terminal UI for Jujutsu that keeps your <code>jj log</code> open and shows what a command would do first.
         </p>
       </div>
       {
@@ -61,7 +58,7 @@ const columns = [
 
     <div class="mt-12 flex flex-col items-start justify-between gap-4 border-t border-line pt-6 sm:flex-row sm:items-center">
       <p class="text-[13px] text-fg-3">© {new Date().getFullYear()} Josh McKinney.</p>
-      <p class="text-[13px] text-fg-3">Betamax-backed media</p>
+      <p class="text-[13px] text-fg-3">Recorded with <a href="https://www.joshka.net/betamax/" class="underline decoration-line-2 underline-offset-[3px] hover:text-fg">Betamax</a></p>
     </div>
   </Container>
 </footer>

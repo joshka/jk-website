@@ -2,11 +2,14 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Container from '../components/Container.astro';
 import Glow from '../components/Glow.astro';
+import Shot from '../components/Shot.astro';
+import { jkVersion } from '../lib/release';
 
 const base = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
-const asset = (path: string) => `${base}assets/${path}`;
+const asset = (path: string) => `${base}assets/v0.4/${path}`;
+const releaseNotes = `https://github.com/joshka/jk/releases/tag/jk-v${jkVersion}`;
 const inlineParts = (text: string) =>
   text.split(/(`[^`]+`)/g).map((part) =>
     part.startsWith('`') && part.endsWith('`')
@@ -14,119 +17,106 @@ const inlineParts = (text: string) =>
       : { code: false, text: part }
   );
 
-const workflowItems = [
+const places = [
   {
-    title: 'Inspect without losing place',
-    body: 'Move from log to `show`, `diff`, `status`, or `evolog`, then return to the same selected change.',
+    file: 'jk-operations.png',
+    title: 'Operation log',
+    keys: 'g o',
+    body: 'Every change to the repository, with what it did shown below.',
   },
   {
-    title: 'Preview before writing',
-    body: 'Inspect operands and the exact `jj` command before confirming rebase, squash, restore, bookmarks, and remote operations.',
+    file: 'jk-history.png',
+    title: 'Command history',
+    keys: 'g c',
+    body: 'The jj commands you ran from jk, with their output. `y` copies one for your shell.',
   },
   {
-    title: 'Recover from operations',
-    body: 'Command History and Operation Log keep command output, operation ids, undo, redo, and `jj op` views close by.',
+    file: 'jk-bookmarks.png',
+    title: 'Bookmarks',
+    keys: 'g b',
+    body: 'Listed as `jj bookmark list` prints them, with each one’s changes since trunk.',
   },
+];
+
+const menus = [
+  {
+    key: 'g',
+    title: 'Go to a place',
+    rows: [
+      ['l', 'log'],
+      ['h', 'home, what plain jj shows'],
+      ['s', 'status'],
+      ['b', 'bookmarks'],
+      ['w', 'workspaces'],
+      ['o', 'operation log'],
+      ['c', 'command history'],
+    ],
+  },
+  {
+    key: 'a',
+    title: 'Act on the selected change',
+    rows: [
+      ['d', 'describe'],
+      ['n', 'new'],
+      ['e', 'edit'],
+      ['s', 'squash'],
+      ['r', 'rebase'],
+      ['a', 'abandon'],
+      ['t', 'restore'],
+      ['u', 'undo'],
+      ['o', 'redo'],
+    ],
+  },
+  {
+    key: 'v',
+    title: 'View it another way',
+    rows: [
+      ['d', 'the diff as jj diff prints it'],
+      ['e', 'evolog'],
+      ['t', 'another log template'],
+    ],
+  },
+];
+
+const directKeys = [
+  ['j / k', 'move'],
+  ['J / K', 'scroll the change below'],
+  ['Enter', 'read the change'],
+  ['d', 'read its files'],
+  ['Space', 'mark changes'],
+  ['/', 'find a change'],
+  [':', 'run a jj command'],
+  ['!', 'run another program'],
+  ['?', 'list every key'],
+  ['Esc', 'go back one step'],
 ];
 
 const commandRows = [
-  ['jk', 'Open the configured default `jj` command when it is log-like enough for navigation.'],
-  ['jk log', 'Open the explicit log path.'],
-  ['jk log -T <template>', 'Render with a selected `jj log` template while keeping semantic navigation stable.'],
-  ['jk diff -r <revision>', 'Inspect one revision using the canonical `jj diff` shape.'],
-  ['jk diff --from A --to B', 'Compare two revision trees using explicit --from and --to operands.'],
-  ['jk show <revision>', 'Inspect selected-change details with `jj show` output.'],
-  ['jk status', 'Inspect repository status without leaving the focused TUI flow.'],
-  ['jk workspaces', 'List sibling jj workspaces and open workspace-scoped log, status, and diff views.'],
-  ['jk -R /path/to/repo -n 20', 'Carry repository and limit context through generated `jj` commands.'],
+  ['jk', 'Opens your configured `ui.default-command`, as plain `jj` does.'],
+  ['jk log -r <revset>', 'Opens the log of a revset, with a template (`-T`) or a limit (`-n`) if you like.'],
+  ['jk show <revision>', 'Reads one change.'],
+  ['jk diff --from A --to B', 'Compares two revisions, in your diff format.'],
+  ['jk status', 'Shows the working copy.'],
+  ['jk evolog -r <revision>', 'Shows how a change got here.'],
+  ['jk op log', 'Opens the operation log.'],
+  ['jk bookmark list', 'Opens the bookmarks.'],
+  ['jk workspace list', 'Opens the workspaces.'],
 ];
 
-const principleItems = [
-  {
-    title: 'Command fidelity',
-    body: '`jk` keeps rendered `jj` output as the source of truth, then adds navigation, previews, and recovery around it.',
-  },
-  {
-    title: 'Presentation fidelity',
-    body: 'Normal log and diff views preserve `jj` configuration for default commands, revsets, templates, graph style, colors, and diff formats.',
-  },
-  {
-    title: 'Focused screens',
-    body: 'The default stays compact: one primary view, with separate screens or overlays for details, diffs, prompts, and previews.',
-  },
-  {
-    title: 'Safe recovery',
-    body: 'The mutation loop keeps command history, operation log, undo, redo, and operation details beside every write.',
-  },
+const limits = [
+  'Squash and restore work on whole changes. Choosing files or hunks isn’t there yet.',
+  'Push stops at a dry run.',
+  'There are no commit, split, absorb or resolve screens. Run the ones that need no editor with `:`.',
+  'Commands run from jk can’t open an editor, a merge tool or a password prompt.',
+  'Command history lasts until you quit.',
 ];
 
-const usageItems = [
-  {
-    title: 'Inspection',
-    body: '`Enter`, `d`, and `v` inspect the selected change; `s` shows working-copy status.',
-  },
-  {
-    title: 'Diff review',
-    body: 'Move by line and page, search rendered output, and navigate or fold files in color-words diffs. Switch formats with `V`; hunk navigation is a known gap.',
-  },
-  {
-    title: 'Command mode',
-    body: '`:` runs direct `jj` commands, captures stdout/stderr, keeps failures inspectable, and records the command in history.',
-  },
-  {
-    title: 'Safe previews',
-    body: '`a` opens the action menu. Rebase, squash, restore, bookmarks, and remote operations preview the command before execution; new, edit, undo, redo, and empty abandon run immediately.',
-  },
-  {
-    title: 'Recovery',
-    body: '`C` opens Command History and `o` opens Operation Log or the operation created by a confirmed command.',
-  },
-  {
-    title: 'Workspaces',
-    body: '`W` lists sibling jj workspaces, refreshes stale workspaces, and opens selected-workspace log/status/diff views.',
-  },
-];
-
-const recentItems = [
-  {
-    title: 'Explicit workspace startup',
-    body: 'Use `jk -R default` from an outer jj container. Automatic child-workspace detection has a known compatibility issue with jj 0.45.1.',
-  },
-  {
-    title: 'Working-copy snapshots',
-    body: 'Normal log loads and refreshes snapshot file edits like jj log. Run Options can skip the working-copy snapshot for one pending command.',
-  },
-  {
-    title: 'Graph drill-in',
-    body: 'Elided `~` rows drill into the graph lane they belong to, keep selection when returning, and keep inline expansion connected to the surrounding graph.',
-  },
-  {
-    title: 'Short command targets',
-    body: 'Navigation commands use shortened revision IDs while keeping full change IDs for selection and mark identity.',
-  },
-];
-
-const limitationItems = [
-  'Command History is in-memory for the active `jk` session.',
-  'Rebase, squash, restore, bookmarks, fetch, and workspace management have native workflows. Push is dry-run only.',
-  'Partial-change editing, native split, conflict resolution, and foreground tool handoff remain gaps.',
-  'Public media is generated from Betamax tapes so release images can be refreshed independently of source code.',
-];
-
-const media = [
-  { file: 'jk-homepage-manual-v0.3.0-r3.gif', label: 'Homepage workflow animation', preview: 'jk-homepage-manual-v0.3.0-r3.gif' },
-  { file: 'jk-log.gif', label: 'Log workflow animation', preview: 'jk-log.png' },
-  { file: 'jk-log.png', label: 'Log view' },
-  { file: 'jk-log-selection.png', label: 'Selected change' },
-  { file: 'jk-log-expanded.png', label: 'Expanded change details' },
-  { file: 'jk-log-help.png', label: 'Log help overlay' },
-  { file: 'jk-diff.gif', label: 'Diff workflow animation', preview: 'jk-diff.png' },
-  { file: 'jk-diff.png', label: 'Diff view' },
-  { file: 'jk-diff-help.png', label: 'Diff help overlay' },
-  { file: 'jk-diff-search.png', label: 'Diff search' },
-  { file: 'jk-diff-folded-file.png', label: 'Folded file' },
-  { file: 'jk-recent-features.gif', label: 'Recent graph and workspace polish', preview: 'jk-recent-features.gif' },
-];
+const heading = 'text-3xl font-semibold tracking-tight text-fg sm:text-4xl text-balance';
+const lead = 'mt-4 text-lg leading-8 text-fg-2 text-pretty';
+const link =
+  'text-fg underline decoration-line-2 underline-offset-[3px] transition-colors hover:text-accent';
+const button =
+  'rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand';
 ---
 
 <BaseLayout title="jk - a jj-native TUI for Jujutsu VCS">
@@ -134,7 +124,7 @@ const media = [
     <Glow class="left-1/2 top-[-260px] h-[640px] w-[1500px] -translate-x-1/2 sm:w-[1800px]" />
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-page-hero"></div>
 
-    <Container class="relative pb-16 pt-10 sm:pb-16 sm:pt-12">
+    <Container class="relative pb-16 pt-10 sm:pb-20 sm:pt-12">
       <div class="hero-copy mx-auto w-full max-w-xs text-center sm:max-w-3xl">
         <h1 class="mx-auto max-w-xs text-3xl font-semibold leading-[1.08] tracking-tight text-fg sm:max-w-3xl sm:text-balance sm:text-6xl">
           <span class="block sm:inline">A jj-native TUI</span>{' '}
@@ -143,29 +133,22 @@ const media = [
         </h1>
 
         <p class="mx-auto mt-4 max-w-xs text-pretty text-base leading-relaxed text-fg-2 sm:max-w-2xl sm:text-lg">
-          <code>jk</code> is a jj-native terminal UI for inspecting changes, previewing
-          local mutations, capturing command output, and recovering through Jujutsu's operation log
-          without losing terminal context.
+          <code>jk</code> keeps your <code>jj log</code> open. Move through it to read each change,
+          and see in the graph what a rebase or squash would do before you run it.
         </p>
-
+        <p class="mt-4 text-sm text-fg-3">
+          <a href={releaseNotes} class={link}>What’s new in {jkVersion}</a>
+        </p>
       </div>
 
-      <div class="relative mx-auto mt-8 w-full max-w-full sm:max-w-5xl">
-        <div class="glass relative overflow-hidden rounded-xl shadow-2xl shadow-black/50">
-          <a
-            href={asset('jk-homepage-manual-v0.3.0-r3.gif')}
-            class="block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
-          >
-            <img
-              src={asset('jk-homepage-manual-v0.3.0-r3.gif')}
-              alt="jk workflow animation showing a populated change graph, action menu, change details, diff review, help, file folding, and search"
-              width="1200"
-              height="720"
-              class="block w-full max-w-full"
-              loading="eager"
-            />
-          </a>
-        </div>
+      <div class="relative mx-auto mt-8 w-full max-w-5xl">
+        <Shot
+          src={asset('jk-home.gif')}
+          alt="jk moving through a log with the selected change shown below it, reading that change full screen, then rebasing a stack with the result drawn in the graph, and undoing it"
+          width={1196}
+          height={704}
+          eager
+        />
       </div>
     </Container>
   </section>
@@ -173,15 +156,11 @@ const media = [
   <section id="install" class="border-b border-line bg-ink py-16 sm:py-24">
     <Container>
       <div class="max-w-3xl">
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Install</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">Install</h2>
+        <h2 class="text-3xl font-semibold tracking-tight text-fg sm:text-4xl">Install</h2>
         <p class="mt-4 text-lg leading-8 text-fg-2">
-          Install from Josh's Homebrew tap on macOS, or use cargo-binstall for prebuilt Rust
-          release archives on macOS and Linux.
-        </p>
-        <p class="mt-4 text-sm leading-6 text-fg-3">
-          The manual covers the 0.3.0 source, including rebase, bookmarks, remotes, and workspace
-          management. Installed releases may expose fewer commands; check <code>jk --version</code>.
+          jk {jkVersion} is the current release. You need
+          <a href="https://docs.jj-vcs.dev/latest/install-and-setup/" class="text-fg underline decoration-line-2 underline-offset-[3px] transition-colors hover:text-accent">jj</a>
+          installed too. Then run <code>jk</code> in any jj repository.
         </p>
       </div>
       <div class="mt-10 grid gap-4 lg:grid-cols-3">
@@ -271,230 +250,180 @@ brew install joshka/tap/jk</code></pre>
     });
   </script>
 
-  <section id="workflow" class="border-b border-line bg-ink py-16 sm:py-24">
+  <section id="preview" class="border-b border-line bg-ink-2 py-16 sm:py-24">
     <Container>
       <div class="max-w-3xl">
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Workflow</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Keep the jj TUI in place.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          The first screen is the view you would reach for with <code>jj log</code>, kept open in a
-          terminal you can refresh after another tool changes the repository. From there,
-          <code>jk</code> opens focused views, prompts, and previews only when the workflow asks for
-          them.
+        <h2 class={heading}>See the result before it happens.</h2>
+        <p class={lead}>
+          Start a rebase and the graph redraws as you choose where it goes. Changes that would move
+          are labeled, new conflicts are flagged, and the exact <code>jj</code> command is below.
+          Nothing runs until you press Enter, and undo shows its result the same way.
         </p>
       </div>
-
-      <div class="mt-10 grid gap-4 md:grid-cols-3">
-        {
-          workflowItems.map(({ title, body }) => (
-            <article class="rounded-lg border border-line bg-panel p-6">
-              <h3 class="text-lg font-semibold text-fg">{title}</h3>
-              <p class="mt-3 text-sm leading-6 text-fg-2">
-                {
-                  inlineParts(body).map((part) =>
-                    part.code ? <code>{part.text}</code> : <>{part.text}</>
-                  )
-                }
-              </p>
-            </article>
-          ))
-        }
+      <div class="mt-10">
+        <Shot
+          src={asset('jk-rebase.png')}
+          alt="Choosing where to rebase a change: the graph shows it moved onto its destination, above the exact jj rebase command and a note that there are no new conflicts"
+          width={1196}
+          height={666}
+        />
+      </div>
+      <div class="mt-8 grid gap-8 md:grid-cols-3">
+        <figure>
+          <Shot src={asset('jk-conflict.png')} alt="A rebase preview where the moved change is marked as a conflict in the graph" width={1328} height={720} />
+          <figcaption class="mt-4 text-sm leading-6 text-fg-2">
+            <strong class="font-semibold text-fg">Conflicts</strong> are marked on the changes that
+            would get them.
+          </figcaption>
+        </figure>
+        <figure>
+          <Shot src={asset('jk-squash.png')} alt="A squash preview with the source change struck out and its destination labeled" width={1196} height={666} />
+          <figcaption class="mt-4 text-sm leading-6 text-fg-2">
+            <strong class="font-semibold text-fg">Squash</strong> strikes out the change that goes
+            away and shows where its content lands.
+          </figcaption>
+        </figure>
+        <figure>
+          <Shot src={asset('jk-abandon.png')} alt="An abandon question listing the change’s files and the bookmark that would be deleted" width={1196} height={666} />
+          <figcaption class="mt-4 text-sm leading-6 text-fg-2">
+            <strong class="font-semibold text-fg">Abandon</strong> lists the files, and names any
+            bookmark that would go with it.
+          </figcaption>
+        </figure>
       </div>
     </Container>
   </section>
 
-  <section class="border-b border-line bg-ink-2 py-16 sm:py-24">
+  <section id="read" class="border-b border-line bg-ink py-16 sm:py-24">
     <Container>
       <div class="max-w-3xl">
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Design constraints</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          jj output first, interaction around it.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          <code>jk</code> follows Jujutsu's command model and configuration first. It starts from
-          the output you already trust: your revsets, templates, graph style, colors, and diff
-          preferences. Interactivity should make that output easier to keep open, inspect, and act
-          from.
-        </p>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          The action menu names the affected object and distinguishes immediate actions from
-          previews. Command History retains the executed command and diagnostics, while Operation
-          Log provides the repository's recovery history.
+        <h2 class={heading}>Read changes without losing your place.</h2>
+        <p class={lead}>
+          The selected change stays in view under the log. Press <kbd>Enter</kbd> to give it the
+          whole screen, then <kbd>J</kbd> and <kbd>K</kbd> to read the next and previous ones. Code
+          is colored by language, and the words that changed are marked.
         </p>
       </div>
+      <div class="mt-10">
+        <Shot
+          src={asset('jk-read.png')}
+          alt="One change on the whole screen: its description, then a Rust diff with syntax colors, line numbers and the changed words marked"
+          width={1196}
+          height={666}
+        />
+      </div>
+    </Container>
+  </section>
 
-      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <section id="terminal" class="border-b border-line bg-ink-2 py-16 sm:py-24">
+    <Container>
+      <div class="max-w-3xl">
+        <h2 class={heading}>It looks like your jj, in your terminal.</h2>
+        <p class={lead}>
+          The log is <code>jj</code>’s own output, with your revsets, templates, graph style and
+          colors. Everything jk adds is tinted from your terminal’s theme, light or dark. In a wide
+          window, the change moves beside the log.
+        </p>
+      </div>
+      <div class="mt-10 grid gap-8 lg:grid-cols-[1fr_1.67fr] lg:items-start">
+        <Shot src={asset('jk-light.png')} alt="The same log in a light terminal theme" width={1196} height={666} />
+        <Shot src={asset('jk-wide.png')} alt="A wide window with the log on the left and the selected change on the right" width={2186} height={738} />
+      </div>
+    </Container>
+  </section>
+
+  <section id="places" class="border-b border-line bg-ink py-16 sm:py-24">
+    <Container>
+      <div class="max-w-3xl">
+        <h2 class={heading}>The rest of the repository is two keys away.</h2>
+        <p class={lead}>
+          Each place works like the log: a list, with the selected row’s details below it. Workspaces
+          are there too, to add, rename, forget or update when they go stale.
+        </p>
+      </div>
+      <div class="mt-10 grid gap-8 md:grid-cols-3">
         {
-          principleItems.map(({ title, body }) => (
-            <article class="rounded-lg border border-line bg-panel p-6">
-              <h3 class="text-lg font-semibold text-fg">{title}</h3>
-              <p class="mt-3 text-sm leading-6 text-fg-2">
-                {
-                  inlineParts(body).map((part) =>
-                    part.code ? <code>{part.text}</code> : <>{part.text}</>
-                  )
-                }
-              </p>
-            </article>
+          places.map(({ file, title, keys, body }) => (
+            <figure>
+              <Shot src={asset(file)} alt={`The ${title.toLowerCase()} screen`} width={1196} height={666} />
+              <figcaption class="mt-4 text-sm leading-6 text-fg-2">
+                <strong class="font-semibold text-fg">{title}</strong> <kbd>{keys}</kbd>
+                <span class="mt-1 block">
+                  {inlineParts(body).map((part) => (part.code ? <code>{part.text}</code> : <>{part.text}</>))}
+                </span>
+              </figcaption>
+            </figure>
           ))
         }
       </div>
     </Container>
   </section>
 
-  <section class="border-b border-line bg-ink-2 py-16 sm:py-24">
-    <Container class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-      <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Diff review</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Review diffs without leaving jj output.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          <code>jk diff</code> opens rendered <code>jj diff</code> output for the current change,
-          one revision, or an explicit from/to range. Search works across rendered output;
-          color-words diffs support file navigation, folding, and a file-list overlay. View Options
-          select summary, stat, types, name-only, Git, or color-words output. Hunk navigation and
-          the Git-format file list are known gaps documented in the manual.
-        </p>
-      </div>
-      <img
-        src={asset('jk-diff.png')}
-        alt="jk diff review workflow"
-        width="1200"
-        height="720"
-        class="w-full rounded-lg border border-line-2 shadow-terminal"
-        loading="lazy"
-      />
-    </Container>
-  </section>
-
-  <section id="recent" class="border-b border-line bg-ink-2 py-16 sm:py-24">
-    <Container class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-center">
-      <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Recent polish</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Smoother log navigation in real jj workspaces.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          Inspect sibling workspaces, refresh stale workspace metadata, and drill into elided
-          graph lanes. The manual records the tested behavior and recovery paths, including the
-          current automatic container-startup limitation.
-        </p>
-      </div>
-      <div class="glass overflow-hidden rounded-xl shadow-2xl shadow-black/40">
-        <a
-          href={asset('jk-recent-features.gif')}
-          class="block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand"
-        >
-          <img
-            src={asset('jk-recent-features.gif')}
-            alt="jk recent feature animation showing graph elision drill-in, expansion, short revision commands, and workspace help"
-            width="1200"
-            height="720"
-            class="block w-full"
-            loading="lazy"
-          />
-        </a>
-      </div>
-
-      <div class="lg:col-span-2 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {
-          recentItems.map(({ title, body }) => (
-            <article class="rounded-lg border border-line bg-panel p-6">
-              <h3 class="text-lg font-semibold text-fg">{title}</h3>
-              <p class="mt-3 text-sm leading-6 text-fg-2">
-                {
-                  inlineParts(body).map((part) =>
-                    part.code ? <code>{part.text}</code> : <>{part.text}</>
-                  )
-                }
-              </p>
-            </article>
-          ))
-        }
-      </div>
-    </Container>
-  </section>
-
-  <section id="usage" class="border-b border-line bg-ink py-16 sm:py-24">
-    <Container class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
-      <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Usage</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Current source workflows.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          The 0.3.0 source includes rebase, whole-change squash and restore, bookmarks, remotes,
-          and workspace management. The manual explains each action and its recovery path; your
-          installed release may have a smaller command surface.
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a
-            href="https://github.com/joshka/jk/blob/main/docs/usage.md"
-            class="rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-          >
-            Usage guide
-          </a>
-          <a
-            href="https://github.com/joshka/jk/blob/main/docs/roadmap.md"
-            class="rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-          >
-            Roadmap doc
-          </a>
-        </div>
-      </div>
-
-      <div class="grid gap-4 sm:grid-cols-2">
-        {
-          usageItems.map(({ title, body }) => (
-            <article class="rounded-lg border border-line bg-panel p-6">
-              <h3 class="text-lg font-semibold text-fg">{title}</h3>
-              <p class="mt-3 text-sm leading-6 text-fg-2">
-                {
-                  inlineParts(body).map((part) =>
-                    part.code ? <code>{part.text}</code> : <>{part.text}</>
-                  )
-                }
-              </p>
-            </article>
-          ))
-        }
-      </div>
-    </Container>
-  </section>
-
-  <section id="commands" class="border-b border-line bg-ink-2 py-16 sm:py-24">
-    <Container class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
-      <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Commands</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          CLI surface follows jj shapes.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          Bare <code>jk</code> follows <code>jj</code>'s configured default command when it is
-          log-like enough for semantic navigation. Explicit commands keep canonical
-          <code>jj</code> argument shapes visible so the TUI, command history, previews, and docs
-          can all talk about the same command.
+  <section id="keys" class="border-b border-line bg-ink-2 py-16 sm:py-24">
+    <Container>
+      <div class="max-w-3xl">
+        <h2 class={heading}>Three menus, the same on every screen.</h2>
+        <p class={lead}>
+          Keys you press directly only move, read or mark. Actions on the repository are under
+          <kbd>a</kbd>, and each row says whether it runs at once or asks first.
         </p>
         <p class="mt-4 text-sm leading-6 text-fg-3">
-          In the TUI, <code>:</code> runs direct <code>jj</code> commands and keeps output in
-          Command History. The action menu distinguishes immediate actions from confirmations.
-          New, Edit, Undo, Redo, and empty Abandon run immediately; command mode runs on Enter.
+          Coming from 0.3? Many keys moved.
+          <a href="https://github.com/joshka/jk/blob/main/CHANGELOG.md#keys-that-moved" class={link}>See the old and new ones</a>.
         </p>
+      </div>
+      <div class="mt-10 grid gap-4 md:grid-cols-3">
+        {
+          menus.map(({ key, title, rows }) => (
+            <article class="rounded-lg border border-line bg-panel p-6">
+              <h3 class="flex items-center gap-3 text-lg font-semibold text-fg">
+                <kbd>{key}</kbd> {title}
+              </h3>
+              <dl class="mt-4 grid grid-cols-[2rem_1fr] gap-y-2 text-sm leading-6">
+                {rows.map(([letter, name]) => (
+                  <>
+                    <dt class="font-mono text-command">{letter}</dt>
+                    <dd class="text-fg-2">{name}</dd>
+                  </>
+                ))}
+              </dl>
+            </article>
+          ))
+        }
+      </div>
+      <dl class="mt-4 grid gap-x-8 gap-y-2 rounded-lg border border-line bg-panel p-6 text-sm leading-6 sm:grid-cols-2">
+        {
+          directKeys.map(([key, name]) => (
+            <div class="grid grid-cols-[5rem_1fr]">
+              <dt class="font-mono text-command">{key}</dt>
+              <dd class="text-fg-2">{name}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </Container>
+  </section>
+
+  <section id="commands" class="border-b border-line bg-ink py-16 sm:py-24">
+    <Container class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
+      <div>
+        <h2 class={heading}>Start anywhere jj can.</h2>
+        <p class={lead}>
+          A screen’s title is the command it shows, so what you see after <code>jk</code> is what you’d
+          type after <code>jj</code>. The <kbd>:</kbd> prompt runs any other jj command.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href={`${base}manual/`} class={button}>Read the manual</a>
+          <a href={`${base}manual/reference/`} class={button}>Command reference</a>
+        </div>
       </div>
       <div class="overflow-hidden rounded-lg border border-line bg-panel">
         {
           commandRows.map(([command, description]) => (
-            <div class="grid gap-3 border-b border-line p-4 last:border-b-0 sm:grid-cols-[15rem_1fr]">
-              <code class="font-mono text-sm text-command">{command}</code>
+            <div class="grid gap-2 border-b border-line p-4 last:border-b-0 sm:grid-cols-[15rem_1fr] sm:gap-3">
+              <span class="font-mono text-sm leading-6 text-command">{command}</span>
               <p class="text-sm leading-6 text-fg-2">
-                {
-                  inlineParts(description).map((part) =>
-                    part.code ? <code>{part.text}</code> : <>{part.text}</>
-                  )
-                }
+                {inlineParts(description).map((part) => (part.code ? <code>{part.text}</code> : <>{part.text}</>))}
               </p>
             </div>
           ))
@@ -503,139 +432,32 @@ brew install joshka/tap/jk</code></pre>
     </Container>
   </section>
 
-  <section id="docs" class="border-b border-line bg-ink py-16 sm:py-24">
+  <section id="limits" class="bg-ink-2 py-16 sm:py-24">
     <Container class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr]">
       <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Docs</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Learn the current jk TUI.
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          Follow a task from its starting repository through the command, visible result, and
-          recovery. The manual pairs source-checked instructions with recorded workflows and a
-          searchable command reference for the 0.3.0 source surface.
+        <h2 class={heading}>What it doesn’t do yet.</h2>
+        <p class={lead}>
+          jk is young and changes quickly. For anything missing, use <code>jj</code> in another
+          terminal and press <kbd>r</kbd> to refresh.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
-          <a
-            href="https://github.com/joshka/jk/blob/main/README.md"
-            class="rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-          >
-            README
-          </a>
-          <a
-            href={`${base}manual/`}
-            class="rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-          >
-            Read the manual
-          </a>
-          <a
-            href="https://github.com/joshka/jk/blob/main/CHANGELOG.md"
-            class="rounded border border-line px-3 py-2 text-sm font-semibold text-fg-2 transition-colors hover:border-brand hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-          >
-            Changelog
-          </a>
+          <a href="https://github.com/joshka/jk/blob/main/docs/roadmap.md" class={button}>Roadmap</a>
+          <a href="https://github.com/joshka/jk/blob/main/CHANGELOG.md" class={button}>Changelog</a>
+          <a href="https://github.com/joshka/jk/issues" class={button}>Issues</a>
         </div>
       </div>
-
-      <div class="rounded-lg border border-line bg-panel p-6">
-        <h3 class="text-lg font-semibold text-fg">Release boundaries</h3>
-        <ul class="mt-4 space-y-3 text-sm leading-6 text-fg-2">
-          {
-            limitationItems.map((item) => (
-              <li class="flex gap-3">
-                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
-                <span>
-                  {
-                    inlineParts(item).map((part) =>
-                      part.code ? <code>{part.text}</code> : <>{part.text}</>
-                    )
-                  }
-                </span>
-              </li>
-            ))
-          }
-        </ul>
-      </div>
-    </Container>
-  </section>
-
-  <section id="motivation" class="border-b border-line bg-ink py-16 sm:py-24">
-    <Container class="grid gap-10 lg:grid-cols-[0.72fr_1.28fr]">
-      <div>
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Motivation</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Keep your jj view in context.
-        </h2>
-      </div>
-
-      <div class="space-y-6 text-lg leading-8 text-fg-2">
-        <p>
-          <code>jk</code> starts from a common <code>jj</code> workflow: keep
-          <code>jj log</code> visible while the repository changes somewhere else. Without a
-          refreshable view, you quit the log, rerun it, and find your place again.
-        </p>
-        <p>
-          The TUI should still feel like <code>jj</code>. It should use your revsets, colors,
-          templates, graph style, and output preferences instead of replacing them with a parallel
-          display model. The first job is to keep configured command output on screen and make it
-          easier to navigate.
-        </p>
-        <p>
-          That requirement keeps the layout small. <code>jk</code> starts from one compact view and
-          adds detail when you ask for it: inline expansion, detail screens, overlays, prompts, and
-          command previews. Split layouts can be useful, but the default should not require pane
-          focus, pane resizing, or scanning several regions just to keep up with repository state.
-        </p>
-        <p>
-          The release snapshot proves that command-shaped model for inspection, command mode,
-          command history, operation recovery, workspaces, and the first safe mutation previews.
-          Larger workflows such as rebase, refs, remotes, and persistent history come after this
-          baseline is shipped.
-        </p>
-      </div>
-    </Container>
-  </section>
-
-  <section id="media" class="bg-ink py-16 sm:py-24">
-    <Container>
-      <div class="max-w-3xl">
-        <p class="font-mono text-[13px] uppercase tracking-widest text-fg-3">Media</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-          Release media
-        </h2>
-        <p class="mt-4 text-lg leading-8 text-fg-2">
-          These captures show the current release surface. Final public GIFs are generated from
-          Betamax tapes so the README, crates.io, website, and release notes can reuse the same
-          evidence.
-        </p>
-      </div>
-
-      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul class="space-y-3 rounded-lg border border-line bg-panel p-6 text-sm leading-6 text-fg-2">
         {
-          media.map(({ file, label, preview = file }) => (
-            <a
-              href={asset(file)}
-              class="group block overflow-hidden rounded-lg border border-line bg-panel transition-colors hover:border-line-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-            >
-              <img
-                src={asset(preview)}
-                alt={label}
-                width="1200"
-                height="720"
-                loading="eager"
-                class="aspect-video w-full object-cover"
-              />
-              <div class="flex min-h-16 items-center justify-between gap-3 px-4 py-3">
-                <div>
-                  <p class="text-sm font-medium text-fg">{label}</p>
-                  <p class="mt-1 font-mono text-xs text-fg-3">{file}</p>
-                </div>
-                <span class="text-sm text-fg-3 transition-colors group-hover:text-fg">Open</span>
-              </div>
-            </a>
+          limits.map((item) => (
+            <li class="flex gap-3">
+              <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+              <span>
+                {inlineParts(item).map((part) => (part.code ? <code>{part.text}</code> : <>{part.text}</>))}
+              </span>
+            </li>
           ))
         }
-      </div>
+      </ul>
     </Container>
   </section>
 </BaseLayout>

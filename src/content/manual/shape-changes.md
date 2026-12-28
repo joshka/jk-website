@@ -1,145 +1,77 @@
 ---
 title: Create and reshape changes
-description: Describe, create, edit, abandon, squash, and restore changes with explicit operands.
+description: Describe, create, edit, squash, abandon and restore changes.
 order: 3
 ---
 
-Start with a small mutable change you can recognize by its description and diff. The log's `a` menu
-contains revision actions. Move the cursor and marks before opening that menu: their roles differ
-between actions, and the working-copy change is a separate object.
+Select a change in the log, or open it full screen, and press `a`. The actions below work from
+either place.
 
-## Give a change a useful description
+## Describe a change
 
-Select the revision and press `a m`. The inline editor starts with its existing description.
+1. Press `a d`. The editor opens with the current description.
+1. Edit it. `Ctrl-j` adds a line.
+1. Press `Enter` to save, or `Esc` to discard your edits.
 
-1. Edit the summary with the arrow keys and ordinary text editing controls.
-1. Press Ctrl-j to add a line break. Enter alone saves.
-1. Press `Enter` to run describe, or `Esc` to discard the draft.
-1. Open the revision with `Enter` from the log and verify the complete description.
-
-Ctrl-u clears the editor. Ctrl-z undoes an edit to the text; Ctrl-Shift-z redoes it. These are
-editor operations before saving, separate from repository undo. Describing rewrites the selected
-change's metadata and can rewrite descendants as jj propagates that change. It does not commit the
-cursor's files into a new revision.
-
-If jj rejects the description update, the editor retains the draft. Inspect the failure in `C` and
-correct the repository problem before saving again. To reverse a successful save, inspect its
-operation and use the [recovery workflow](../recovery/).
+`Ctrl-u` clears the text, and `Ctrl-z` and `Ctrl-Shift-z` undo and redo while you type. If jj refuses
+the description, the editor keeps your text.
 
 ## Start a new change
 
-Use New when you want a fresh working-copy change on one or several existing parents. With no marks,
-the cursor is the parent. With marks, the ordered marked revisions are the parents.
+`a n` runs `jj new` at once, on top of the selected change.
 
-1. Press `c` to clear old marks if you want a single parent.
-1. Select the parent, or mark each intended parent with `Space` in the desired order.
-1. Press `a n`. This executes immediately; there is no confirmation dialog.
-1. Verify that `@` and the selection move to the new change and that its parent edges are correct.
-1. Press `a m` to describe the new work, then edit files in your normal editor.
+To make a merge, mark each parent with `Space`, in order, then press `a n`. The marks stay after the
+new change appears, so press `Esc` to clear them before the next action.
 
-Multiple parents create a merge change. Its file content can contain conflicts that need resolution.
-The action resolves the chosen parents to exact commit IDs before running `jj new`. A stale,
-ambiguous, or divergent marked change must be reselected instead of being silently replaced by a
-different revision.
+## Go back to an existing change
 
-`Esc` can cancel the action menu before you choose New; it cannot cancel an already executed New.
-Use operation recovery if you created the wrong change. Advanced creation options, including
-insertion and a message supplied with creation, require a noninteractive command such as `:new -m
-'Start follow-up' @`. Read the displayed command and confirm its operands before pressing Enter in
-command mode, because command mode executes directly.
+`a e` runs `jj edit` at once. Your files become that change's files, and `@` moves to it.
 
-## Resume editing an existing change
+## Squash changes together
 
-Use Edit when the files in this workspace should belong to an existing mutable change. Select it in
-the log and press `a e`. Edit runs immediately, updates the workspace's `@`, and changes its files
-to that change's content.
+1. Select the change to squash, or mark several with `Space`.
+1. Press `a s`. The destination starts at the change's parent.
+1. Pick another destination with `j`/`k`, or find one with `/`.
+1. Press `u` to keep the destination's description, or `b` to combine them all.
+1. Check the graph, then press `Enter`.
 
-Verify the `@` marker, press `s` to inspect status, and inspect `d` before making more file edits.
-Other changes stay in the repository. An immutable target is rejected by jj; read the error instead
-of assuming the working copy moved. The action menu can be cancelled with `Esc` before choosing
-Edit. For a successful but unintended switch, inspect the operation and undo it before continuing
-work.
+The squashed changes are struck out, and the destination is tagged `into this`. If you searched, the
+first `Enter` keeps the match and the next one runs the squash.
+
+<img src="../../assets/v0.4/jk-squash.png" alt="A squash preview: the source is struck out and the destination is tagged" width="1196" height="666" loading="lazy" />
+
+Squash moves whole changes. For part of one, name the files at the prompt:
+
+```text
+:squash --from @ --into @- src/queue.rs
+```
+
+Add `-u` or `-m` if both changes have descriptions, because jk can't open the editor that jj would use
+to combine them.
 
 ## Abandon a change
 
-Abandon removes a change from the visible graph and rebases its descendants according to jj's rules.
-It differs from deleting a bookmark, which removes a name, and forgetting a workspace, which removes
-workspace metadata.
+`a a` abandons an empty change with no description at once. Any other change opens a question that
+lists its files, names any bookmark that would be deleted, and strikes the change out in the graph.
 
-Select a change and press `a a`. jk checks whether it is empty. **An empty change is abandoned
-immediately.** A non-empty change, or an unsuccessful emptiness check, opens a confirmation with
-Cancel selected.
+<img src="../../assets/v0.4/jk-abandon.png" alt="The abandon question, listing three files and a bookmark that would be deleted" width="1196" height="666" loading="lazy" />
 
-1. Read the revision identity and summary.
-1. Use Left/Right or Tab to select View diff, then `Enter` to inspect the patch.
-1. In the embedded diff, `Enter` or `Esc` returns to the summary; `n` cancels abandonment.
-1. In the summary, choose Abandon and press `Enter`, or press `y` to confirm directly.
-1. Verify that the change disappears and that its descendants have the intended parents.
+`Enter` abandons it, `d` shows its diff, `y` copies the command and `Esc` cancels.
 
-In the summary, `n` or `Esc` cancels. Enlarge a terminal that cannot display the decision controls;
-confirmation is disabled there. After a successful abandonment, use operation recovery to restore an
-unintentionally abandoned change.
+## Restore files from another change
 
-The embedded diff uses a fixed Git format and jk addition/deletion colors. It does not inherit the
-normal diff view's configured presentation. If that makes the content harder to review, cancel,
-inspect the change with `d`, then reopen abandonment. This presentation gap is tracked in the [UX
-audit](../audit/#ux-05-abandon-diff-fidelity).
+`a t` replaces everything in your working copy with the files from the selected change. Clear any
+marks first, as restore takes one source.
 
-The native flow abandons one revision. Multi-revision abandonment is a captured command-mode form;
-its Enter key executes without this native confirmation.
+The dialog shows the source and says `all paths`. Unlike the actions above, it doesn't draw a
+preview in the graph. To restore only some files, use the prompt:
 
-## Combine changes with whole-change squash
+```text
+:restore --from main README.md
+```
 
-Use squash to move the content of one or more changes into an existing destination. Begin with
-mutable source changes and a distinct destination. Review each source's diff first.
+## Do what jk has no screen for
 
-1. Clear unrelated marks with `c`.
-1. Mark each source with `Space`, in the order you want it listed.
-1. Move the cursor to the destination without marking it.
-1. Press `a s` to open the preview.
-1. Check every Source, the Destination, **whole changes**, and **keep destination description**.
-1. Press `Enter` to execute, or `Esc` to cancel without squashing.
-1. Inspect the destination's diff and description, then inspect the graph for removed sources or
-   rewritten descendants.
-
-Squash moves entire change contents. It keeps the destination description and lets jj handle emptied
-sources and descendants. File-list selection, folded hunks, and diff search do not narrow its scope.
-The graph reselects the destination after success.
-
-A missing source mark, a destination also marked as a source, duplicate sources, or a stale marked
-revision prevents preparation. Clear or repair those marks and reopen the preview. An immutable
-revision or a jj execution failure remains inspectable in `C`. If changing immutable history is
-intentional, [Run Options](../run-options/) provides a command-scoped override.
-
-If the result is wrong, inspect the resulting operation before undoing. For only some files, use an
-explicit noninteractive jj command with a fileset; native file and hunk squash are unavailable.
-Interactive selection requires leaving jk for a foreground tool.
-
-## Restore a whole tree into the working copy
-
-Use Restore when `@` should receive all paths from another revision. For example, a mutable working
-copy may contain an unwanted experiment, and an earlier revision has the tree you want back.
-
-1. Press `c` to clear marks. Restore rejects marked inputs because it has one source.
-1. Select the revision whose complete tree you want to copy.
-1. Press `a r` and check the exact source, the `@` destination, and **all paths** scope.
-1. Press `Enter` to execute, or `Esc` to cancel.
-1. Inspect `s` and the diff of `@`, including files deleted or recreated by the copy.
-
-Restore copies tree content; it does not move the working-copy parent or adopt the source
-description. It can replace existing working-copy edits. The source is frozen to an exact commit,
-while the native destination is the current workspace's `@`. Restore's Run Options keep the latest
-operation so `@` does not become a historical working copy by accident.
-
-On failure, inspect `C`, refresh if another process changed the repository, and select again. Use
-operation recovery after an unwanted successful restore. A selected diff file does not limit this
-operation. Filesets, alternate destinations, `--changes-in`, and hunk restore have no native form;
-use an explicit noninteractive jj command for supported fileset forms or leave jk for interactive
-selection.
-
-## Finish or split work outside these native forms
-
-Commit, split, absorb, duplicate, revert, and conflict resolution do not have native action dialogs.
-Use [noninteractive commands](../command-mode/#use-noninteractive-jj-forms) where available.
-`commit` acts on the working copy, regardless of which revision is under the log cursor. Foreground
-editors, diff tools, and merge tools require leaving jk.
+Commit, split, absorb, duplicate and revert work from the
+[`:` prompt](../command-mode/#run-a-jj-command) when they need no editor. Resolving conflicts needs a
+merge tool, so run `jj resolve` in another terminal and press `r` when you come back.

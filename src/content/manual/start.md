@@ -1,114 +1,93 @@
 ---
 title: Start with a repository
-description: Open jk, read the graph, choose revisions, and understand when an action changes history.
+description: Open jk, read the graph, and learn the few keys that work everywhere.
 order: 1
 ---
 
-Open a jj working directory with `jk`. Use `jk log` when you want the log even if your jj
-configuration has a different default command.
+Run `jk` in a jj repository. It opens what plain `jj` shows, which is the log unless you changed
+`ui.default-command`. These also work:
 
 ```sh
-jk
 jk log
-jk -R /path/to/repository log -n 30
+jk log -r 'trunk()..@' -n 30
+jk -R /path/to/repository
 ```
 
-The examples use a jk 0.3.0 source checkout with jj 0.45.1. Check `jk --version` and `jj --version`
-when a key or command differs from a recording. Use the [command reference](../reference/) to check
-whether a command runs natively, through captured command mode, or in a terminal outside jk.
+This manual describes jk 0.4.0 with jj 0.48.0. Check `jk --version` if a key does something else.
+Many keys moved in 0.4: the
+[changelog lists the old and new ones](https://github.com/joshka/jk/blob/main/CHANGELOG.md#keys-that-moved).
 
-## Read the graph before changing it
+## Read the screen
 
-Start in a repository with a working-copy change and some existing history. jj owns the changes,
-bookmarks, operations, and workspace metadata; jk renders jj output and adds navigation and actions.
-There is no staging area to prepare before editing or reshaping changes.
+The log fills the top of the window. Below it is the selected change: its description, then its
+files. In a window about 180 columns wide or more, the change moves beside the log.
 
-Three different objects matter when choosing an action:
+<img src="../../assets/v0.4/jk-log.png" alt="The log, with the selected change’s description and files below it" width="1196" height="666" loading="lazy" />
 
-- **Working copy (`@`)** is the change associated with this workspace's files.
-- **Cursor** is the revision you are looking at. Moving it does not edit that revision.
-- **Marks** are an ordered list of changes you choose with `Space`. An action decides whether those
-  marks are parents, sources, or invalid input.
+- `j`/`k` or the arrows move, and the change below follows.
+- `J`/`K` scroll the change, and `p` hides it or brings it back.
+- `Enter` reads the change on the whole screen, and `d` starts at its files.
+- `Space` marks a change. Actions such as rebase and squash use the marked changes, or the selected
+  one if none are marked.
+- `/` finds text in the log, ignoring case. `n` and `N` go to the next and previous match.
 
-Move with `j`/`k` or the arrow keys. Press `g`/`G` for the first or last row, and Page Up/Down to
-move through a larger graph. Press `Space` to mark or unmark a change; `c` clears all marks. Mark
-order matters when you create a change with multiple parents or choose several squash sources.
+Moving the cursor doesn't change your working copy. That is `@`, and only an action moves it.
 
-Press `Enter` to inspect the revision under the cursor. Return with `Backspace`. `d` opens its diff,
-`s` opens workspace status, and `v` opens its evolution log. Inspection views do not have the log's
-revision action menu.
+## Learn three menus
 
-A normal log load or refresh lets jj snapshot working-copy files. Looking at the graph can therefore
-record edits made outside jk, just as an ordinary `jj log` can. Moving the cursor, marking
-revisions, and opening a confirmation do not themselves apply a history rewrite.
+Keys you press directly only move, read or mark. Everything else is in one of three menus, which
+work the same on every screen that has them:
 
-## Find a control
+| Key | Menu | Rows in the log                                                                      |
+| --- | ---- | ------------------------------------------------------------------------------------ |
+| `g` | Go   | log, home, status, bookmarks, workspaces, operation log, command history, first row  |
+| `a` | Act  | describe, new, edit, squash, rebase, abandon, restore, undo, redo                    |
+| `v` | View | jj's own diff, evolog, log template                                                  |
 
-Press `?` for the active view's help. The keys in the footer belong to the active view or dialog;
-uppercase and lowercase keys have different meanings. For example, `r` refreshes the log, `R` starts
-rebase, and `a r` means press `a` to open the action menu, then `r` to choose Restore.
+Press the letter beside a row, or choose it with `j`/`k` and `Enter`. In the `a` menu each row also
+says whether it runs now or shows a preview first. Only New, Edit, and abandoning an empty change
+run without asking.
 
-From the log, `a` opens the action menu. Move with `j`/`k` and press `Enter`, or press the key shown
-beside an action. `Esc` closes the menu. The menu states whether an action runs immediately or opens
-a confirmation. New, Edit, Undo, Redo, and abandonment of an empty change run immediately.
+<img src="../../assets/v0.4/jk-actions.png" alt="The action menu, where each row says whether it runs now or previews" width="1196" height="666" loading="lazy" />
 
-From the log, `B` opens bookmarks, `W` opens workspaces, `o` opens the operation log, and `C` opens
-Command History. `H` switches to the configured default view; `L` switches to explicit log output.
-`q` quits jk. Use `Backspace` to return from an inspection view without quitting.
+Three more keys work everywhere:
 
-## Check a preview before confirming
+- `?` lists every key on the current screen.
+- `Esc` goes back one step: out of a search, then the marks, then the screen. It never quits.
+- `q` closes the top screen, and quits from the first one.
 
-Rebase, squash, restore, bookmark mutations, and remote operations show a command preview. Check the
-repository, operands, scope, and exact command. `Enter` executes it; `Esc` cancels. Arrow keys and
-Page Up/Down scroll a long preview. `y` copies its command line; it does not confirm these previews.
-[Abandon](../shape-changes/#abandon-a-change) and [workspace
-actions](../workspaces/) have their own confirmation controls.
+## Check before you run
 
-After execution, inspect the result in the graph or relevant list. Open `C` to inspect the actual
-argv, diagnostics, and exit status. A history record can link to the resulting jj operation with
-`o`. A success message reports the command's exit status; check the affected changes or files to
-verify its result.
+Rebase, squash, abandon, undo and redo draw their result in the graph before anything happens. Tags
+such as `moves here`, `goes into it` and `conflict` mark what would change, and the exact jj command
+is below. `Enter` runs it and `Esc` cancels.
 
-If a preview no longer matches the work you want to do, cancel and select its operands again. If an
-executed command changed the wrong thing, use [operation recovery](../recovery/) after
-checking what the operation changed.
+If the result isn't what you wanted, `a u` shows what undoing it would bring back.
+[Inspect results and recover](../recovery/) covers more than one step.
 
-## Choose a readable display
+## Match your terminal
 
-The log and normal diff views retain jj's colors and rendered output. Press `V` in the log to change
-its template, or in a diff to change its format. These choices change presentation, not history.
+The log is jj's own output, in your colors. jk tints its bars, selection and panels from your
+terminal's background, and colors code with your terminal's palette.
 
-Dialogs detect the terminal's light or dark background at startup. Override the detection when the
-surface is hard to read:
+If a terminal doesn't report its colors, jk uses a plainer look, and rebase and squash open a review
+dialog instead of drawing their result. You can adjust the look:
 
-```sh
-jk --dialog-theme light
-jk --dialog-theme dark
-```
+| Setting                                   | Effect                                                   |
+| ----------------------------------------- | -------------------------------------------------------- |
+| `jk --dialog-theme light` (or `dark`)     | Sets the dialog background if jk guesses wrong.          |
+| `JK_TINTS=off`                            | Turns off the tints, and the graph previews with them.   |
+| `JK_GRAPH=branch` (or `jj`)               | Joined-up graph lines, or jj's own characters.           |
 
-The setting affects jk dialogs; it does not replace jj's graph colors or your terminal background.
-Enlarge the terminal if a confirmation says it cannot show its decision controls. Do not infer that
-an off-screen command has run.
+## If the wrong repository opens
 
-## Recover from startup or refresh failure
-
-Use `jk -R /path/to/workspace log` to make the repository explicit. In this source version with
-jj 0.45.1, automatic child-workspace selection fails in a repository container without its own
-working copy. The `No working copy.` status is not recognized, so opening the container does not
-select a usable child workspace. This is a
-[startup defect](../audit/#ux-18-container-workspace-resolution).
-
-If the container has a child working directory named `default`, start it explicitly:
+`jk -R PATH` picks a repository or workspace. You need it in a directory that holds several
+workspaces but has no working copy of its own, because jk
+[doesn't find the workspace by itself](../audit/#ux-18-container-workspace-resolution):
 
 ```sh
 jk -R default
-jk -R default workspaces
 ```
 
-Replace `default` with the actual workspace directory, or change into that directory before starting
-jk. Verify the workspace path and working-copy change before running a mutation.
-
-Press `r` to refresh after an external edit. A log refresh runs in the background; you can keep
-moving through the last usable graph. Another `r` supersedes the previous refresh. A failure leaves
-the last usable graph visible and records its diagnostics in Command History. Fix the reported jj or
-repository problem and refresh again; do not interpret retained rows as a fresh successful load.
+Press `r` after something else changes the repository. The log refreshes in the background, and if
+that fails it keeps the last good view and records the error in command history (`g c`).
