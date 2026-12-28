@@ -5,8 +5,8 @@
 #
 # The source checkout supplies the demo repository (scripts/try-repo.sh). Everything lands in
 # target/media/. Look at each image before copying the ones the site uses to public/assets/.
-# Betamax must be 0.6 or newer: older versions don't report the terminal's colors, so jk draws
-# its plain fallback.
+# Betamax must be 0.6.1 or newer: older versions can't record without a margin and padding, and
+# versions before 0.6 also hide the terminal's colors, so jk draws its plain fallback.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export JK_BIN=${JK_BIN:-$(command -v jk)}

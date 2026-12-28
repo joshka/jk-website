@@ -38,7 +38,7 @@ new change appears, so press `Esc` to clear them before the next action.
 The squashed changes are struck out, and the destination is tagged `into this`. If you searched, the
 first `Enter` keeps the match and the next one runs the squash.
 
-<img src="../../assets/v0.4/jk-squash.png" alt="A squash preview: the source is struck out and the destination is tagged" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-squash.png" alt="A squash preview: the source is struck out and the destination is tagged" width="1108" height="578" loading="lazy" />
 
 Squash moves whole changes. For part of one, name the files at the prompt:
 
@@ -54,7 +54,7 @@ to combine them.
 `a a` abandons an empty change with no description at once. Any other change opens a question that
 lists its files, names any bookmark that would be deleted, and strikes the change out in the graph.
 
-<img src="../../assets/v0.4/jk-abandon.png" alt="The abandon question, listing three files and a bookmark that would be deleted" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-abandon.png" alt="The abandon question, listing three files and a bookmark that would be deleted" width="1108" height="578" loading="lazy" />
 
 `Enter` abandons it, `d` shows its diff, `y` copies the command and `Esc` cancels.
 

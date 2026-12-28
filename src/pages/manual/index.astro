@@ -7,8 +7,7 @@ import { chapters, manualLink } from '../../lib/manual';
   description="How to read and reshape a Jujutsu repository with jk."
   eyebrow="Using jk">
   <div class="manual-intro">
-    <p>Move through the log to read changes, and press <kbd>a</kbd> to act on one. Rebase, squash,
-      abandon and undo show their result in the graph before they run.</p>
+    <p>Read changes from the log, and press <kbd>a</kbd> to edit, squash, rebase or undo.</p>
     <a class="manual-start" href={manualLink('start')}>Open your first repository <span aria-hidden="true">→</span></a>
   </div>
   <h2 id="workflows">Learn a task</h2>
@@ -22,9 +21,8 @@ import { chapters, manualLink } from '../../lib/manual';
     ))}
   </ol>
   <h2 id="look-up-a-command">Look up a command</h2>
-  <p>The <a href={manualLink('reference')}>command reference</a> lists each command’s keys, options
-    and effects. It says which have a screen in jk, which run with <code>:</code>, and which need
-    another terminal.</p>
+  <p>The <a href={manualLink('reference')}>command reference</a> has the keys and options for each command,
+    and says which ones need the <kbd>:</kbd> prompt or another terminal.</p>
   <h2 id="known-limits">Known limits</h2>
   <p>jk can’t squash or restore part of a change, resolve conflicts, or push for real yet. The
     <a href={manualLink('audit')}>known issues</a> list the rest, with what to do instead.</p>

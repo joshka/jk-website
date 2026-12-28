@@ -1,6 +1,6 @@
 ---
 title: Start with a repository
-description: Open jk, read the graph, and learn the few keys that work everywhere.
+description: Open jk, find your way around the log, and preview a command before you run it.
 order: 1
 ---
 
@@ -22,7 +22,7 @@ Many keys moved in 0.4: the
 The log fills the top of the window. Below it is the selected change: its description, then its
 files. In a window about 180 columns wide or more, the change moves beside the log.
 
-<img src="../../assets/v0.4/jk-log.png" alt="The log, with the selected change’s description and files below it" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-log.png" alt="The log, with the selected change’s description and files below it" width="1108" height="578" loading="lazy" />
 
 - `j`/`k` or the arrows move, and the change below follows.
 - `J`/`K` scroll the change, and `p` hides it or brings it back.
@@ -33,10 +33,9 @@ files. In a window about 180 columns wide or more, the change moves beside the l
 
 Moving the cursor doesn't change your working copy. That is `@`, and only an action moves it.
 
-## Learn three menus
+## Use the menus
 
-Keys you press directly only move, read or mark. Everything else is in one of three menus, which
-work the same on every screen that has them:
+Most of what jk does is in three menus. These are the entries in the log; other screens have their own:
 
 | Key | Menu | Rows in the log                                                                      |
 | --- | ---- | ------------------------------------------------------------------------------------ |
@@ -48,7 +47,7 @@ Press the letter beside a row, or choose it with `j`/`k` and `Enter`. In the `a`
 says whether it runs now or shows a preview first. Only New, Edit, and abandoning an empty change
 run without asking.
 
-<img src="../../assets/v0.4/jk-actions.png" alt="The action menu, where each row says whether it runs now or previews" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-actions.png" alt="The action menu, where each row says whether it runs now or previews" width="1108" height="578" loading="lazy" />
 
 Three more keys work everywhere:
 
@@ -58,7 +57,7 @@ Three more keys work everywhere:
 
 ## Check before you run
 
-Rebase, squash, abandon, undo and redo draw their result in the graph before anything happens. Tags
+Rebase, squash, abandon, undo and redo first draw their result in the graph. Tags
 such as `moves here`, `goes into it` and `conflict` mark what would change, and the exact jj command
 is below. `Enter` runs it and `Esc` cancels.
 

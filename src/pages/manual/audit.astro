@@ -1,45 +1,25 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import audit from '../../data/manual-ux-audit.json';
-import { manualLink } from '../../lib/manual';
+import Inline from '../../components/Inline.astro';
 import { jkVersion } from '../../lib/release';
-import { checkpointAnchor, media } from '../../lib/manual-media';
 const open = audit.findings.filter((finding) => finding.release_status.state !== 'fixed');
 const fixed = audit.findings.filter((finding) => finding.release_status.state === 'fixed');
-function recordingEvidenceLink(scenarioId?: string, checkpointId?: string) {
-  const recording = media.scenarios.find((scenario) => scenario.id === scenarioId);
-  if (!recording) return undefined;
-  const checkpoint = recording.checkpoints.find((item) => item.id === checkpointId);
-  return `${manualLink('recordings')}#${checkpoint ? checkpointAnchor(recording, checkpoint.id) : recording.id}`;
-}
 ---
 
 <ManualLayout title="Known issues" slug="audit" headings={[]}
-  description={`What still gets in the way in jk ${jkVersion}, and what to do instead.`}>
-  <p>These came from a review of jk 0.3.0. Each was checked again in {jkVersion}: {open.length} remain
-    and {fixed.length} are fixed.</p>
+  description={`Problems in jk ${jkVersion}, and how to work around them.`}>
+  <p>{open.length} of the {audit.findings.length} problems found in a
+    <a href="https://github.com/joshka/jk/blob/main/docs/manual-ux-audit.md">review of jk 0.3.0</a> are still open or only partly
+    fixed.</p>
   {open.map((finding) => (
     <section class="manual-finding" id={finding.id.toLowerCase()}>
       <h2 id={finding.anchor}>{finding.release_status.title}</h2>
       <p class="manual-finding-status"><span class="manual-badge">{finding.id}</span>{' '}
         {finding.release_status.state === 'narrowed' ? 'Partly fixed' : 'Open'}</p>
-      <p>{finding.release_status.note}</p>
-      <details class="manual-media-details"><summary>The original 0.3.0 finding and proposal</summary>
-        <dl>
-          <dt>Seen in 0.3.0</dt><dd>{finding.observed_result}</dd>
-          <dt>Proposal</dt><dd>{finding.proposal}</dd>
-        </dl>
-        <ul>{finding.evidence.map((evidence) => (
-          <li>{evidence.kind === 'source'
-            ? <a href={evidence.url}>{evidence.path}:{evidence.line}</a>
-            : <>{recordingEvidenceLink(evidence.scenario_id, evidence.checkpoint_id)
-              ? <a href={recordingEvidenceLink(evidence.scenario_id, evidence.checkpoint_id)}>{evidence.scenario_id}</a>
-              : evidence.scenario_id} · {evidence.checkpoint_id}</>}
-          </li>
-        ))}</ul>
-      </details>
+      <p><Inline text={finding.release_status.note} /></p>
     </section>
   ))}
   <h2 id="fixed">Fixed since 0.3.0</h2>
-  <ul>{fixed.map((finding) => <li id={finding.id.toLowerCase()}>{finding.release_status.note}</li>)}</ul>
+  <ul>{fixed.map((finding) => <li id={finding.id.toLowerCase()}><Inline text={finding.release_status.note} /></li>)}</ul>
 </ManualLayout>

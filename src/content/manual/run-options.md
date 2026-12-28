@@ -33,5 +33,5 @@ has to merge. Restore doesn't offer this, because `@` could be a different chang
 
 ## Allow an immutable rewrite
 
-jj protects changes such as those on `main`. This lets one command rewrite them. It also gives you a
-different `main` from everyone else's, so be sure that's what you want.
+jj protects changes such as those on `main`. This lets one command rewrite them. If you rewrite
+a change that others already have, your `main` and theirs will differ.

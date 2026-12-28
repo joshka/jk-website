@@ -1,0 +1,7 @@
+---
+/** Text with `backticked` parts shown as code. */
+import { inlineParts } from '../lib/inline';
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{inlineParts(text).map((part) => (part.code ? <code>{part.text}</code> : <>{part.text}</>))}

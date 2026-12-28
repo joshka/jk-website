@@ -1,12 +1,19 @@
-# The homepage animation. Run it with scripts/record-media.sh.
-Output target/media/jk-home.gif
+# The homepage animation. Run it with scripts/record-media.sh. WebP keeps the corners and captions
+# smooth on any background; GIF can't.
+Output target/media/jk-home.webp
+Set WebpQuality 85
 
 Set Shell "bash"
 Set Theme "Aardvark Ink"
 Set Columns 100
 Set Rows 30
 Set FontSize 18
-Set Padding 16
+# The site shows these on its own background, so leave out Betamax's backdrop and padding.
+Set Padding 0
+# The bottom margin keeps the key labels off the edge.
+Set Margin "0 0 6 0"
+Set MarginFill transparent
+Set Shadow false
 Set CursorBlink false
 Set Framerate 15
 Set TypingSpeed 24ms
@@ -22,9 +29,9 @@ Enter
 Wait+Screen "JK_FIXTURE_READY"
 Type@0ms "clear; exec \"$bin\" -n 9"
 Enter
-Wait+Screen "Add an endpoint"
+Wait+Screen "TODO: pause an endpoint"
+Caption "The selected change is shown below the log."
 Show
-Caption "The change under the cursor is always in view."
 Sleep 1500ms
 Type "j"
 Sleep 900ms
@@ -32,7 +39,7 @@ Type "j"
 Sleep 1800ms
 Screenshot target/media/check-home-log.png
 
-Caption "Enter reads it on the whole screen."
+Caption "Enter opens it full screen."
 Enter
 Sleep 2200ms
 Type "}"
@@ -41,7 +48,7 @@ Escape
 Wait+Screen "Add an endpoint"
 Sleep 800ms
 
-Caption "a acts on it. Each row says whether it asks first."
+Caption "a lists what you can do with it."
 Type "j"
 Sleep 600ms
 Type "a"
@@ -49,7 +56,7 @@ Wait+Screen "rebase"
 Sleep 2s
 Screenshot target/media/check-home-actions.png
 
-Caption "A rebase shows where everything would go before it runs."
+Caption "Pick a destination and check the graph."
 Type "r"
 Wait+Screen "with descendants"
 Sleep 1200ms
@@ -65,7 +72,7 @@ Caption "Enter runs it."
 Enter
 Wait+Screen "undo"
 Sleep 1800ms
-Caption "Undo shows what would come back."
+Caption "Undo has a preview too."
 Type "au"
 Sleep 2500ms
 Screenshot target/media/check-home-undo.png

@@ -1,24 +1,25 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import { commands, coverage, supportLabel } from '../../lib/manual-data';
+import Inline from '../../components/Inline.astro';
 import { manualLink } from '../../lib/manual';
 import { recordingsAreCurrent } from '../../lib/manual-media';
 const families = [...new Set(commands.map((command) => command.family))];
 ---
 
 <ManualLayout title="Command reference" slug="reference"
-  description="Look up a command: its keys, options and effects, and whether jk has a screen for it.">
+  description="Keys, options and limits for each command.">
   <p>This reference describes jk {coverage.source_version} with jj {coverage.jj_version}.
-    <strong>Native</strong> means jk provides the interaction. <strong>Command mode</strong> means
-    an explicit command can run through <code>:</code>. <strong>Outside jk</strong> identifies forms
-    that need a normal terminal or are not available as a jk interaction.</p>
+    Entries marked <strong>jk screen</strong> have their own
+    screen or key. For <strong>: prompt</strong> entries, press <kbd>:</kbd> and type the command. <strong>Not in jk</strong>
+    means you need another terminal.</p>
   <div class="manual-filter" data-reference-filters>
     <label>Find a command or task
       <input type="search" placeholder="rebase, fileset, undo…" data-command-search autocomplete="off" />
     </label>
     <label>Support
       <select data-command-support aria-label="Support">
-        <option value="">All forms</option>
+        <option value="">Everything</option>
         {Object.entries(supportLabel).map(([value, label]) => <option value={value}>{label}</option>)}
       </select>
     </label>
@@ -28,33 +29,22 @@ const families = [...new Set(commands.map((command) => command.family))];
       </select>
     </label>
   </div>
-  <p class="manual-result-count" aria-live="polite" data-command-count>{commands.length} forms</p>
+  <p class="manual-result-count" aria-live="polite" data-command-count>{commands.length} entries</p>
   {commands.map((command) => (
     <section class="manual-command" id={command.id} data-command
       data-family={command.family} data-support={command.support}
       data-search={`${command.title} ${command.jj_form} ${command.intent} ${command.entry_points.join(' ')} ${command.options.join(' ')}`.toLowerCase()}>
       <header><h2>{command.title}</h2><span class="manual-badge" data-support={command.support}>{supportLabel[command.support]}</span></header>
       <p><code>{command.jj_form}</code></p>
-      <p>{command.intent}</p>
+      <p><Inline text={command.intent} /></p>
       <dl>
         <dt>In jk</dt><dd>{command.entry_points.map((entry) => <p><code>{entry}</code></p>)}</dd>
         {command.options.length > 0 && <><dt>Options</dt><dd>{command.options.map((option) => <><code>{option}</code>{' '}</>)}</dd></>}
-        <dt>Result</dt><dd>{command.result}</dd>
-        {command.affected_objects.length > 0 && <><dt>Affects</dt><dd>{command.affected_objects.join(', ')}</dd></>}
+        <dt>Result</dt><dd><Inline text={command.result} /></dd>
       </dl>
-      {command.limitations.length > 0 && <ul>{command.limitations.map((limitation) => <li>{limitation}</li>)}</ul>}
-      <details class="manual-reference-details">
-        <summary>Starting state, verification, and recovery</summary>
-        <dl>
-          <dt>Before</dt><dd>{command.starting_state}</dd>
-          <dt>Verify</dt><dd>{command.verification}</dd>
-          <dt>Cancel</dt><dd>{command.cancel}</dd>
-          <dt>Failure</dt><dd>{command.failure}</dd>
-          <dt>Recover</dt><dd>{command.recovery}</dd>
-        </dl>
-      </details>
+      {command.limitations.length > 0 && <ul>{command.limitations.map((limitation) => <li><Inline text={limitation} /></li>)}</ul>}
       <p class="manual-reference-links">
-        <a href={manualLink(command.manual_slug)}>Read the workflow →</a>
+        <a href={manualLink(command.manual_slug)}>Read the chapter →</a>
         {recordingsAreCurrent && command.scenario_ids.length > 0 && <span> · <a href={`${manualLink('recordings')}#${command.scenario_ids[0]}`}>Recording</a></span>}
         {command.finding_ids.map((id) => <span> · <a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></span>)}
       </p>
@@ -77,7 +67,7 @@ const families = [...new Set(commands.map((command) => command.family))];
         || Boolean(family.value && row.dataset.family !== family.value);
       if (!row.hidden) visible++;
     }
-    count.textContent = `${visible} of ${rows.length} forms${visible === 0 ? ' · Try a shorter search or another filter.' : ''}`;
+    count.textContent = `${visible} of ${rows.length} entries${visible === 0 ? ' · Try a shorter search or another filter.' : ''}`;
   }
   function revealTarget() {
     const target = document.querySelector<HTMLElement>(':target');

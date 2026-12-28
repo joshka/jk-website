@@ -1,18 +1,18 @@
 ---
 title: Read changes and compare content
-description: Read a change full screen, move between changes, compare revisions, and see how a change evolved.
+description: Read a change full screen, compare revisions, and see earlier versions of a change.
 order: 2
 ---
 
-The selected change is always in view under the log. When you need more room, `Enter` gives it the
-whole screen.
+The log shows the selected change below it. This chapter covers reading one full screen, comparing
+revisions, and finding changes.
 
 ## Read a change on the whole screen
 
 `Enter` starts at the description and `d` starts at the first file. The diff has line numbers, code
 is colored by language, and the words that changed are marked.
 
-<img src="../../assets/v0.4/jk-read.png" alt="A change on the whole screen, with a colored Rust diff" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-read.png" alt="A change on the whole screen, with a colored Rust diff" width="1108" height="578" loading="lazy" />
 
 | Key           | What it does                                             |
 | ------------- | -------------------------------------------------------- |
@@ -59,7 +59,7 @@ out. `Enter` or `l` on it opens them, and `h` or `Esc` returns.
 `v t` switches the log template. To see different changes, start with a revset, such as
 `jk log -r 'mine()'`.
 
-## See how a change got here
+## See earlier versions of a change
 
 `v e` opens the evolog: the earlier versions of the change, before each describe, rebase or squash.
 To compare two of them, copy their commit IDs into `:interdiff --from OLD --to NEW`.
@@ -68,5 +68,6 @@ The [operation log](../recovery/) is different. It records what happened to the 
 
 ## Check the working copy
 
-`g s` shows `jj status`. It is always about this workspace's `@`, whatever is selected in the log.
+`g s` shows `jj status`. That is this workspace's `@`, not the change selected in
+the log.
 From the shell, `jk status 'glob:src/**'` limits it to some files.
