@@ -51,7 +51,7 @@ Bookmark create, move and delete, and fetch and push, are refused here. Use the
 !cargo test
 ```
 
-There's no shell, so `$`, `|` and `>` are passed on as they are. Ask for one when you want it:
+There's no shell, so `$`, `|` and `>` are passed on as they are. To use them, run a shell:
 
 ```text
 !sh -c 'git log --oneline | head -n 5'

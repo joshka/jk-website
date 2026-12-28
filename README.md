@@ -74,7 +74,7 @@ change through the existing Pages workflow.
 - Keep image and video assets Git LFS-backed.
 - Do not copy these assets into the main `jk` repository.
 - The homepage and manual stills come from `tapes/`. Record them with a released jk and
-  [Betamax](https://www.joshka.net/betamax/) 0.6 or newer, as older versions show jk's plain look:
+  [Betamax](https://www.joshka.net/betamax/) 0.6.1 or newer:
 
   ```sh
   JK_BIN=/path/to/jk JK_SOURCE_REPO=/path/to/jk-checkout scripts/record-media.sh

@@ -13,11 +13,10 @@ const headings = groups.map((group) => ({ depth: 2, slug: group, text: group.rep
   description="Watch jk do each task in a real repository.">
   {!recordingsAreCurrent && <div class="manual-callout">
     <strong>These show jk {recordedVersion}</strong>
-    <p>jk {jkVersion} looks different and many of its keys moved. The results are still right, but
-      follow the <a href={manualLink()}>manual</a> for the keys.</p>
+    <p>jk {jkVersion} looks different, and many keys have moved. Use the keys in the <a href={manualLink()}>manual</a> instead.</p>
   </div>}
-  <p>Each one starts in a new throwaway repository, and checks at the end that the repository
-    changed as it should. Open one for its screenshots, terminal text and the exact versions used.</p>
+  <p>Each recording runs in a new test repository. Afterwards a script checks that the repository
+    changed as expected. Screenshots, terminal text and tool versions are listed under each one.</p>
   <div class="manual-filter">
     <label>Find a recorded task<input type="search" placeholder="squash, bookmark, recovery…" data-recording-search /></label>
   </div>

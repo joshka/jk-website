@@ -1,6 +1,6 @@
 ---
 title: Inspect results and recover
-description: Undo with a preview, read what a command did, and go back further when one step isn't enough.
+description: Undo and redo, read a command's output, and return to an earlier operation.
 order: 7
 ---
 
@@ -27,14 +27,14 @@ workspace made.
 
 The list is gone when you quit. Text that looks like a password or token is hidden.
 
-<img src="../../assets/v0.4/jk-history.png" alt="Command history, with the output of jj undo below" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-history.png" alt="Command history, with the output of jj undo below" width="1108" height="578" loading="lazy" />
 
 ## Browse the operation log
 
 `g o` lists what has happened to the repository, across sessions and tools. What the selected operation
 changed is shown below. `Enter` gives it the whole screen, and `d` shows its diff.
 
-<img src="../../assets/v0.4/jk-operations.png" alt="The operation log, with what the selected operation changed below" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-operations.png" alt="The operation log, with what the selected operation changed below" width="1108" height="578" loading="lazy" />
 
 ## Go back further
 

@@ -1,6 +1,6 @@
 ---
 title: Move work with rebase
-description: Choose what moves and where, and see the result in the graph before it runs.
+description: Choose what moves and where, and preview the result in the graph.
 order: 4
 ---
 
@@ -14,7 +14,7 @@ order: 4
 If you searched, the first `Enter` keeps the match and the next one runs the rebase. `Esc` clears the
 search before it cancels.
 
-<img src="../../assets/v0.4/jk-rebase.png" alt="A rebase preview, with the moved change and its destination tagged in the graph" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-rebase.png" alt="A rebase preview, with the moved change and its destination tagged in the graph" width="1108" height="578" loading="lazy" />
 
 ## Choose what moves
 
@@ -62,4 +62,4 @@ destination first, then check the source, destination and command in the dialog.
 
 ## Undo a rebase
 
-Press `a u`. The graph shows what would come back, and `Enter` does it.
+Press `a u`, check the preview, and press `Enter`.

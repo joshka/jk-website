@@ -3,7 +3,7 @@ export { coverage };
 export const commands = coverage.commands;
 export const scenarios = coverage.scenarios;
 export const supportLabel: Record<string, string> = {
-  native: 'Native',
-  'command-mode': 'Command mode',
-  unavailable: 'Outside jk',
+  native: 'jk screen',
+  'command-mode': ': prompt',
+  unavailable: 'Not in jk',
 };

@@ -6,7 +6,11 @@ Set Theme "Catppuccin Latte"
 Set Columns 100
 Set Rows 30
 Set FontSize 18
-Set Padding 16
+# The site shows these on its own background, so leave out Betamax's backdrop and padding.
+Set Padding 0
+Set Margin 0
+Set MarginFill transparent
+Set Shadow false
 Set CursorBlink false
 Set Framerate 15
 Set TypingSpeed 24ms

@@ -10,7 +10,7 @@ one's changes since trunk are below. `Enter` gives those changes the whole scree
 A remote bookmark is left out when it matches your local one. Untracked, deleted and conflicted ones
 are listed.
 
-<img src="../../assets/v0.4/jk-bookmarks.png" alt="The bookmark list, with the selected bookmark’s changes below" width="1196" height="666" loading="lazy" />
+<img src="../../assets/v0.4/jk-bookmarks.png" alt="The bookmark list, with the selected bookmark’s changes below" width="1108" height="578" loading="lazy" />
 
 ## Create a bookmark
 

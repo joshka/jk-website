@@ -1,30 +1,27 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
-import { commands, coverage, supportLabel } from '../../lib/manual-data';
+import { commands, supportLabel } from '../../lib/manual-data';
 import { media } from '../../lib/manual-media';
 import { manualLink } from '../../lib/manual';
 const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
 ---
 
 <ManualLayout title="Coverage map" slug="coverage"
-  description="Which commands jk supports, and how each is tested.">
-  <p>Every command and option jk has a screen for, the ones it leaves to <code>:</code>, and the
-    ones it can’t run, with the recording that exercises each.</p>
-  <p>{commands.length} command, option, and interaction entries · {coverage.scenarios.length} scenarios ·
-    {' '}{recorded.size} permanent recordings.</p>
-  <p>Command mode forwards explicit jj commands. Illustrative forwarded forms without a scenario link
-    have not been exercised by this collection; the manual does not claim full jj CLI coverage.</p>
+  description="The commands jk supports, and the recording that tests each one.">
+  <p>{commands.length} commands and options, and the recording that tests each one. The <kbd>:</kbd>
+    prompt passes commands straight to jj, so others work too. Entries without a recording haven’t been
+    tested here.</p>
   <div class="manual-table-scroll" role="region" aria-label="Command coverage" tabindex="0">
   <table>
-    <caption class="sr-only">Command forms, support, workflow guides, scenarios, and UX findings</caption>
-    <thead><tr><th scope="col">Form</th><th scope="col">Support and guide</th><th scope="col">Scenarios</th><th scope="col">Known issues</th></tr></thead>
+    <caption class="sr-only">Commands, support, chapters, recordings and known issues</caption>
+    <thead><tr><th scope="col">Command</th><th scope="col">Support and guide</th><th scope="col">Recordings</th><th scope="col">Known issues</th></tr></thead>
     <tbody>{commands.map((command) => (
       <tr>
         <td><a href={`${manualLink('reference')}#${command.id}`}>{command.title}</a><br /><code>{command.jj_form}</code></td>
         <td><span class="manual-badge" data-support={command.support}>{supportLabel[command.support]}</span><br /><a href={manualLink(command.manual_slug)}>{command.manual_slug.replaceAll('-', ' ')}</a></td>
         <td>{command.scenario_ids.length > 0
           ? command.scenario_ids.map((id) => <p><a href={`${manualLink('recordings')}#${id}`}>{id}</a></p>)
-          : command.support === 'unavailable' ? 'Outside the native workflow' : 'Forwarded example; no exact-form recording'}</td>
+          : command.support === 'unavailable' ? 'Not in jk' : 'Not tested'}</td>
         <td>{command.finding_ids.length > 0
           ? command.finding_ids.map((id) => <p><a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></p>)
           : 'None'}</td>

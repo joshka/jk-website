@@ -63,9 +63,9 @@
 .manual-arrow { margin-left: auto; padding-left: 12px; }
 .manual-start { display: inline-flex; gap: 30px; align-items: center; padding: 12px 0; font-weight: 550; }
 .manual-shell :focus-visible { outline: 2px solid var(--manual-accent); outline-offset: 4px; }
-.manual-prose p > img, .manual-prose > img { display: block; width: 100%; height: auto; margin: 26px 0; border: 1px solid var(--color-line-2); border-radius: 10px; }
+.manual-prose p > img, .manual-prose > img { display: block; width: 100%; height: auto; margin: 26px 0; }
 .manual-media { margin: 28px 0; }
-.manual-media video, .manual-media img { display: block; width: 100%; border: 1px solid #ffffff20; background: #11141b; border-radius: 5px; }
+.manual-media video, .manual-media img { display: block; width: 100%; }
 .manual-media figcaption { margin-top: 12px; font-size: 12px; line-height: 1.65; color: #93a3b5; }
 .manual-media-details { font-size: 12px; }
 .manual-media-details summary { color: var(--manual-accent); cursor: pointer; }
