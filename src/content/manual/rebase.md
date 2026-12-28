@@ -1,91 +1,65 @@
 ---
 title: Move work with rebase
-description: Choose a source scope, a destination, and a placement before rewriting the graph.
+description: Choose what moves and where, and see the result in the graph before it runs.
 order: 4
 ---
 
-Use rebase to move work to a different point in the graph. Start with a mutable source and a visible
-destination. Inspect their descriptions and diffs first. Separate filesystem workspaces share the
-repository graph, so a rebase can affect work in another workspace.
+1. Select the change to move, or mark several with `Space`.
+1. Press `a r`.
+1. Move to the destination with `j`/`k`, or find it with `/`.
+1. Check the graph. Moved changes are tagged `moves here`, dotted lines aren't real yet, and new
+   conflicts are labeled.
+1. Press `Enter` to run it, or `Esc` to cancel.
 
-## Move one change onto a new parent
+If you searched, the first `Enter` keeps the match and the next one runs the rebase. `Esc` clears the
+search before it cancels.
 
-For a change that needs a different parent while its descendants remain at the old location:
+<img src="../../assets/v0.4/jk-rebase.png" alt="A rebase preview, with the moved change and its destination tagged in the graph" width="1196" height="666" loading="lazy" />
 
-1. Press `c` to clear marks, select the source, and press `R`.
-1. In the destination picker, keep **revision** scope and **onto** placement.
-1. Move with `j`/`k` or Up/Down to the destination. `/` searches the visible candidates by description
-   or commit ID; finish the search before choosing mode keys.
-1. Press `Enter` to open the preview. Check Source, Source role, Destination, Destination role, and
-   the exact command.
-1. Press `Enter` again to execute, or `Esc` to cancel.
-1. Inspect the source's new parent edge and the old location's descendants. Open `C`, then `o` on the
-   mutation record, to inspect the resulting operation.
+## Choose what moves
 
-With no marks, the cursor supplies the source. An alternative is to mark one source with `Space`,
-move the cursor to the intended destination, and press `R`; the picker starts from that destination.
-Multiple marks are rejected. Clear the extra marks and reopen the picker.
+| Key | Moves             | jj flag | Good to know                                                    |
+| --- | ----------------- | ------- | --------------------------------------------------------------- |
+| `r` | This change       | `-r`    | The default. Its descendants stay, on its old parents.          |
+| `s` | With descendants  | `-s`    | Use this to move a stack from the selected change up.           |
+| `b` | Its branch        | `-b`    | Includes ancestors that the destination doesn't have.           |
 
-The default command uses `jj rebase -r SOURCE -o DESTINATION`. It moves the source revision and
-reconnects its descendants to its old parents. If you mean to move a stack together, change the
-source scope before confirming.
+## Choose where it goes
 
-## Choose the source scope
+| Key | Place  | jj flag | Good to know                                                       |
+| --- | ------ | ------- | ------------------------------------------------------------------ |
+| `o` | Onto   | `-o`    | The default. The destination becomes the parent.                   |
+| `A` | After  | `-A`    | The destination's existing children move on top of what you moved. |
+| `B` | Before | `-B`    | The destination and everything above it move on top of it.         |
 
-Choose how much history to move with these keys. Finish any active search first.
+Workspaces share one graph. Moving changes with After or Before can rewrite work that is checked out
+in another workspace, so check the graph for it.
 
-| Key | Scope       | jj form     | Affected work                             |
-| --- | ----------- | ----------- | ----------------------------------------- |
-| `r` | Revision    | `-r SOURCE` | The selected revision.                    |
-| `b` | Branch      | `-b SOURCE` | The branch relative to the destination.   |
-| `s` | Descendants | `-s SOURCE` | The source and all of its descendants.    |
+## Rebase onto several changes
 
-Revision scope reconnects descendants to the old parents. Branch scope is destination-relative and
-includes applicable ancestors and descendants. Choosing a different destination can change which
-ancestors belong to the moved branch. Descendants scope starts at the selected source. Check the
-broader graph before using either one; selecting a single row does not limit these modes to a single
-change.
+Press `Space` on a destination to keep it, then move to another. The changes end up as a merge of
+all of them.
 
-## Choose where to insert it
+## If the destination isn't listed
 
-Each source scope can be combined with each of these placement modes:
+Rebase offers only the changes the log is showing. Cancel, start jk with a wider log, such as
+`jk log -r 'all()'`, and try again. Or name both at the prompt:
 
-| Key | Placement | jj form          | Consequence                                    |
-| --- | --------- | ---------------- | ---------------------------------------------- |
-| `o` | Onto      | `-o DESTINATION` | The destination becomes the new parent.        |
-| `A` | After     | `-A DESTINATION` | Also rewrites existing descendants.            |
-| `B` | Before    | `-B DESTINATION` | Also rewrites the destination and descendants. |
+```text
+:rebase -s SOURCE -o DESTINATION
+```
 
-After and Before can rewrite changes associated with other workspaces. A sibling workspace does not
-isolate its history from those graph changes. If you only want to start new work from an existing
-change, use [New](../shape-changes/#start-a-new-change).
+## If jj refuses
 
-## Cancel or correct the selection
+The panel shows jj's reason, and `Enter` does nothing. The usual one is that the change is immutable,
+for example because it's on `main`. If you mean to rewrite it, `f` opens a review with
+[run options](../run-options/), where you can allow it for this one command.
 
-`Esc` while searching exits search. `Esc` outside search closes the picker. `Esc` from the command
-preview cancels the pending command; no rebase is submitted. Opening the picker and preview does not
-rewrite the graph, although ordinary log loading can snapshot working-copy edits.
+## If your terminal shows a dialog instead
 
-The picker searches the currently visible log and selects one destination. If the target is missing,
-cancel, widen or change the log scope, then begin again. The picker
-[cannot accept an arbitrary repository-wide revset](../audit/#ux-07-rebase-destination-discovery).
-Multiple destinations and an interactive graph preview are unavailable.
+Terminals that don't report their colors get a review dialog, not a graph preview. Choose the
+destination first, then check the source, destination and command in the dialog.
 
-The source and destination are resolved to full commit IDs in the preview. Moving the cursor later
-cannot retarget that preview. Concurrent jj work can still change the repository while you are
-reading it; cancel and refresh when the surrounding graph no longer matches your intent.
+## Undo a rebase
 
-## Diagnose and recover
-
-Immutable revisions remain protected by jj. A rejection is recorded in `C` with diagnostics. If a
-rewrite of immutable history is intentional, open `o` from the preview for [Run
-Options](../run-options/), enable the override, apply it, and review the changed command
-before confirming. An override is not needed for ordinary mutable work.
-
-A successful rebase can produce content conflicts. Inspect the moved changes' diffs and `s` for the
-working copy. Native conflict resolution and foreground merge-tool handoff are unavailable. Resolve
-outside jk, then refresh and inspect the result.
-
-For an unintended successful rebase, inspect its operation in Command History before using Undo. If
-other operations occurred afterward, inspect the [operation log](../recovery/) to choose which
-operation to reverse; repeated undo can affect unrelated work.
+Press `a u`. The graph shows what would come back, and `Enter` does it.

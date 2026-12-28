@@ -1,142 +1,72 @@
 ---
-title: Inspect changes and compare content
-description: Review the graph, revision details, diffs, file changes, and a change's evolution.
+title: Read changes and compare content
+description: Read a change full screen, move between changes, compare revisions, and see how a change evolved.
 order: 2
 ---
 
-In an existing jj repository, use the log to choose `@` or another visible revision, `Enter` to read
-its details, and `d` to review its content. `Backspace` returns to your previous place in the preceding
-view. In ordinary rendered inspection output, `Esc` quits jk; dialogs and search prompts handle it
-separately.
+The selected change is always in view under the log. When you need more room, `Enter` gives it the
+whole screen.
 
-## Read more or less graph detail
+## Read a change on the whole screen
 
-Start explicit log output with a limit or a jj template:
+`Enter` starts at the description and `d` starts at the first file. The diff has line numbers, code
+is colored by language, and the words that changed are marked.
 
-```sh
-jk log -n 40
-jk log -T 'builtin_log_oneline'
-```
+<img src="../../assets/v0.4/jk-read.png" alt="A change on the whole screen, with a colored Rust diff" width="1196" height="666" loading="lazy" />
 
-The top-level `jk -n 40` limits the configured default view. A limit on `jk log` takes precedence
-over a top-level limit. `H` returns to the configured default command, while `L` chooses explicit
-`jj log`.
+| Key           | What it does                                             |
+| ------------- | -------------------------------------------------------- |
+| `j` / `k`     | Scroll. `Space` and `b` move a page.                     |
+| `J` / `K`     | Read the next or previous change.                        |
+| `[` / `]`     | Go to the previous or next file.                         |
+| `{` / `}`     | Go to the previous or next hunk.                         |
+| `f`           | List the files. `Enter` goes to one.                     |
+| `s`           | Put old and new side by side. Needs about 106 columns.   |
+| `/`           | Search. Case matters here, unlike in the log.            |
+| `a`           | Open the same actions as in the log.                     |
+| `Esc`         | Clear the search, then go back.                          |
 
-Press `V`, select Template, and press `Enter`. Choose configured, comfortable, compact, compact with
-full descriptions, detailed, oneline, or redacted, then press `Enter` to load it. A custom template
-supplied with `-T` remains available in that session's selector. `Esc` closes a selector without
-applying its current choice. Rendering and revision identity are read separately, so changing the
-displayed template does not turn description text into mutation operands.
+Bookmarks, workspaces, operations and past commands open full screen the same way.
 
-Use `l` or Right to expand a revision's inline details and `h` or Left to collapse them. When the
-cursor is on an elided portion of the graph, `Enter` or Right opens its omitted history. `Backspace`
-or Left returns to the preceding graph scope.
+## Use jj's own diff
 
-There is no general revset input for the native log. For an ad hoc query, press `:` and run `log -r
-'mine()'`; its result is captured command output. It does not become a navigable native log. To make
-a revision available to a native picker, first make it visible through the configured log scope or a
-broader log view.
+`v d` shows the change as `jj diff` prints it, in the format you configured or through a tool such as
+[difftastic](https://difftastic.wilfred.me.uk/). Press `v` there to switch between patch, summary,
+stat, types, name only, git and color words.
 
-## Review revision details and status
+`[`, `]` and `f` move by file, `h` and `l` fold one, and `z` folds them all. File keys need jj's color-words format,
+and [hunk keys do nothing in this view](../audit/#ux-17-diff-format-navigation). To move by hunk,
+read the change with `d` instead.
 
-From the log, press `Enter` on the change to see jj's description and patch. To start directly with
-one or several revisions, use:
+From the shell, the same screen compares any two revisions:
 
 ```sh
-jk show @
-jk show @ @-
-```
-
-Press `s` from the log to see the working-copy status. The cursor does not change which workspace
-status describes. A startup status command can narrow the displayed files:
-
-```sh
-jk status
-jk status 'glob:src/**'
-```
-
-Status filesets filter the report; they do not select content for a later squash or restore. Compare
-status with `d` on `@` when you need to see the content behind a changed filename.
-
-In rendered inspection views, `j`/`k`, Page Up/Down, and `g`/`G` move through the output. `/` opens
-search; enter text and press `Enter`, then use `n`/`N` to visit matches. `Esc` closes the search
-prompt. `r` reloads the same query.
-
-## Compare one change or two trees
-
-From the log, `d` compares the selected change with its parent content. These startup forms make the
-comparison explicit:
-
-```sh
-jk diff
 jk diff -r @-
-jk diff @-
-jk diff --from @- --to @
+jk diff --from main --to @
+jk diff --from main --to @ --stat
 ```
 
-Bare `jk diff` uses `@`. The positional revision is a compatibility form of `-r`. A two-tree
-comparison requires both `--from` and `--to`; it cannot be combined with a revision operand. The
-comparison displays what differs between the trees, which can differ from a change's own patch when
-the two revisions are on different branches.
+To limit a diff to some files, use the prompt: `:diff -r @ src`.
 
-The diff title identifies the revision or from/to pair. For file navigation and folding, press `V`
-and choose Color words:
+## Find a change in the log
 
-1. Press `f` to choose a file from the file list; move with the arrows and press `Enter`.
-1. Use `[` and `]` to move between files.
-1. Press `h` to fold the current file or `l` to unfold it.
-1. Use Ctrl-Left or Ctrl-Right to fold or unfold all files, and `<`/`>` to scroll horizontally.
-1. Search with `/`, `Enter`, then `n`/`N` when the patch is too large to read linearly.
+`/` searches the rows you can see. In 0.4.0 it misses descriptions on lines where one
+branch joins another, even though it underlines them.
 
-Folding and file selection change only the display. They do not stage files or narrow a mutation.
-`Esc` closes the file list without changing the chosen file.
+`l` and `h` unfold and fold a change's details in place. A `~` row stands for changes the log leaves
+out. `Enter` or `l` on it opens them, and `h` or `Esc` returns.
 
-## Change the diff format
+`v t` switches the log template. To see different changes, start with a revset, such as
+`jk log -r 'mine()'`.
 
-Press `V` in a diff and choose its format. The query's revision or from/to operands stay the same.
-The startup flags provide the same formats; choose one flag at a time.
+## See how a change got here
 
-| Format       | Startup option  | Use it to see                                      |
-| ------------ | --------------- | -------------------------------------------------- |
-| Patch        | No format flag  | The patch using jj's configured default rendering. |
-| Stat         | `--stat`        | The amount of changed content per file.            |
-| Summary      | `--summary`     | Added, modified, and removed paths.                |
-| Types        | `--types`       | File types before and after the change.            |
-| Name only    | `--name-only`   | Changed paths without patch content.               |
-| Git          | `--git`         | A Git-format patch.                                |
-| Color words  | `--color-words` | Word-oriented changed content.                     |
+`v e` opens the evolog: the earlier versions of the change, before each describe, rebase or squash.
+To compare two of them, copy their commit IDs into `:interdiff --from OLD --to NEW`.
 
-For example, `jk diff --from @- --to @ --stat` summarizes that same comparison. File navigation
-currently recognizes Color words headers. Git-format patches can display correctly while the file
-picker says “No files”; file jumps and folding are unavailable for that format. Select Color words to
-use file controls. Patch depends on jj's configured rendering.
+The [operation log](../recovery/) is different. It records what happened to the whole repository.
 
-The advertised `{`/`}` hunk jumps and `-`/`+` hunk folding do not work on ordinary Color words or Git
-output: the parser requires both Color words file headers and Git-style hunk headers in the same
-output. Use scrolling or search to review the content within a file. These are tracked as a
-[format-navigation defect](../audit/#ux-17-diff-format-navigation).
+## Check the working copy
 
-Native diff startup does not accept fileset operands; use a captured `:diff -r @ 'glob:src/**'` query
-for filtered output.
-
-## Follow a change through rewrites
-
-Select the change in the log and press `v`. The evolution log shows earlier versions of that change,
-which is useful after describe, rebase, squash, or another rewrite. This is the history of a
-change's versions; [Operation Log](../recovery/) records repository operations.
-
-Use the displayed commit IDs to identify versions. To compare their patches, run
-`interdiff --from OLD --to NEW` in command mode, replacing `OLD` and `NEW` with the exact revisions
-you inspected. The result uses captured output with search and return controls; jk has no native
-interdiff picker.
-
-## Verify the query and handle failures
-
-Check the title and `C` history record if the output describes the wrong revision or workspace.
-Cancel a selector with `Esc`; inspection does not need an undo. Ordinary jj inspection can snapshot
-working-copy edits, so operation history may record that snapshot.
-
-A missing or ambiguous revision, invalid template, or invalid fileset is reported by jj. Read the
-retained diagnostics, correct the query, and retry. From captured command output, `e` reopens the
-input. For native startup operands, quit and restart with the corrected arguments. If another
-process rewrote the graph, refresh before choosing a new mutation target.
+`g s` shows `jj status`. It is always about this workspace's `@`, whatever is selected in the log.
+From the shell, `jk status 'glob:src/**'` limits it to some files.

@@ -12,7 +12,7 @@ interface Props {
 }
 const {
   title,
-  description = "jk is a jj-native terminal UI for Jujutsu VCS. It renders Jujutsu log and diff output with change selection, inline descriptions, and manual refresh.",
+  description = "jk is a terminal UI for Jujutsu (jj). It keeps your jj log open, shows the selected change, and draws what a rebase or squash would do before you run it.",
   skipToId = 'main',
 } = Astro.props;
 
@@ -41,7 +41,7 @@ const canonicalBasePathScript = `if (location.pathname === '${baseWithoutSlash}'
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     {!is404 && <meta property="og:url" content={canonicalURL} />}
-    <meta property="og:image" content={new URL(`${base}assets/jk-log.png`, Astro.site)} />
+    <meta property="og:image" content={new URL(`${base}assets/v0.4/jk-log.png`, Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline set:html={canonicalBasePathScript}></script>
   </head>

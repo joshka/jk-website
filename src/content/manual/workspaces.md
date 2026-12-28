@@ -1,107 +1,49 @@
 ---
-title: Work across workspace directories
-description: Inspect, add, rename, update, and forget jj workspaces.
+title: Work across workspaces
+description: Look into, add, rename, update and forget jj workspaces.
 order: 6
 ---
 
-Press `W`, or start with `jk workspaces`, to list the repository's jj workspaces. A workspace is a
-working directory with its own working-copy change. Workspaces share repository history; rewriting
-an ancestor can affect changes used by other workspaces.
+A workspace is a directory with its own working copy. All of a repository's workspaces share one
+graph. Press `g w`, or run `jk workspace list`, to see them.
 
-Start from a working directory or specify one explicitly. With this source version and jj 0.45.1,
-automatic startup from a repository container without a working copy fails to select its child
-workspace. From a container whose working directory is `default`, use `jk -R default workspaces`.
-Replace `default` with the actual directory and verify the selected workspace's path. See the
-[container-startup defect](../audit/#ux-18-container-workspace-resolution).
+## Look into another workspace
 
-## Inspect another workspace without changing directories
+Select it. Its changes since trunk are below the list.
 
-Begin with two workspace entries and select the one you want to inspect.
+- `Enter` reads those changes on the whole screen.
+- `d` shows the diff of its working copy.
+- `v s` shows its status, and `v l` its log.
 
-- Press `l` for its log.
-- Press `Enter` or `s` for its status.
-- Press `d` for its working-copy diff.
-- Press `Backspace` to return to the workspace list, and `r` to refresh that list.
+This doesn't switch jk to that workspace. `:` and `!` still run in the one jk started in, and
+[the prompt doesn't say so](../audit/#ux-12-command-scope-visibility). To work in another one, start
+jk there or with `jk -R PATH`.
 
-These views are scoped to the selected workspace's root. Its log is a rendered inspection view, not
-the main navigable revision log; use explicit `:show scratch@` or `:evolog -r scratch@` commands for
-further inspection, replacing `scratch` with that workspace's name. Check the path in the title
-before acting on what you see. Opening another workspace's status does not switch the shell's
-current directory or the repository used by `:` and `!`. For a command that must operate on that
-directory, specify `-R` explicitly in a jj command or reopen jk with that workspace as its startup
-scope. The [command prompt does not show this
-scope](../audit/#ux-12-command-scope-visibility). If its directory is missing, jk reports
-the error and keeps the list open; restore the directory or choose whether its metadata should be
-forgotten.
+## Add a workspace
 
-Press `a` in the workspace list to open lifecycle actions for the selected workspace.
+1. Press `a a` and type a path, such as `../review`. It is relative to the selected workspace.
+1. Press `Enter`. Check the path, and the commit the workspace would start from.
+1. Press `Enter` to create it.
 
-## Add a workspace for separate work
-
-Choose a workspace to use as the path context. Press `a a`, then enter a destination path such as
-`../review-copy`. A relative destination is resolved against the selected workspace's root. The
-final path component supplies the new workspace name.
-
-1. Read the selected workspace and root in the input form.
-1. Enter the destination and press `Enter` to prepare the command.
-1. Check the resolved destination, name, and exact `jj workspace add` command.
-1. Press `Enter` to execute, or `Esc` to cancel.
-1. Verify the new list row, inspect its status, and check that the directory exists.
-
-The native form supplies the destination and name. Creation revisions, a creation message, or sparse
-patterns require an explicit noninteractive jj command. If you undo an addition, check whether its
-directory remains before removing any files.
-
-An existing destination, name collision, invalid path, or permissions problem can make add fail.
-Read the retained diagnostic and reopen Add to enter a corrected destination. A failed action
-[loses its input draft](../audit/#ux-10-workspace-retry-state). Check whether it created a directory
-before reusing its path.
+The last part of the path becomes the workspace's name. For another starting revision, use the prompt:
+`:workspace add ../review -r main`.
 
 ## Rename a workspace
 
-Select it, press `a r`, and enter the new workspace name. `Enter` prepares the command; another
-`Enter` executes it after review. `Esc` cancels either stage.
+`a r` changes the name that jj uses. The directory keeps its name.
 
-Rename changes jj's workspace name; its directory path stays the same. Verify the new name in the
-list and the same root path in its inspection view. A duplicate name is rejected by jj; the error
-remains available in Command History. Reopen Rename and enter a corrected name; a failed rename
-does not retain the input draft. To reverse an unwanted successful rename, rename it back or inspect
-the operation before selecting recovery.
+If an add or rename fails, for example because the name is taken,
+[you have to type it again](../audit/#ux-10-workspace-retry-state). `g c` has the full error.
 
 ## Update a stale workspace
 
-After a graph rewrite from another workspace, a working directory can be stale relative to the
-repository's current operation. Select that workspace and press `u`, or use `a u`.
+A workspace goes stale when its working copy is rewritten from somewhere else. Select it and press
+`a s`. jk shows the `jj workspace update-stale` command, and `Enter` updates the files on disk.
 
-Read the preview's workspace name and path. `Enter` runs `jj workspace update-stale` with that
-workspace as its repository scope; `Esc` cancels. The command can update that directory's files to
-match its working-copy state.
+## Forget a workspace
 
-After success, open its status and diff and verify that the stale warning is gone and its content is
-correct. If jj reports a missing directory, concurrent change, or another failure, retain the
-message from `C`, resolve the cause, and refresh before retrying. Inspect the operation history
-before reversing a successful update.
+`a f` makes jj stop tracking the workspace. The directory and its files stay on disk, so delete them
+yourself if you don't need them.
 
-## Forget workspace metadata while keeping files
-
-Use Forget when jj should stop tracking a workspace entry. Select it and press `a f`.
-
-The preview names the workspace and explains the metadata scope. Press `Enter` to confirm or `Esc`
-to cancel. The entry disappears from the refreshed list. **Its directory and files remain on disk.**
-This action is separate from abandoning the working-copy change or deleting a directory.
-
-Verify both results: the workspace row is gone, and any files you intended to keep still exist. Keep
-the directory until you have checked the outcome. If you forgot the wrong entry, inspect the
-operation in `C` and use jj operation recovery as appropriate before doing further cleanup.
-
-Workspace confirmations also accept `y` to run and `n` to cancel. Their arrow and Page Up/Down keys
-scroll long command text. If the terminal is too small to display a decision, enlarge it before
-confirming. Run Options does not apply to workspace commands.
-
-## Check failure and recovery in context
-
-Open `C` after a lifecycle action to read its exact repository argument, command, output, and
-status. Use `o` on the record for the captured resulting operation; if none is available, jk opens
-Operation Log. Inspect both the shared graph and the affected directory when recovering. Undoing
-repository metadata cannot be assumed to undo unrelated file edits or remove a directory created by
-add.
+`a u` and `a o` undo and redo here too. They change what jj has recorded, so undoing an add leaves the
+new directory behind.

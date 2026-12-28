@@ -1,6 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import { chapters, manualLink } from '../lib/manual';
+import { jkVersion } from '../lib/release';
 import '../styles/manual.css';
 
 interface Props {
@@ -15,9 +16,9 @@ const navigation = [
   { slug: '', title: 'Overview' },
   ...chapters,
   { slug: 'reference', title: 'Command reference' },
-  { slug: 'recordings', title: 'Recorded workflows' },
+  { slug: 'recordings', title: 'Recordings' },
   { slug: 'coverage', title: 'Coverage map' },
-  { slug: 'audit', title: 'UX findings' },
+  { slug: 'audit', title: 'Known issues' },
 ];
 const currentIndex = chapters.findIndex((chapter) => chapter.slug === slug);
 const previous = chapters[currentIndex - 1];
@@ -28,7 +29,7 @@ const next = currentIndex >= 0 ? chapters[currentIndex + 1] : undefined;
   <div class="manual-shell">
     <aside class="manual-sidebar">
       <a class="manual-wordmark" href={manualLink()}><span>jk</span> / manual</a>
-      <p class="manual-version">0.3.0 source manual</p>
+      <p class="manual-version">jk {jkVersion}</p>
       <details class="manual-nav-disclosure" open>
         <summary>Contents <span aria-hidden="true">⌄</span></summary>
         <nav aria-label="Manual chapters">
