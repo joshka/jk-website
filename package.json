@@ -2,7 +2,7 @@
   "name": "jk-website",
   "type": "module",
   "version": "1.0.0",
-  "packageManager": "pnpm@10.34.10",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=22.23.4"
   },
