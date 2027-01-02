@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2Dl5/rebase",
+  "kind": "run-options",
+  "initial_commit": "747236f08d5ffa707b589d72fc01b5b331da448d",
+  "initial_operation": "ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d0508555dd4400b33acc16411173e1de16f19be94ad06fd1776ae86",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

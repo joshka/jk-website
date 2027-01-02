@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.qqLGiD/repo",
+  "kind": "inspection",
+  "initial_commit": "3cf403fdaa39d45b191a1f9c66e1417dbf289901",
+  "initial_operation": "38aa10162888e33b5b45e02c958a9d6ade4bb1c58d8e7f7f48a6b97dad8458fe52c77eccf4c74f232dbfa1739e4c434d8e13b631dbab48ebaed7d0f119df35f9",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

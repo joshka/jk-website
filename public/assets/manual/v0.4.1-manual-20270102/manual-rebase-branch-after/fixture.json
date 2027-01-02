@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.5x1BOF/workflows.FjAbBt/rebase",
+  "kind": "rebase",
+  "initial_commit": "f3a34fdbbb2290735d25c4d631675cb0742ba5bc",
+  "initial_operation": "0157fea5f49fc3ec7566f338d2625eef543b34121f27ce166e85c54d440fcc8b95ae57e2d8f19f0cf9fc1639cb561382a9faffd8a3ebf20ddd331a3c45328a86",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/restore.VpNBda/workflows.rWwYFC/restore",
+  "kind": "restore",
+  "initial_commit": "1f932e87a6e8e5b0ea3002cfec3c15c4d9862794",
+  "initial_operation": "426b3f310c404cd64337b6ae1bf7057c62f6ebb3764cd85f12504167349ac76fd9bc9877cf8e4012906d2de145663a3c8b3fd6cddd3fd30c52457b86fcaceba8",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

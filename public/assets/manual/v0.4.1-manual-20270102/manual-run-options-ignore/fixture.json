@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9Ho/rebase",
+  "kind": "run-options",
+  "initial_commit": "5dd3a3509a18bf13a56965d4b2df73f1c1df1b50",
+  "initial_operation": "739fcdd0a4c5f1dbadadc3a9f48fd1f5912e869cc94f9a3ef9a06afda4e338990ba314b050d8f936a3758b0c3f597f285702b8911316dae0135b54895f81735c",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

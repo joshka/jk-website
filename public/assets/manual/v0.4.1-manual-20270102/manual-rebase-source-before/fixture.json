@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.nkmxxL/workflows.vl4ePF/rebase",
+  "kind": "rebase",
+  "initial_commit": "2efc60a2941023ed78c933cddbbb3dbf751e1461",
+  "initial_operation": "0c463f5fd20c3fe14a008a73bdece64e183f2083630cbf9182d846c342748a2c9590c941252b8f72e9268f2466bdbaee6b22ede0f7bdccc96995ed69cef96c0d",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

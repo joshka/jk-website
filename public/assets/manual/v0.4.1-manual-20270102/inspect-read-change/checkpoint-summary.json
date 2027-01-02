@@ -1,0 +1,483 @@
+[
+  {
+    "checkpoint": "inspect-read-change-description",
+    "viewport_text": "   jk  show lyuzkrlp                                                                        forecast-demo.R6u4R2\n   Experiment with forecast caching\n\n   lyuzkrlp demo@example.invalid 2026-01-01 12:00:00 b01c3245\n\n \u25be src/cache.js                                                                                     +5 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 export function remember(city, forecast) {\n \u258c  1 + \u2502 const forecasts = new Map();\n \u258c  2 + \u2502\n \u258c  3 + \u2502 export function remember(city, forecast) {\n \u258c  4 + \u2502   forecasts.set(city, forecast);\n \u258c  5 + \u2502 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next change  [/] file  f files  / find  g go  v view  a act  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#5d6372",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "inspect-read-change-files",
+    "viewport_text": "   jk  show lyuzkrlp                                                                        forecast-demo.R6u4R2\n   Experiment with forecast caching\n\n   lyuzkrlp demo@example.invalid 2026-01-01 12:00:00 b01c3245\n\n \u25be src/cache.js                                                                                     +5 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 export function remember(city, forecast) {\n \u258c  1 + \u2502 const forecasts = new Map();\n \u258c  2 + \u2502\n \u258c  3 + \u2502 export function remember(city, forecast) {\n \u258c  4 + \u2502   forecasts.set(city, forecast);\n \u258c  5 + \u2502 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next change  [/] file  f files  / find  g go  v view  a act  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#5d6372",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "inspect-read-change-side-by-side",
+    "viewport_text": "   jk  show lyuzkrlp                                                                        forecast-demo.R6u4R2\n   Experiment with forecast caching\n\n   lyuzkrlp demo@example.invalid 2026-01-01 12:00:00 b01c3245\n\n \u25be src/cache.js                                                                                     +5 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n    new file mode 100644                                \u2502\n  \u22ef export function remember(city, forecast) {          \u2502\n                                                        \u2502\u258c1 const forecasts = new Map();\n                                                        \u2502\u258c2\n                                                        \u2502\u258c3 export function remember(city, forecast) {\n                                                        \u2502\u258c4   forecasts.set(city, forecast);\n                                                        \u2502\u258c5 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next change  [/] file  f files  / find  g go  v view  a act  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#5d6372",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#101829"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#101829"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "inspect-read-change-next",
+    "viewport_text": "   jk  show ylpkuvno                                                                        forecast-demo.R6u4R2\n   Configure request timeouts\n\n   ylpkuvno demo@example.invalid 2026-01-01 12:00:00 5d448c7e\n\n \u25be config.json                                                                                      +4 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n \u258c  1 + \u2502 {\n \u258c  2 + \u2502   \"requestTimeoutMs\": 3000,\n \u258c  3 + \u2502   \"cacheTtlSeconds\": 60\n \u258c  4 + \u2502 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next change  [/] file  f files  / find  g go  v view  a act  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#5d6372",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

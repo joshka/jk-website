@@ -1,0 +1,218 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 69,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    }
+  ],
+  "viewport_text": "   jk  -R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.Ka3wpN/workflows.rT1Wby/workspaces/scr\n   Added regular file ../scratch/KEEP-ME.txt:\n           1: workspace files remain after metadata changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "-R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.Ka3wpN/workflows.rT1Wby/workspaces/scr",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Added regular file ../scratch/KEEP-ME.txt:",
+        3
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   1",
+        4
+      ],
+      ": ",
+      [
+        "workspace files remain after metadata changes",
+        5
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        7
+      ],
+      [
+        "j/k",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        7
+      ],
+      [
+        "/",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        7
+      ],
+      [
+        "space",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        7
+      ],
+      [
+        "g",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        7
+      ],
+      [
+        "r",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        7
+      ],
+      [
+        "Esc",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        7
+      ]
+    ]
+  ],
+  "scrollback": []
+}

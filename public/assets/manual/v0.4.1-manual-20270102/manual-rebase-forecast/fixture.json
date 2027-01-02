@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase-conflict.7E7o0E/workflows.JOoy2R/rebase",
+  "kind": "rebase-conflict",
+  "initial_commit": "84d6b9296cb7b633e875a3ffc9d3f1b6e424c4db",
+  "initial_operation": "3bbc186274c25cc389e785266ad87f34f54e583f1a2fc13c5f50437f1c0f862104d85dad8591dc1670b39c57063f1810965a7d55153d7e669e8cbc110c12d6f4",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

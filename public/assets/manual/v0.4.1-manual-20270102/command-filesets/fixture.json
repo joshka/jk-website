@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.55cnhG",
+  "kind": "command-changes",
+  "initial_commit": "f8803eb8649e2310ca3a368f51c3a4ed3efdaed3",
+  "initial_operation": "36ff50a4dd5e967447752d8753e63c5ada1d25750497ddb5fdf5c21245f372a755e478d51737ca28ba579eb5db16732f8d5a3d7243bd592a8ccd4d5bd4cae8e1",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/squash-multiple.RB2IbZ/workflows.X8J4gH/squash",
+  "kind": "squash-multiple",
+  "initial_commit": "ae423f7caf5ea71fd5018f512495b99e5f34e66a",
+  "initial_operation": "827169b6807364d162315b287f0b6ae678e8acf9e9df4a4d6ac7a722e66db8bf4228ac66a2d586a0b615cbe7b4e9fff63dc9bc97a81d892a6d01edb9042813d0",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

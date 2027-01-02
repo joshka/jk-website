@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/container.X8eCYZ/container/default",
+  "kind": "container",
+  "initial_commit": "031a5ed9dbb8e6ce39bfa024b0b2ac3f1d151919",
+  "initial_operation": "4608454d3f21ae97811ba56d8996475439f1ccbdfa9764541829e47d301daf94e63474435227200c4ed95f7a1568e47913b98e254b4a9604dee49f8a7c18e2d4",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

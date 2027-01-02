@@ -1,0 +1,222 @@
+[
+  {
+    "checkpoint": "workspaces-inspect-status",
+    "viewport_text": "   jk  -R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.Ka3wpN/workflows.rT1Wby/workspaces/scr\n   Working copy changes:\n   A ../scratch/KEEP-ME.txt\n   Working copy  (@) : qvunquuu f273ee42 (no description set)\n   Parent commit (@-): luwxzvzs d2afffb9 Add workspace demo files\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-inspect-diff",
+    "viewport_text": "   jk  -R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.Ka3wpN/workflows.rT1Wby/workspaces/scr\n   Added regular file ../scratch/KEEP-ME.txt:\n           1: workspace files remain after metadata changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#52aa60",
+        "underline": "single"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-inspect-show",
+    "viewport_text": "   jk  show -r scratch@                                                                              repo\n   $ jj show -r scratch@\n\n   Commit ID: f273ee421b931794ea04b89d789ca4498c60f98e\n   Change ID: qvunquuuzsropttptpqryvxmrvskuvzw\n   Author   :<redacted> Author <demo@example.invalid> (2026-01-01 12:00:00)\n   Committer: Alex Developer <alex@example.invalid> (2026-01-01 12:00:00)\n\n       (no description set)\n\n   Added regular file KEEP-ME.txt:\n           1: workspace files remain after metadata changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#52aa60",
+        "underline": "single"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-inspect-evolog",
+    "viewport_text": "   jk  evolog -r scratch@                                                                            repo\n   \u25cb  qvunquuu demo@example.invalid 2026-01-01 12:00:00 scratch@ f273ee42\n   \u2502  (no description set)\n   \u2502  -- operation 6fbe927de347 snapshot working copy\n   \u25cb  qvunquuu/1 demo@example.invalid 2026-01-01 12:00:00 ae4a0d1c (hidden)\n      (empty) (no description set)\n      -- operation 152249469f9d create initial working-copy commit in workspace scratch\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  }
+]

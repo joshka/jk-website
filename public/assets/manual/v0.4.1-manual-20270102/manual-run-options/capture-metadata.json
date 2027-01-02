@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "scenario": {
+    "id": "manual-run-options",
+    "tape": "tapes/manual/rewrite/manual-run-options.tape",
+    "group": "rewrite",
+    "variant": "rewrite-manual-run-options",
+    "video": "manual-run-options.mp4",
+    "checkpoints": [
+      "manual-run-options-initial-preview",
+      "manual-run-options-drawer",
+      "manual-run-options-cancelled-preview",
+      "manual-run-options-applied-preview",
+      "manual-run-options-invalid-operation",
+      "manual-run-options-historical-preview"
+    ],
+    "media_count": 7
+  },
+  "status": "passed",
+  "started_at": "2027-01-02T08:54:04.474641+00:00",
+  "source_tape_sha256": "33f6b513a10a2fe3519cf3deee4bed5aa63fe6ebbd57145eceec1e1f51d4daa5",
+  "provenance": {
+    "recorded_at": "2027-01-02T08:54:04.474662+00:00",
+    "source_repo": "/home/runner/work/jk/jk",
+    "github": {
+      "GITHUB_SHA": "caf6ec3177a78bdd1eea646de61304475febc38c",
+      "JK_PR_HEAD_SHA": "caf6ec3177a78bdd1eea646de61304475febc38c",
+      "GITHUB_REPOSITORY": "joshka/jk",
+      "GITHUB_RUN_ID": "53274689406",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_WORKFLOW": "Betamax",
+      "GITHUB_EVENT_NAME": "push"
+    },
+    "jk": {
+      "invoked_path": "/home/runner/work/jk/jk/target/manual-build/jk",
+      "path": "/home/runner/work/jk/jk/target/manual-build/jk",
+      "sha256": "a9b6cfcef059583d5cdd2903a3497038602d62e739a6ffdc68bc16c231945adf",
+      "version": "jk 0.4.1",
+      "version_exit_code": 0
+    },
+    "jj": {
+      "invoked_path": "/home/runner/.cargo/bin/jj",
+      "path": "/home/runner/.cargo/bin/jj",
+      "sha256": "7febd536e9cbad2353c8ad42e45fc8d48bb49346126dae5f1cf7c985708c7545",
+      "version": "jj 0.48.0-7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
+      "version_exit_code": 0
+    },
+    "rustc": {
+      "invoked_path": "/home/runner/.cargo/bin/rustc",
+      "path": "/home/runner/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc",
+      "sha256": "4b5fa0c9e8728ad557ac46724cfeee63b8e5849dd3c3e93f9f21ff32967730df",
+      "version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+      "version_exit_code": 0
+    },
+    "sources": {
+      "Cargo.toml": "45b6ee1688f524d0870a41237ea4d5d4184be2bde0a541d9f0864caa4c11bbb4",
+      "Cargo.lock": "00b21fc7d6976476867067a483591cca9854bc37297bea155f3dac65341318e7",
+      "crates/jk/src/abandon_confirmation.rs": "5d6050c2eac3df9dc6faf983de83ed1247e28a5903d3f855c4625f131967cd53",
+      "crates/jk/src/actions.rs": "6b14fae5f2ef1c2b79c326f12b60c66154745488d335cdf7a72143e6e78acba8",
+      "crates/jk/src/bookmark_routes.rs": "12b7baafc63dbaaf36cbcc82c0d911ec9887d1ccb59ecbdbb0d7ad204bd59de0",
+      "crates/jk/src/choosing.rs": "465c63f6fbb83b70cac91b599c26b80b5a398067f25db6b62289eae39f316a15",
+      "crates/jk/src/cli.rs": "c092d46764808e583c668d3d6f41d18e4c497bac87552d2e0b3ff3f1cd5501a0",
+      "crates/jk/src/clipboard.rs": "5e5c62156dfc9e4cdda268f2cc523eb5cb98cb24dfcfe2b8df700cd60fdccbd9",
+      "crates/jk/src/command_history.rs": "b442f68204e4eb77106303f404d94032e79003b253338636d9500f514c393923",
+      "crates/jk/src/command_mode.rs": "78ca2e1898118414281d6c4f30873016ce350040fcfe8e59927bcf20d5189f23",
+      "crates/jk/src/description_editor.rs": "20babf27700f4d66cd6087fa71f49db904af5debe2411647ace4c1e9c6113756",
+      "crates/jk/src/forecast.rs": "f4e7e2a88da2cce1a4ff01e867776ba528522a0d0a3c0307d35b8456c5d457b6",
+      "crates/jk/src/key.rs": "afc1ff4a9a368b60155a6cd511cef0e2ac4c4742bb5f718f62e55b15819d5077",
+      "crates/jk/src/main.rs": "63c47a90a9d07d9badd600d9691c2a6bbcdde60186ed9dde04011c20f250aeaf",
+      "crates/jk/src/menus.rs": "36b46e82c9d375c163d6db257346f20bcea1f09cac2e1f29799633ccd12358a3",
+      "crates/jk/src/mutation_preview.rs": "596993f0ec1641dfbb3617ece0caa687963c1d5cbe66239b34b98bed2e25e161",
+      "crates/jk/src/mutations.rs": "378b461d98b2e51bd5349e8922748cbd1f7234ab4ff2bb2c1160bc218d33ebeb",
+      "crates/jk/src/operation_log.rs": "7663522e4cc5d0ece8296b856b3f426741afa62a59683ffd7f6b6b626c340e96",
+      "crates/jk/src/paste.rs": "61fc73bec601aa296bc750d14fc7ddf2435981a425bbe7a10b338ec85b624b47",
+      "crates/jk/src/places.rs": "bfa170998f4d4cbe506b7f8b85cab87338c1b1f0616626c50f56659a3754efc9",
+      "crates/jk/src/reader.rs": "953efcddb28645aaf47d753de004bb158fe0db1dab63548573b65b139360f6e9",
+      "crates/jk/src/rebase.rs": "d68feb937f6ddd390e4fd626e1d5f51e721ab2ccb9e2e87c485dbe06f7469470",
+      "crates/jk/src/recovery.rs": "bde71725bc6cdff32f07ac9846cd2c54c4696497686da3e632c69c0d527e5bce",
+      "crates/jk/src/refresh.rs": "f99fe839b2a2e319d39087fe9513f8fce720e5eebab30e86d9f0e9785f355a24",
+      "crates/jk/src/refresh_runner.rs": "67bc950d4ded933f99aa9824cf4119aef6584abe9df0472209d1e6d35bd2dbd4",
+      "crates/jk/src/rendering.rs": "d40f2d66e740a0aeef7ecdac251ca473243f6b3ba3f3b166c860d455204eb1de",
+      "crates/jk/src/root_views.rs": "3308dfaf828e521617e1c69a49254e179d64548f19fd57e6b15928db1889cbe5",
+      "crates/jk/src/run_options.rs": "67587fba34115923c3c73d17266eff9d1ef9cc42df32f4c7e6dc251cefcf7236",
+      "crates/jk/src/runner.rs": "b4b917003394dae5deda43f00cd1b82b66b5a04c391f16bfc070b15464182d24",
+      "crates/jk/src/squash.rs": "b466392a7613fd1f504e58e61400d543c184dc8633cb06c3912bfd180245aa44",
+      "crates/jk/src/state.rs": "d03b86209409d635302c61331a9c4d958504df33ca8bc10c46487d8ebcf8382b",
+      "crates/jk/src/terminal_palette.rs": "bb3a19c56c8e8c65e227a07227c7c4b3e1d45b9c6593b8a579025f0067533631",
+      "crates/jk/src/test_support.rs": "0bbba34b56ce683032f375970ee3671d3643694896c53532100cc760df75975f",
+      "crates/jk/src/workspace_lifecycle.rs": "7b64a06d3ae0d7c1b2dc2ef285890bf52179d9ca6ce1d01234d85b76dd011c0b",
+      "crates/jk/src/workspace_routes.rs": "cb724098ce13f1a88440b5d0893c2968ba4587b915df3813481e7ba65b0524f7",
+      "crates/jk/src/workspaces.rs": "0ec64244a145755ad23ae7fbe6ad77ea447393e293fa0f1913b99a9321fba9f9",
+      "crates/jk-cli/src/abandon.rs": "96499441ce34042884022a96841f90586a0cab883eacb24023cf7bef7a52bcbe",
+      "crates/jk-cli/src/bookmarks.rs": "2ac78a5dbe5262ea10b353fa0e72bcbc7165055fb32fd0c0092a08102eb1cdde",
+      "crates/jk-cli/src/command.rs": "028ac8873b17f889f5dcdc5ded1391c93fefc1152a1345dfefc0c167351b76a4",
+      "crates/jk-cli/src/describe.rs": "dc83544e6d2bcbc648c0590025c59c7a424ca184e55c659e76f32bde31c84df9",
+      "crates/jk-cli/src/diff.rs": "def61d6ce68c2683a4ede71764c49a9ad8dd47e8253c7477af0bdd452c2c284a",
+      "crates/jk-cli/src/edit.rs": "7c842a343b7e6d846c515aead6c0388cb4a87e336f6eb9c8c2e1d2200b467d79",
+      "crates/jk-cli/src/evolog.rs": "ff24e316ebef1ccbbbe6b46cdbaf0dd3de4adc538e8b515392bafc1521326bae",
+      "crates/jk-cli/src/git_remote.rs": "9de9c368f718f683d5ecc89aa80c4acd35a7128de3e9ea08dae346046ee3dc39",
+      "crates/jk-cli/src/lib.rs": "c71953631b22bc25ee97fa58e09e62109467eb1cc4af3c9adabab215aa31c6fd",
+      "crates/jk-cli/src/log/rendered.rs": "2dc8903803e4d3a7d7af1576c4e3380f8d0e89200749f1876b779a803348240e",
+      "crates/jk-cli/src/log/semantic.rs": "8791ae1c8f11af94c7f07fa56eaafcff9738b1e4bd8e077a87b57006e89bf5da",
+      "crates/jk-cli/src/log.rs": "3ed4e4a97fcfbc2bb3d74b413bfa0f8c05d7963e68c859ab93d41cca6884b5a6",
+      "crates/jk-cli/src/new.rs": "e8517ddaf7c40505bd3f5fea7604d47b6bd89f09d16d911eaf89da63ebe66937",
+      "crates/jk-cli/src/operation.rs": "7d449065b45ddfdf6d282d90ebc9d122fa0ce63417f797d89a978706a802496d",
+      "crates/jk-cli/src/rebase.rs": "2ee1268b9fc395597a1a9ab9094f6dd4e725b9117058663c717d59941ada0e8e",
+      "crates/jk-cli/src/recovery.rs": "7254f8ba8b6723455336856997a86431c303de10a750d23cfcf47e79fd7cf364",
+      "crates/jk-cli/src/restore.rs": "ebb5020a7eae147f3e7445f530909d4b8d3b204a4499d664d61fd518bbc010ad",
+      "crates/jk-cli/src/show.rs": "98afa8a617ecfc7118be10b47a797398fdcfa802b1816554d13dd0b1f260d865",
+      "crates/jk-cli/src/squash.rs": "b7c7aa7255cc02f0437ff77b479945c055db0136fdd7f43af6cbc78fd7dc257f",
+      "crates/jk-cli/src/status.rs": "c4263e54769be5e0c8411060b00db0a00c29e0f43c40d63d5169d53fb8c610fa",
+      "crates/jk-cli/src/workspaces.rs": "043bf0d816c551c971bfc84298a2de0837bee851296b7b90229a09e5420f96bf",
+      "crates/jk-core/src/command.rs": "3de3726808b870f1c3b0ce80d1dc048501d596c4bd896fe720184d52d2f21930",
+      "crates/jk-core/src/command_history/history.rs": "c11ce5d26d5b2ff6f9b1917a96d82160d5bd4ed279a94ba6f9695c9c69c92298",
+      "crates/jk-core/src/command_history/identity.rs": "7e6ee2422ebc938a6b83067c83219da5e9004eec249580f799cd7cbede402099",
+      "crates/jk-core/src/command_history/mod.rs": "15510d81dae69eb54191e7cb8d5202126d49013e6937fbf0d97630bf5c16e407",
+      "crates/jk-core/src/command_history/record.rs": "5a4456a3ee3e254ffd892545b44e0ea4b8b0213d6530f84451f02a4164662858",
+      "crates/jk-core/src/command_history/redaction.rs": "444c60c6cd3228b4e4cfe1e0c80b176d6a6c9469e10607e10d2af7622c07adc9",
+      "crates/jk-core/src/command_history/result.rs": "ef3411569ffe8a7ac11d6d2038732ba8813d0292523f0d42faae1969f1cfef64",
+      "crates/jk-core/src/command_history/tests.rs": "399fbf6e59d48e3290ee73342673c674d521457d6db03a9a1b75093fc5fe7eab",
+      "crates/jk-core/src/lib.rs": "203824948d81da2aca0993a6443dbaa55f9058bbbb9468d23594a55a69f0fb18",
+      "crates/jk-core/src/selector.rs": "c56a8fccb4281029411d244b3c0128ce8bed20d73cbb342a8cdf945a3d50de10",
+      "crates/jk-tui/src/ansi_text.rs": "54e75d179b62ca9d6c131cec439872306a62f5fdc421089459b42d250c84b338",
+      "crates/jk-tui/src/bookmark_view.rs": "78ea5727e262a295d148285753ccc362a5f7b70812d821c4ef670eeb4785a6d3",
+      "crates/jk-tui/src/change.rs": "3703df2fd3254f00d864c43fba7ad47d8d82b3a03443e7411a485a8f5f7ac91a",
+      "crates/jk-tui/src/chrome.rs": "817c28b9d10ab1401d2ae4b51ba036f386a208731012b9aca123e766f4324e10",
+      "crates/jk-tui/src/command_history_view.rs": "005f20350336507685b4c46e56a7db5a2972a40823baf1c1c3ca175c46492b28",
+      "crates/jk-tui/src/command_preview_view.rs": "9e99b72fbda8513a28fc1f0add632e683de232d6909b48e60da753f82601a7c9",
+      "crates/jk-tui/src/diff_state.rs": "ed3bef118876a9efb47009896d4280f2d4eb4f418983a383da12d7f4ba5b065a",
+      "crates/jk-tui/src/diff_view.rs": "f0895c8392c87473ea0d36a7c656e409abe8cb6dbd733ce904bed0453c13517e",
+      "crates/jk-tui/src/graph.rs": "b37a4f64b6904c784bc5aceb5892bcfdd0c63d3d6cb339ede9bb8c395ca09bed",
+      "crates/jk-tui/src/keymap.rs": "83d6b44abc77b5a95dd6a88bdb6b412703eb308dc27729c33469304148f8b5cc",
+      "crates/jk-tui/src/lib.rs": "913b78881969c9b2d7a00067b00ab7d73f0a1c13a35332dceafd214e7db2b969",
+      "crates/jk-tui/src/log_state.rs": "40e0e0a93db9ab4d544bc1830f10b5066c36e92b305324c319ba95379b60e430",
+      "crates/jk-tui/src/log_view.rs": "8438b76ea40f9409fab25415245f0c02b1240aecbc1bfc3b663308d51bfd9f97",
+      "crates/jk-tui/src/operation_log_view.rs": "8c0340082c2b1912b68b04d71c048612563130b123eee0ce2dfb469242650b9d",
+      "crates/jk-tui/src/rendered_log.rs": "1147df00eb6621d512076e1ff042108bb04c87a4f756c5d069c8c9bafcb11131",
+      "crates/jk-tui/src/rendered_state.rs": "b789e005e171abfd506467150204082867a70edb903cbf3c462a591b34f94262",
+      "crates/jk-tui/src/rendered_view.rs": "4d9143d1a52ba23ac93b80a8e4fc15aab578bcd44395938e067a99ba1096db79",
+      "crates/jk-tui/src/scrollbar.rs": "a45ef52566ecee848c8992373ff8a499651c5bcd5343182a0204e89d0d242032",
+      "crates/jk-tui/src/selected_row.rs": "0a574b7b8c402696a9951918b886679690235407ebf9b8d541712a5d47e6d982",
+      "crates/jk-tui/src/split.rs": "fda6c89eb1a312e364cbf875071bfedff7e6ad8720bbe996a51f3514207cad00",
+      "crates/jk-tui/src/styles.rs": "a1f9615093f7d6aa9a0b9bb08043c87a4e626506738d5f8e74f1a317e2e62e36",
+      "crates/jk-tui/src/surface.rs": "af6d20ace77348858a36b062ad272063c07be5fce99596f1fa9b9350f4166595",
+      "crates/jk-tui/src/tint.rs": "ee51084404520bd091f45020b2cbd220e5990a741ed002902acd49699a2e4349",
+      "crates/jk-tui/src/workspaces_view.rs": "ad7ace2c116e17a9b8165dce92c782966a6dbd443c3a80bd8687c73292038c66",
+      "crates/jk/Cargo.toml": "156bed5b0783451ba7a6a44200282c2baf67c2d7f86d8063b496c6fee1a22dad",
+      "crates/jk-cli/Cargo.toml": "aa973705fa5d475a5a91b3c496f04e5caeb4e26445ecd4d0b2fad28379ad7b59",
+      "crates/jk-core/Cargo.toml": "e02d98a99f70561863d26e8e0b97040d6431aa8e9d1028dc1cb692e026e9be65",
+      "crates/jk-tui/Cargo.toml": "a784668263b4f411a86ec1b465050266f04764c4a64026bdd35e88ac52f9e2f8",
+      "scripts/abandon-dialog-fixture.sh": "9654059ec725d36ecbb5e8800ec52e9dc38e83edaad0ed9fb893f0fa6322a7d3",
+      "scripts/action-menu-demo-fixture.sh": "af09d98c0b320d2aff7fa24a5aff7e44311bbd751ac5fa6d321864c137c05985",
+      "scripts/betamax-cancellable-jj.sh": "dea70953a60b67548269ef72b488a18fdbc2dc5e120a3a0e8402a869d641d78c",
+      "scripts/betamax-fixture-env.sh": "f4f53386bfde91906b8fa70c85932bcef3bb5dba023bb35f57d1bf2de49b6b90",
+      "scripts/betamax-fixture.sh": "32a77e1c47882b1054dcbe4c552df0ba8e7c919ffac0292ac47ad378e32b65ec",
+      "scripts/betamax-setup.sh": "fe3113767ce74146642cc735179b9ff8369ccdf6d0bc07e7d03a56f48bf39520",
+      "scripts/manual-assert.sh": "12536acd46e45164269aed2916dfb64f8d01e5bec5c9a232485513077a072f90",
+      "scripts/manual-fixture-jj.sh": "7ca68295303db5af4717c6679d62da28257358c67e9630295c8a12106e28956d",
+      "scripts/manual-fixture.sh": "e393aa2b7daf4c7f9a81a485fc9d2e0eefc630676966dcde1e109cd65698b2c3",
+      "scripts/package-release-archive.sh": "07236a59bd071576185315cb8fb17b4d5dd8dc4c7501dd70c37e9d0eb845046a",
+      "scripts/refs-remotes-demo-fixture.sh": "aec1cf0b25038ec4d292e07bc8cb1666b1673dd25157fe698208d4a8a405e7f3",
+      "scripts/run-betamax.sh": "a6933854e63ef3750049d16297650e34c7cc48af0e4d04266d853e55607cb3b8",
+      "scripts/shared-selector-demo-fixture.sh": "fc8eaae5502b71a0b0f651b3c07e36c722f69623da5c7590e85d4878d3e5c62e",
+      "scripts/try-repo.sh": "275145fbb88b46534754cdc085caeac06856e98704fc1342261365b8e5330774",
+      "scripts/workflows-demo-fixture.sh": "c7f65880094b7049ec9647070513d16a83c6e5a1a9ef5657a74add1aae2fa7fb",
+      "scripts/workspace-lifecycle-demo-fixture.sh": "e3367c2f1e5465ca04ddc6b38de498f43bbc7e8b3714c870c46a7b2c8b02f99f",
+      "scripts/changed-screens.py": "01856fdc87f89d9542a3545d204963ba108fb666b9fb02686a12f7d263bd0c14",
+      "scripts/check-manual-coverage.py": "ef757062279634f0f230c50842f6a7a3b1678fd0e8f4339a9ed8c6116d4421d8",
+      "scripts/check-refresh-proof.py": "c2f109aa5cc9f4d88a98d4fa4dffec5153addb90a132ae53917e1604b1b68964",
+      "scripts/check-run-options-proof.py": "a1d178327f1dc6f646f9d71cc1ef3554785fa9a26a6c4a0ab1e82972db65641d",
+      "scripts/manual-audit-assert.py": "614c7a5c0b3957e481b80c7bd0a306b1b51acccd788f0ef8df9e0317675559ce",
+      "scripts/manual-recordings.py": "0df022289a97253caaa13e4706c7550c15b77b2bedf244e6358fc614ca5c8e87",
+      "scripts/prepare-manual-evidence.py": "6a577932d10756816c6e6c79d18db11260ce92290eeac3cd74462b920c0248be",
+      "scripts/reflow-rust-comments.py": "89fa7df315fc5caa4b1b4fed5c78d64986b10f08850e50eabdc8ecb7ab3113f1",
+      "scripts/test_manual_changed_screens.py": "75b6567cef74515c10b13eee7b8c1ebdd170a75c9a5a8846ab591b52dddbdaa1",
+      "scripts/test_manual_evidence.py": "c7017f5bd7aeb4be3f4b3c0b6f0bdbdf73bd7d5cc79e012aaa3691caf6d93b08",
+      "scripts/test_manual_recordings.py": "223141e4a76c5b9fd56061f646ffc330ba2a5ee2106ebf2b61651ee73403e4f8"
+    },
+    "betamax": {
+      "invoked_path": "/home/runner/work/_temp/betamax-PelZKm/bin/betamax",
+      "path": "/home/runner/work/_temp/betamax-PelZKm/bin/betamax",
+      "sha256": "85365b7fa7d0326b1935eb624b07def3f020164c3d91f23c5046aa27932cd674",
+      "version": "betamax 0.6.0",
+      "version_exit_code": 0
+    }
+  },
+  "source_snapshots": {
+    "scripts/abandon-dialog-fixture.sh": "source-scripts/abandon-dialog-fixture.sh",
+    "scripts/action-menu-demo-fixture.sh": "source-scripts/action-menu-demo-fixture.sh",
+    "scripts/betamax-cancellable-jj.sh": "source-scripts/betamax-cancellable-jj.sh",
+    "scripts/betamax-fixture-env.sh": "source-scripts/betamax-fixture-env.sh",
+    "scripts/betamax-fixture.sh": "source-scripts/betamax-fixture.sh",
+    "scripts/betamax-setup.sh": "source-scripts/betamax-setup.sh",
+    "scripts/manual-assert.sh": "source-scripts/manual-assert.sh",
+    "scripts/manual-fixture-jj.sh": "source-scripts/manual-fixture-jj.sh",
+    "scripts/manual-fixture.sh": "source-scripts/manual-fixture.sh",
+    "scripts/package-release-archive.sh": "source-scripts/package-release-archive.sh",
+    "scripts/refs-remotes-demo-fixture.sh": "source-scripts/refs-remotes-demo-fixture.sh",
+    "scripts/run-betamax.sh": "source-scripts/run-betamax.sh",
+    "scripts/shared-selector-demo-fixture.sh": "source-scripts/shared-selector-demo-fixture.sh",
+    "scripts/try-repo.sh": "source-scripts/try-repo.sh",
+    "scripts/workflows-demo-fixture.sh": "source-scripts/workflows-demo-fixture.sh",
+    "scripts/workspace-lifecycle-demo-fixture.sh": "source-scripts/workspace-lifecycle-demo-fixture.sh",
+    "scripts/changed-screens.py": "source-scripts/changed-screens.py",
+    "scripts/check-manual-coverage.py": "source-scripts/check-manual-coverage.py",
+    "scripts/check-refresh-proof.py": "source-scripts/check-refresh-proof.py",
+    "scripts/check-run-options-proof.py": "source-scripts/check-run-options-proof.py",
+    "scripts/manual-audit-assert.py": "source-scripts/manual-audit-assert.py",
+    "scripts/manual-recordings.py": "source-scripts/manual-recordings.py",
+    "scripts/prepare-manual-evidence.py": "source-scripts/prepare-manual-evidence.py",
+    "scripts/reflow-rust-comments.py": "source-scripts/reflow-rust-comments.py",
+    "scripts/test_manual_changed_screens.py": "source-scripts/test_manual_changed_screens.py",
+    "scripts/test_manual_evidence.py": "source-scripts/test_manual_evidence.py",
+    "scripts/test_manual_recordings.py": "source-scripts/test_manual_recordings.py"
+  },
+  "source_snapshots_recorded_at": "2027-01-02T08:54:04.646888+00:00",
+  "source_snapshot_status": "preserved",
+  "renderer_passed": true,
+  "source_consistency": {
+    "checked_at": "2027-01-02T08:54:57.008355+00:00",
+    "passed": true,
+    "changed_scripts": []
+  },
+  "finished_at": "2027-01-02T08:54:57.011325+00:00",
+  "problems": [],
+  "visual_review": "pending: inspect PNG pixels, terminal text and styled spans",
+  "files": {
+    "action-diagnostics/manifest.json": {
+      "sha256": "417bd5a5c57b4d048ef0cd9a58ba6b5a067a8411eb2da62c5675143315c25dee",
+      "bytes": 1528
+    },
+    "action-diagnostics/tape-1.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "build-provenance.json": {
+      "sha256": "41c96de7b56d93c1046d2c1a119ac186867c6546e12e661e071aa4c3147ae2c3",
+      "bytes": 13955
+    },
+    "capture.tape": {
+      "sha256": "9983d2b7fd1a7e8fbfc9112e4dc6f1722765bc08d7a20d07944d09a6e38dfbd4",
+      "bytes": 3652
+    },
+    "checkpoint-summary.json": {
+      "sha256": "df96975f5ee1f5db4239bb4e76a5d956126075cf9bf2dd84a2201d56616d7bfa",
+      "bytes": 18984
+    },
+    "fixture-env.sh": {
+      "sha256": "37cc013ff33afec87e0eccb55c8b8b78bbf18b5963e9c837b46a806b91bb4fe8",
+      "bytes": 2724
+    },
+    "fixture.json": {
+      "sha256": "4746844685d6715c886e9937a8a851b3d99e0960103ff9f981391de88f9a42c7",
+      "bytes": 455
+    },
+    "manual-run-options-applied-preview.json": {
+      "sha256": "c7d0e0b5e5d8f0451e17965540ec0ec503300bd8ad6d1659d896035e53b444be",
+      "bytes": 7299
+    },
+    "manual-run-options-applied-preview.png": {
+      "sha256": "b1b61c2f34261f7a62c02da508c2d70a0946b15f0c3cb1a75f4e3279916b828a",
+      "bytes": 147025
+    },
+    "manual-run-options-assertions.json": {
+      "sha256": "9296c8e9a8ea6512b830ec6ed8cc4d614d1a82d6f02b349576ace6fb16a3eda8",
+      "bytes": 888
+    },
+    "manual-run-options-cancelled-preview.json": {
+      "sha256": "1889c2aeb2f400778ed27c0a6165d27f5b70692a1cf857069c846f9a01addc20",
+      "bytes": 7029
+    },
+    "manual-run-options-cancelled-preview.png": {
+      "sha256": "db897f36c88ae970b520ace743c8afdd96eee6ea2d1d1fff478b18afed001c96",
+      "bytes": 136837
+    },
+    "manual-run-options-drawer.json": {
+      "sha256": "31f12f9bfb1af153b379f8e6ef7a881bf07eb9a8a0c64e82bba3139bb8078d97",
+      "bytes": 7523
+    },
+    "manual-run-options-drawer.png": {
+      "sha256": "e9de6c0172fb7f8827047cb37929091d59c9f890c4cf7fb453bd380cf60ae2c5",
+      "bytes": 148882
+    },
+    "manual-run-options-historical-preview.json": {
+      "sha256": "a765f0d3adbd69c52592ea8748e536d510d7db38043df5cf2f6c91a0ea803b88",
+      "bytes": 7659
+    },
+    "manual-run-options-historical-preview.png": {
+      "sha256": "a4f69bb4a7d9e8ded8109ece156a9216eabea27c796f659ba3f113303073517b",
+      "bytes": 160450
+    },
+    "manual-run-options-initial-preview.json": {
+      "sha256": "fecafe10f2cd133922902d74b7c128feadf0f5eef2b1e77f747f034e2554f792",
+      "bytes": 7029
+    },
+    "manual-run-options-initial-preview.png": {
+      "sha256": "c52c8b01ad6a15715bcf5b24a5f3cb3e18c183295650b8342fbb166f44661c6a",
+      "bytes": 136059
+    },
+    "manual-run-options-invalid-operation.json": {
+      "sha256": "77250630211f3cb452bc6f3789e8326b82b61d583d367c8ccb43c94eeb851147",
+      "bytes": 7835
+    },
+    "manual-run-options-invalid-operation.png": {
+      "sha256": "fb3126c2822ebc9d7911b4ad897dd0954a5494744c06588a33e3db306f6bf8ef",
+      "bytes": 158325
+    },
+    "manual-run-options.mp4": {
+      "sha256": "817ba5670498bb29c6798bb5e5c7e7276e713ddacd53eca4d645091993e95ab1",
+      "bytes": 529265
+    },
+    "manual-run-options.tape": {
+      "sha256": "9983d2b7fd1a7e8fbfc9112e4dc6f1722765bc08d7a20d07944d09a6e38dfbd4",
+      "bytes": 3652
+    },
+    "source-scripts/abandon-dialog-fixture.sh": {
+      "sha256": "9654059ec725d36ecbb5e8800ec52e9dc38e83edaad0ed9fb893f0fa6322a7d3",
+      "bytes": 853
+    },
+    "source-scripts/action-menu-demo-fixture.sh": {
+      "sha256": "af09d98c0b320d2aff7fa24a5aff7e44311bbd751ac5fa6d321864c137c05985",
+      "bytes": 1381
+    },
+    "source-scripts/betamax-cancellable-jj.sh": {
+      "sha256": "dea70953a60b67548269ef72b488a18fdbc2dc5e120a3a0e8402a869d641d78c",
+      "bytes": 878
+    },
+    "source-scripts/betamax-fixture-env.sh": {
+      "sha256": "f4f53386bfde91906b8fa70c85932bcef3bb5dba023bb35f57d1bf2de49b6b90",
+      "bytes": 288
+    },
+    "source-scripts/betamax-fixture.sh": {
+      "sha256": "32a77e1c47882b1054dcbe4c552df0ba8e7c919ffac0292ac47ad378e32b65ec",
+      "bytes": 2742
+    },
+    "source-scripts/betamax-setup.sh": {
+      "sha256": "fe3113767ce74146642cc735179b9ff8369ccdf6d0bc07e7d03a56f48bf39520",
+      "bytes": 1969
+    },
+    "source-scripts/changed-screens.py": {
+      "sha256": "01856fdc87f89d9542a3545d204963ba108fb666b9fb02686a12f7d263bd0c14",
+      "bytes": 13198
+    },
+    "source-scripts/check-manual-coverage.py": {
+      "sha256": "ef757062279634f0f230c50842f6a7a3b1678fd0e8f4339a9ed8c6116d4421d8",
+      "bytes": 10733
+    },
+    "source-scripts/check-refresh-proof.py": {
+      "sha256": "c2f109aa5cc9f4d88a98d4fa4dffec5153addb90a132ae53917e1604b1b68964",
+      "bytes": 1206
+    },
+    "source-scripts/check-run-options-proof.py": {
+      "sha256": "a1d178327f1dc6f646f9d71cc1ef3554785fa9a26a6c4a0ab1e82972db65641d",
+      "bytes": 2114
+    },
+    "source-scripts/manual-assert.sh": {
+      "sha256": "12536acd46e45164269aed2916dfb64f8d01e5bec5c9a232485513077a072f90",
+      "bytes": 15918
+    },
+    "source-scripts/manual-audit-assert.py": {
+      "sha256": "614c7a5c0b3957e481b80c7bd0a306b1b51acccd788f0ef8df9e0317675559ce",
+      "bytes": 2509
+    },
+    "source-scripts/manual-fixture-jj.sh": {
+      "sha256": "7ca68295303db5af4717c6679d62da28257358c67e9630295c8a12106e28956d",
+      "bytes": 465
+    },
+    "source-scripts/manual-fixture.sh": {
+      "sha256": "e393aa2b7daf4c7f9a81a485fc9d2e0eefc630676966dcde1e109cd65698b2c3",
+      "bytes": 11155
+    },
+    "source-scripts/manual-recordings.py": {
+      "sha256": "0df022289a97253caaa13e4706c7550c15b77b2bedf244e6358fc614ca5c8e87",
+      "bytes": 31944
+    },
+    "source-scripts/package-release-archive.sh": {
+      "sha256": "07236a59bd071576185315cb8fb17b4d5dd8dc4c7501dd70c37e9d0eb845046a",
+      "bytes": 2094
+    },
+    "source-scripts/prepare-manual-evidence.py": {
+      "sha256": "6a577932d10756816c6e6c79d18db11260ce92290eeac3cd74462b920c0248be",
+      "bytes": 16460
+    },
+    "source-scripts/reflow-rust-comments.py": {
+      "sha256": "89fa7df315fc5caa4b1b4fed5c78d64986b10f08850e50eabdc8ecb7ab3113f1",
+      "bytes": 4671
+    },
+    "source-scripts/refs-remotes-demo-fixture.sh": {
+      "sha256": "aec1cf0b25038ec4d292e07bc8cb1666b1673dd25157fe698208d4a8a405e7f3",
+      "bytes": 815
+    },
+    "source-scripts/run-betamax.sh": {
+      "sha256": "a6933854e63ef3750049d16297650e34c7cc48af0e4d04266d853e55607cb3b8",
+      "bytes": 3484
+    },
+    "source-scripts/shared-selector-demo-fixture.sh": {
+      "sha256": "fc8eaae5502b71a0b0f651b3c07e36c722f69623da5c7590e85d4878d3e5c62e",
+      "bytes": 1621
+    },
+    "source-scripts/test_manual_changed_screens.py": {
+      "sha256": "75b6567cef74515c10b13eee7b8c1ebdd170a75c9a5a8846ab591b52dddbdaa1",
+      "bytes": 3973
+    },
+    "source-scripts/test_manual_evidence.py": {
+      "sha256": "c7017f5bd7aeb4be3f4b3c0b6f0bdbdf73bd7d5cc79e012aaa3691caf6d93b08",
+      "bytes": 14135
+    },
+    "source-scripts/test_manual_recordings.py": {
+      "sha256": "223141e4a76c5b9fd56061f646ffc330ba2a5ee2106ebf2b61651ee73403e4f8",
+      "bytes": 14454
+    },
+    "source-scripts/try-repo.sh": {
+      "sha256": "275145fbb88b46534754cdc085caeac06856e98704fc1342261365b8e5330774",
+      "bytes": 5037
+    },
+    "source-scripts/workflows-demo-fixture.sh": {
+      "sha256": "c7f65880094b7049ec9647070513d16a83c6e5a1a9ef5657a74add1aae2fa7fb",
+      "bytes": 3243
+    },
+    "source-scripts/workspace-lifecycle-demo-fixture.sh": {
+      "sha256": "e3367c2f1e5465ca04ddc6b38de498f43bbc7e8b3714c870c46a7b2c8b02f99f",
+      "bytes": 482
+    },
+    "source.tape": {
+      "sha256": "33f6b513a10a2fe3519cf3deee4bed5aa63fe6ebbd57145eceec1e1f51d4daa5",
+      "bytes": 2882
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 36,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#d89191",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  command history                                                                      forecast-demo.uD65DM\n▌  $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'  exit 7: cache check failed\n   $ printf '%s\\n' 'Cache verification complete'\n   $ jj --repository /home/runner/work/jk/jk/target/forecast-demo.uD65DM status\n\n   output                                                                                     J/K scroll  p hide\n\n   $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'\n   cache check failed\n\n   exit 7, 1 ms\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "command history",
+        2
+      ],
+      [
+        "                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.uD65DM",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "$ ",
+        6
+      ],
+      [
+        "sh -c 'printf \"cache check failed\\n\" >&2; exit 7'",
+        5
+      ],
+      [
+        "  exit 7: cache check failed",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "$ ",
+        8
+      ],
+      "printf '%s\\n' 'Cache verification complete'"
+    ],
+    [
+      "   ",
+      [
+        "$ ",
+        8
+      ],
+      "jj --repository /home/runner/work/jk/jk/target/forecast-demo.uD65DM status"
+    ],
+    [],
+    [
+      [
+        "   ",
+        9
+      ],
+      [
+        "output",
+        10
+      ],
+      [
+        "                                                                                     ",
+        9
+      ],
+      [
+        "J/K",
+        11
+      ],
+      [
+        " scroll  ",
+        10
+      ],
+      [
+        "p",
+        11
+      ],
+      [
+        " hide",
+        10
+      ]
+    ],
+    [],
+    [
+      [
+        "   $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'",
+        12
+      ]
+    ],
+    [
+      [
+        "   cache check failed",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   exit 7, 1 ms",
+        12
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "output  ",
+        3
+      ],
+      [
+        "y",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "copy  ",
+        3
+      ],
+      [
+        "v",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "space",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

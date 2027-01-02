@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-command-mode",
+  "stage": "manual-command-mode",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.uD65DM",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "f30791545671b71f059f02ef097db028624709ca",
+      "expected": "f30791545671b71f059f02ef097db028624709ca"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n495171c85fca38709f856e8008efc69163fb98ba\n87986b26dbe2bdb069224504d4f186ca326d18c7\nf30791545671b71f059f02ef097db028624709ca\nfd138c0ec7113ba98a770739cfa3c924ba8ffe86",
+      "expected": "0000000000000000000000000000000000000000\n495171c85fca38709f856e8008efc69163fb98ba\n87986b26dbe2bdb069224504d4f186ca326d18c7\nf30791545671b71f059f02ef097db028624709ca\nfd138c0ec7113ba98a770739cfa3c924ba8ffe86"
+    }
+  ]
+}

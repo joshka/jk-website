@@ -1,0 +1,521 @@
+[
+  {
+    "checkpoint": "abandon-review-decision",
+    "viewport_text": "   jk                                                                                       forecast-demo.1EmPyW\n   @  oruwoyqt demo@example.invalid 2026-01-01 12:00:00 cdbf11b7\n   \u2502  Document cache metrics\n   \u25cb  otsroyyy demo@example.invalid 2026-01-01 12:00:00 ad9720a8\n   \u250a  Add cache metrics\n\u258c  \u250a \u25cc  ympkskmu demo@example.invalid 2026-01-01 12:00:00 208b53b6   goes\n\u258c  \u250a    Tune forecast caching\n   \u25cb  ptuqrqxu demo@example.invalid 2026-01-01 12:00:00 38e20e71\n   \u2502  Configure request timeouts\n   \u25cb  lmqwvqru demo@example.invalid 2026-01-01 12:00:00 e83a26f3\n   \u2502  Add the forecast endpoint\n   \u25cb  spluxnok alex@example.com 2026-01-01 12:00:00 ef93a506\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   Abandon this change?\n\n   ympkskmu  Tune forecast caching\n\n   Changes to abandon (3 files):\n   D  README.md                                                 +0 \u22123\n   M  config.json                                               +1 \u22121\n   A  src/cache.js                                              +5 \u22120\n\n   Abandon removes this change and its edits from history.\n   2 descendant changes will be rebased onto its parents.\n   To get it back, press a u.\n\n\n\n\n\n\n\n\n\n\n\n   enter abandon   d diff   y copy   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#ca7273",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "faint": true,
+        "strikethrough": true
+      },
+      {
+        "fg": "#0f141f",
+        "bg": "#e48383"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4b3038"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4b3038",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "abandon-review-diff",
+    "viewport_text": "   jk                                                                                       forecast-demo.1EmPyW\n   Changes to abandon\n\n   ympkskmu  Tune forecast caching\n\n   diff --git a/README.md b/README.md\n   deleted file mode 100644\n   index 7ff332c830..0000000000\n   --- a/README.md\n   +++ /dev/null\n   @@ -1,3 +0,0 @@ # Forecast service\n   -# Forecast service\n   -\n   -A small service for local weather forecasts.\n   diff --git a/config.json b/config.json\n   index f8aed8a9c3..ce5492e67d 100644\n   --- a/config.json\n   +++ b/config.json\n   @@ -1,4 +1,4 @@\n    {\n      \"requestTimeoutMs\": 3000,\n   -  \"cacheTtlSeconds\": 60\n   +  \"cacheTtlSeconds\": 120\n    }\n   diff --git a/src/cache.js b/src/cache.js\n   new file mode 100644\n   index 0000000000..af2729bede\n   --- /dev/null\n   +++ b/src/cache.js\n   @@ -0,0 +1,5 @@ export function remember(city, forecast) {\n   +const forecasts = new Map();\n   +\n   +export function remember(city, forecast) {\n   +  forecasts.set(city, forecast);\n   +}\n\n\n\n   esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4b3038"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4b3038",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "abandon-review-abandoned",
+    "viewport_text": "   jk                                                                                       forecast-demo.1EmPyW\n\u258c  @  oruwoyqt demo@example.invalid 2026-01-01 12:00:00 cdbf11b7\n\u258c  \u2502  Document cache metrics\n   \u25cb  otsroyyy demo@example.invalid 2026-01-01 12:00:00 ad9720a8\n   \u2502  Add cache metrics\n   \u25cb  ptuqrqxu demo@example.invalid 2026-01-01 12:00:00 38e20e71\n   \u2502  Configure request timeouts\n   \u25cb  lmqwvqru demo@example.invalid 2026-01-01 12:00:00 e83a26f3\n   \u2502  Add the forecast endpoint\n   \u25cb  spluxnok alex@example.com 2026-01-01 12:00:00 ef93a506\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show oruwoyqt  Document cache metrics                                                      J/K scroll  p hide\n\n \u25be metrics.md                                                                                       +3 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 # Cache metrics\n \u258c  1 + \u2502 # Cache metrics\n \u258c  2 + \u2502\n \u258c  3 + \u2502 Count hits before changing the policy.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "abandon-review-restored",
+    "viewport_text": "   jk                                                                                       forecast-demo.1EmPyW\n\u258c  @  oruwoyqt demo@example.invalid 2026-01-01 12:00:00 e3f4b1eb\n\u258c  \u2502  Document cache metrics\n   \u25cb  otsroyyy demo@example.invalid 2026-01-01 12:00:00 4467704c\n   \u2502  Add cache metrics\n   \u25cb  ympkskmu demo@example.invalid 2026-01-01 12:00:00 208b53b6\n   \u2502  Tune forecast caching\n   \u25cb  ptuqrqxu demo@example.invalid 2026-01-01 12:00:00 38e20e71\n   \u2502  Configure request timeouts\n   \u25cb  lmqwvqru demo@example.invalid 2026-01-01 12:00:00 e83a26f3\n   \u2502  Add the forecast endpoint\n   \u25cb  spluxnok alex@example.com 2026-01-01 12:00:00 ef93a506\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show oruwoyqt  Document cache metrics                                                      J/K scroll  p hide\n\n \u25be metrics.md                                                                                       +3 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 # Cache metrics\n \u258c  1 + \u2502 # Cache metrics\n \u258c  2 + \u2502\n \u258c  3 + \u2502 Count hits before changing the policy.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

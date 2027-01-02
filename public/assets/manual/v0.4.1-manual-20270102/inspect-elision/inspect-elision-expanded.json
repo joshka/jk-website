@@ -1,0 +1,809 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 42,
+    "y": 33,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#959faf",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#e48383",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#131d31"
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15"
+    },
+    {
+      "bg": "#172926"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#172926"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#132020"
+    },
+    {
+      "bg": "#132020"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  log -r (::ed089cb6) | ed089cb6                                                                       repo\n   @  mutwqwyp alex@example.invalid 2026-01-01 12:00:00 candidate ed089cb6\n   │  Experiment with forecast caching\n▌  ○  zmuzwxqt alex@example.invalid 2026-01-01 12:00:00 dc602a53\n▌  │  Configure request timeouts\n   ○  otnmsnnx alex@example.invalid 2026-01-01 12:00:00 2869dbaf\n   │  Add the forecast endpoint\n   ○  ytszsykm alex@example.invalid 2026-01-01 12:00:00 main 44c33351\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   show zmuzwxqt  Configure request timeouts                                                  J/K scroll  p hide\n\n ▾ README.md                                                                                        +2 −0 ■■■■■\n    ⋯   │ # Forecast service\n  1 1   │ # Forecast service\n  2 2   │\n  3 3   │ Reliable forecasts for every city.\n ▌  4 + │\n ▌  5 + │ Requests time out after three seconds.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "log -r (::ed089cb6) | ed089cb6",
+        2
+      ],
+      [
+        "                                                                       ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        4
+      ],
+      "  ",
+      [
+        "m",
+        5
+      ],
+      [
+        "utwqwyp",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "alex@example.invalid",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "2026-01-01 12:00:00",
+        9
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "candidate",
+        5
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "e",
+        10
+      ],
+      [
+        "d089cb6",
+        6
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Experiment with forecast caching",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        11
+      ],
+      [
+        "  ○  ",
+        12
+      ],
+      [
+        "zm",
+        13
+      ],
+      [
+        "uzwxqt",
+        14
+      ],
+      [
+        " ",
+        12
+      ],
+      [
+        "alex@example.invalid",
+        15
+      ],
+      [
+        " ",
+        12
+      ],
+      [
+        "2026-01-01 12:00:00",
+        16
+      ],
+      [
+        " ",
+        12
+      ],
+      [
+        "dc",
+        17
+      ],
+      [
+        "602a53",
+        14
+      ]
+    ],
+    [
+      [
+        "▌",
+        11
+      ],
+      [
+        "  │  Configure request timeouts",
+        12
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "o",
+        18
+      ],
+      [
+        "tnmsnnx",
+        19
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        20
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        21
+      ],
+      " ",
+      [
+        "286",
+        22
+      ],
+      [
+        "9dbaf",
+        19
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "y",
+        18
+      ],
+      [
+        "tszsykm",
+        19
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        20
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        21
+      ],
+      " ",
+      [
+        "main",
+        23
+      ],
+      " ",
+      [
+        "4",
+        22
+      ],
+      [
+        "4c33351",
+        19
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        9
+      ],
+      "  ",
+      [
+        "zz",
+        18
+      ],
+      [
+        "zzzzzz",
+        19
+      ],
+      " ",
+      [
+        "root()",
+        24
+      ],
+      " ",
+      [
+        "0",
+        22
+      ],
+      [
+        "0000000",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "show ",
+        26
+      ],
+      [
+        "zm",
+        27
+      ],
+      [
+        "uzwxqt",
+        28
+      ],
+      [
+        "  ",
+        25
+      ],
+      [
+        "Configure request timeouts",
+        29
+      ],
+      [
+        "                                                  ",
+        25
+      ],
+      [
+        "J/K",
+        30
+      ],
+      [
+        " scroll  ",
+        26
+      ],
+      [
+        "p",
+        30
+      ],
+      [
+        " hide",
+        26
+      ]
+    ],
+    [],
+    [
+      [
+        " ",
+        25
+      ],
+      [
+        "▾ ",
+        31
+      ],
+      [
+        "README.md                                                                                        ",
+        29
+      ],
+      [
+        "+2",
+        32
+      ],
+      [
+        " ",
+        29
+      ],
+      [
+        "−0",
+        33
+      ],
+      [
+        " ",
+        29
+      ],
+      [
+        "■■■■■",
+        32
+      ]
+    ],
+    [
+      [
+        " ",
+        34
+      ],
+      [
+        "   ⋯   ",
+        35
+      ],
+      [
+        "│",
+        36
+      ],
+      [
+        " # Forecast service",
+        35
+      ]
+    ],
+    [
+      [
+        " ",
+        37
+      ],
+      [
+        " 1 1 ",
+        38
+      ],
+      [
+        " ",
+        37
+      ],
+      [
+        " ",
+        38
+      ],
+      [
+        "│",
+        39
+      ],
+      [
+        " ",
+        37
+      ],
+      [
+        "#",
+        40
+      ],
+      [
+        " ",
+        37
+      ],
+      [
+        "Forecast service",
+        40
+      ]
+    ],
+    [
+      [
+        " ",
+        37
+      ],
+      [
+        " 2 2 ",
+        38
+      ],
+      [
+        " ",
+        37
+      ],
+      [
+        " ",
+        38
+      ],
+      [
+        "│",
+        39
+      ]
+    ],
+    [
+      [
+        " ",
+        37
+      ],
+      [
+        " 3 3 ",
+        38
+      ],
+      [
+        " ",
+        37
+      ],
+      [
+        " ",
+        38
+      ],
+      [
+        "│",
+        39
+      ],
+      [
+        " Reliable forecasts for every city.",
+        37
+      ]
+    ],
+    [
+      [
+        " ",
+        41
+      ],
+      [
+        "▌  4 + ",
+        42
+      ],
+      [
+        "│",
+        43
+      ]
+    ],
+    [
+      [
+        " ",
+        41
+      ],
+      [
+        "▌  5 + ",
+        42
+      ],
+      [
+        "│",
+        43
+      ],
+      [
+        " ",
+        44
+      ],
+      [
+        "Requests time out after three seconds.",
+        45
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        3
+      ],
+      [
+        "d",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        3
+      ],
+      [
+        "space",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        3
+      ],
+      [
+        "a",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        3
+      ],
+      [
+        "g",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "v",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "/",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        ":",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        46
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

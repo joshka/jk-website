@@ -1,0 +1,395 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 36,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#223556"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  command history                                                                                    rebase\n▌  $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.5x1BOF/workflows.FjAbBt/rebase rebase\n\n\n\n   output                                                                                     J/K scroll  p hide\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.5x1BOF/workflows.FjAbBt/rebase reba\n   Rebased 2 commits to destination.\n   Rebased 1 descendant commits.\n   Working copy  (@) now at: xqomqpvr 4ac039bd Rebase source\n   Parent commit (@-)      : vvtrpwot 384d75b9 Rebase destination\n   Added 1 files, modified 0 files, removed 0 files\n\n   success, 20 ms, operation 3929cf6a9852\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "command history",
+        2
+      ],
+      [
+        "                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "$ ",
+        6
+      ],
+      [
+        "jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.5x1BOF/workflows.FjAbBt/rebase rebase",
+        5
+      ]
+    ],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        7
+      ],
+      [
+        "output",
+        8
+      ],
+      [
+        "                                                                                     ",
+        7
+      ],
+      [
+        "J/K",
+        9
+      ],
+      [
+        " scroll  ",
+        8
+      ],
+      [
+        "p",
+        9
+      ],
+      [
+        " hide",
+        8
+      ]
+    ],
+    [],
+    [
+      [
+        "   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.5x1BOF/workflows.FjAbBt/rebase reba",
+        10
+      ]
+    ],
+    [
+      [
+        "   Rebased 2 commits to destination.",
+        10
+      ]
+    ],
+    [
+      [
+        "   Rebased 1 descendant commits.",
+        10
+      ]
+    ],
+    [
+      [
+        "   Working copy  (@) now at: ",
+        10
+      ],
+      [
+        "x",
+        11
+      ],
+      [
+        "qomqpvr",
+        12
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "4",
+        14
+      ],
+      [
+        "ac039bd",
+        12
+      ],
+      [
+        " Rebase source",
+        13
+      ]
+    ],
+    [
+      [
+        "   Parent commit (@-)      : ",
+        10
+      ],
+      [
+        "v",
+        15
+      ],
+      [
+        "vtrpwot",
+        16
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "3",
+        17
+      ],
+      [
+        "84d75b9",
+        16
+      ],
+      [
+        " Rebase destination",
+        10
+      ]
+    ],
+    [
+      [
+        "   Added 1 files, modified 0 files, removed 0 files",
+        10
+      ]
+    ],
+    [],
+    [
+      [
+        "   success, 20 ms, operation 3929cf6a9852",
+        10
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "output  ",
+        3
+      ],
+      [
+        "y",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "copy  ",
+        3
+      ],
+      [
+        "v",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "space",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

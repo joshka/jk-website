@@ -1,0 +1,358 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 101,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#269d9a",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#487fd4",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#090c15",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  workspace list                                                                                repo\n   * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/wor\n▌    scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/wor\n\n\n   log -r trunk()..scratch@                                                            J/K scroll  p hide\n\n   ○  owlpktno demo@example.invalid 2026-01-01 12:00:00 scratch@ d9143e49\n   │  Refresh scratch description\n   ◆  psonouvt demo@example.invalid 2026-01-01 12:00:00 fe8d55bb\n   │  Add workspace demo files\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   updated scratch via workspace update-stale: Attempted recovery, but the working copy is not stale.\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "workspace list",
+        2
+      ],
+      [
+        "                                                                                ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "*",
+        4
+      ],
+      " ",
+      [
+        "default",
+        5
+      ],
+      "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/wor"
+    ],
+    [
+      [
+        "▌",
+        6
+      ],
+      [
+        "  ",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "scratch",
+        9
+      ],
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/wor",
+        7
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   ",
+        10
+      ],
+      [
+        "log -r trunk()..scratch@",
+        11
+      ],
+      [
+        "                                                            ",
+        10
+      ],
+      [
+        "J/K",
+        12
+      ],
+      [
+        " scroll  ",
+        11
+      ],
+      [
+        "p",
+        12
+      ],
+      [
+        " hide",
+        11
+      ]
+    ],
+    [],
+    [
+      [
+        "   ○  ",
+        13
+      ],
+      [
+        "o",
+        14
+      ],
+      [
+        "wlpktno",
+        15
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "demo@example.invalid",
+        16
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "2026-01-01 12:00:00",
+        17
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "scratch@",
+        18
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "d",
+        19
+      ],
+      [
+        "9143e49",
+        15
+      ]
+    ],
+    [
+      [
+        "   │  Refresh scratch description",
+        13
+      ]
+    ],
+    [
+      [
+        "   ",
+        13
+      ],
+      [
+        "◆",
+        20
+      ],
+      [
+        "  ",
+        13
+      ],
+      [
+        "p",
+        14
+      ],
+      [
+        "sonouvt",
+        15
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "demo@example.invalid",
+        16
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "2026-01-01 12:00:00",
+        17
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "f",
+        19
+      ],
+      [
+        "e8d55bb",
+        15
+      ]
+    ],
+    [
+      [
+        "   │  Add workspace demo files",
+        13
+      ]
+    ],
+    [
+      [
+        "   ~",
+        13
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   updated scratch via workspace update-stale: Attempted recovery, but the working copy is not stale.",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

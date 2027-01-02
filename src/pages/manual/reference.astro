@@ -1,6 +1,6 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
-import { commands, coverage, supportLabel } from '../../lib/manual-data';
+import { isOpen, commands, coverage, supportLabel } from '../../lib/manual-data';
 import Inline from '../../components/Inline.astro';
 import { manualLink } from '../../lib/manual';
 import { recordingsAreCurrent } from '../../lib/manual-media';
@@ -46,7 +46,7 @@ const families = [...new Set(commands.map((command) => command.family))];
       <p class="manual-reference-links">
         <a href={manualLink(command.manual_slug)}>Read the chapter →</a>
         {recordingsAreCurrent && command.scenario_ids.length > 0 && <span> · <a href={`${manualLink('recordings')}#${command.scenario_ids[0]}`}>Recording</a></span>}
-        {command.finding_ids.map((id) => <span> · <a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></span>)}
+        {command.finding_ids.filter(isOpen).map((id) => <span> · <a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></span>)}
       </p>
     </section>
   ))}

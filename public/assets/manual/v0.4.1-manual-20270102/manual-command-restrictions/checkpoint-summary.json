@@ -1,0 +1,438 @@
+[
+  {
+    "checkpoint": "manual-command-restrictions-bookmark-blocked",
+    "viewport_text": "   jk                                                                                                     client\n\u258c  @  slyltnyp alex@example.invalid 2026-01-01 12:00:00 demo d62bb1bb\n\u258c  \u2502  Review cache publication\n   \u25cb  wntmrwrx demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 20955df7\n   \u2502  Prepare remote workflow\n   \u25c6  zzzzzzzz root() 00000000\n\n   show slyltnyp  Review cache publication                                                    J/K scroll  p hide\n\n \u25be cache.js                                                                                         +1 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n \u258c  1 + \u2502 export const cacheTtlSeconds = 120;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   : bookmark create review-topic\u258f\n   error: bookmark changes are unavailable in command mode; use the bookmark view's B action\n   enter run   Ctrl-u clear   backspace edit   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-command-restrictions-push-blocked",
+    "viewport_text": "   jk                                                                                                     client\n\u258c  @  slyltnyp alex@example.invalid 2026-01-01 12:00:00 demo d62bb1bb\n\u258c  \u2502  Review cache publication\n   \u25cb  wntmrwrx demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 20955df7\n   \u2502  Prepare remote workflow\n   \u25c6  zzzzzzzz root() 00000000\n\n   show slyltnyp  Review cache publication                                                    J/K scroll  p hide\n\n \u25be cache.js                                                                                         +1 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n \u258c  1 + \u2502 export const cacheTtlSeconds = 120;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   : git push --dry-run\u258f\n   error: git push is unavailable in command mode, including --dry-run; use the bookmark view's P action\n   enter run   Ctrl-u clear   backspace edit   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-command-restrictions-native-path",
+    "viewport_text": "   jk  bookmark list                                                                                      client\n\u258c  demo: slyltnyp d62bb1bb Review cache publication\n   review-keep: wntmrwrx 20955df7 Prepare remote workflow\n   stable-a: wntmrwrx 20955df7 Prepare remote workflow\n   stable-b: wntmrwrx 20955df7 Prepare remote workflow\n   stable-c: wntmrwrx 20955df7 Prepare remote workflow\n\n   jj git fetch\n\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.ANtn6i/client\n   git fetch --remote 'exact:\"fixture\"'\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

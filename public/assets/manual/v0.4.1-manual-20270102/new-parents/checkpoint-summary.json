@@ -1,0 +1,489 @@
+[
+  {
+    "checkpoint": "new-parents-ordered",
+    "viewport_text": "   jk                                                                                       forecast-demo.4rwVdi\n * @  vnyyyqsm demo@example.invalid 2026-01-01 12:00:00 ef84dbfb\n   \u2502  Experiment with forecast caching\n\u258c* \u2502 \u25cb  ssowqknu alex@example.invalid 2026-01-01 12:00:00 4a0164d2\n\u258c  \u251c\u2500\u256f  Document cache policy\n   \u25cb  rqouynsy demo@example.invalid 2026-01-01 12:00:00 714f4748\n   \u2502  Configure request timeouts\n   \u25cb  mwqyvyyp demo@example.invalid 2026-01-01 12:00:00 272d6ac0\n   \u2502  Add the forecast endpoint\n   \u25cb  kvwkposy alex@example.com 2026-01-01 12:00:00 9affffaf\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show ssowqknu  Document cache policy                                                       J/K scroll  p hide\n\n \u25be cache-policy.md                                                                                  +3 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 # Cache policy\n \u258c  1 + \u2502 # Cache policy\n \u258c  2 + \u2502\n \u258c  3 + \u2502 Expire forecasts after two minutes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   mark 2/2  ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#7ea6e3",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "new-parents-merged",
+    "viewport_text": "   jk                                                                                       forecast-demo.4rwVdi\n\u258c  @    woovytow alex@example.invalid 2026-01-01 12:00:00 2866d018\n\u258c  \u251c\u2500\u256e  (empty) (no description set)\n * \u2502 \u25cb  ssowqknu alex@example.invalid 2026-01-01 12:00:00 4a0164d2\n   \u2502 \u2502  Document cache policy\n * \u25cb \u2502  vnyyyqsm demo@example.invalid 2026-01-01 12:00:00 ef84dbfb\n   \u251c\u2500\u256f  Experiment with forecast caching\n   \u25cb  rqouynsy demo@example.invalid 2026-01-01 12:00:00 714f4748\n   \u2502  Configure request timeouts\n   \u25cb  mwqyvyyp demo@example.invalid 2026-01-01 12:00:00 272d6ac0\n   \u2502  Add the forecast endpoint\n   \u25cb  kvwkposy alex@example.com 2026-01-01 12:00:00 9affffaf\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show woovytow  (no description set)                                                        J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   2 marked  ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "new-parents-undone",
+    "viewport_text": "   jk                                                                                       forecast-demo.4rwVdi\n\u258c  @  vnyyyqsm demo@example.invalid 2026-01-01 12:00:00 ef84dbfb\n\u258c  \u2502  Experiment with forecast caching\n   \u2502 \u25cb  ssowqknu alex@example.invalid 2026-01-01 12:00:00 4a0164d2\n   \u251c\u2500\u256f  Document cache policy\n   \u25cb  rqouynsy demo@example.invalid 2026-01-01 12:00:00 714f4748\n   \u2502  Configure request timeouts\n   \u25cb  mwqyvyyp demo@example.invalid 2026-01-01 12:00:00 272d6ac0\n   \u2502  Add the forecast endpoint\n   \u25cb  kvwkposy alex@example.com 2026-01-01 12:00:00 9affffaf\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show vnyyyqsm  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be src/cache.js                                                                                     +5 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 export function remember(city, forecast) {\n \u258c  1 + \u2502 const forecasts = new Map();\n \u258c  2 + \u2502\n \u258c  3 + \u2502 export function remember(city, forecast) {\n \u258c  4 + \u2502   forecasts.set(city, forecast);\n \u258c  5 + \u2502 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

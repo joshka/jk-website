@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.ExolFt/workflows.8KfU12/rebase",
+  "kind": "rebase",
+  "initial_commit": "4ebf5b66dc11cd85af1fe57de158e8aebafbd4cc",
+  "initial_operation": "7eeb15ac54ef78ba6eb6b2cd5f02d7558fb09af2121aa8ea2d7375e3b5b03fe5c80e54a046d1e06a5f6501152a45ee90582a5437600bca0948b95314b1e52a65",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

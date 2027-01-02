@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-root-forms",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.zjTcvP/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "32f0241ef4788391034285c5d28fcc60806072e6",
+      "expected": "32f0241ef4788391034285c5d28fcc60806072e6"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n32f0241ef4788391034285c5d28fcc60806072e6\n51320e5b50d70ed2a2c91ff2c84bc2b2a13a543b\ne0a692fad75d7237a34e13e6ecc9b4820d75387a\ne626f8b7d1b65bd0ba6cab774697f533116cb354",
+      "expected": "0000000000000000000000000000000000000000\n32f0241ef4788391034285c5d28fcc60806072e6\n51320e5b50d70ed2a2c91ff2c84bc2b2a13a543b\ne0a692fad75d7237a34e13e6ecc9b4820d75387a\ne626f8b7d1b65bd0ba6cab774697f533116cb354"
+    }
+  ]
+}

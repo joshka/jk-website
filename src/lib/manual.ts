@@ -21,3 +21,5 @@ export const chapters = Object.entries(documents)
 
 export const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 export const manualLink = (slug = '') => `${base}manual/${slug ? `${slug}/` : ''}`;
+export const chapterTitle = (slug: string) =>
+  chapters.find((chapter) => chapter.slug === slug)?.title ?? slug;

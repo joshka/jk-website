@@ -1,0 +1,431 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  log -r 'all()' --no-graph                                                                            repo\n   $ jj log -r 'all()' --no-graph\n\n   mutwqwyp alex@example.invalid 2026-01-01 12:00:00 candidate ed089cb6\n   Experiment with forecast caching\n   zmuzwxqt alex@example.invalid 2026-01-01 12:00:00 dc602a53\n   Configure request timeouts\n   otnmsnnx alex@example.invalid 2026-01-01 12:00:00 2869dbaf\n   Add the forecast endpoint\n   ytszsykm alex@example.invalid 2026-01-01 12:00:00 main 44c33351\n   Document the forecast service\n   zzzzzzzz root() 00000000\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "log -r 'all()' --no-graph",
+        2
+      ],
+      [
+        "                                                                            ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj log -r 'all()' --no-graph",
+        4
+      ]
+    ],
+    [],
+    [
+      "   ",
+      [
+        "m",
+        5
+      ],
+      [
+        "utwqwyp",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "alex@example.invalid",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "2026-01-01 12:00:00",
+        9
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "candidate",
+        5
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "e",
+        10
+      ],
+      [
+        "d089cb6",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Experiment with forecast caching",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "zm",
+        11
+      ],
+      [
+        "uzwxqt",
+        12
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "dc",
+        15
+      ],
+      [
+        "602a53",
+        12
+      ]
+    ],
+    [
+      "   Configure request timeouts"
+    ],
+    [
+      "   ",
+      [
+        "o",
+        11
+      ],
+      [
+        "tnmsnnx",
+        12
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "286",
+        15
+      ],
+      [
+        "9dbaf",
+        12
+      ]
+    ],
+    [
+      "   Add the forecast endpoint"
+    ],
+    [
+      "   ",
+      [
+        "y",
+        11
+      ],
+      [
+        "tszsykm",
+        12
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "main",
+        16
+      ],
+      " ",
+      [
+        "4",
+        15
+      ],
+      [
+        "4c33351",
+        12
+      ]
+    ],
+    [
+      "   Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "zz",
+        11
+      ],
+      [
+        "zzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

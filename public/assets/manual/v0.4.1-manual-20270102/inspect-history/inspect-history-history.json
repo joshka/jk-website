@@ -1,0 +1,976 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 33,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15",
+      "underline": "single"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15",
+      "underline": "single"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15",
+      "faint": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  command history                                                                                      repo\n▌  $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @- -\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from miss\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo evolog -r @ --no-grap\n\n   output                                                                                     J/K scroll  p hide\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @-  █\n   Modified JJ-COMMIT-DESCRIPTION:                                                                              █\n      1     : Configure request timeouts                                                                        █\n           1: Experiment with forecast caching                                                                  █\n   Modified regular file README.md:                                                                             █\n       ...    # Forecast service                                                                                █\n      3    3: Reliable forecasts for every city.                                                                █\n      4    4:                                                                                                   █\n      5    5: Requests time out after three seconds.                                                            █\n           6:                                                                                                   █\n           7: Cache forecasts for two minutes.                                                                  █\n   Modified regular file config.json:                                                                           █\n      1    1: {                                                                                                 █\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       █\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        █\n      4    4: }                                                                                                 █\n   Modified regular file src/cache.js:                                                                          █\n      1    1: export const cacheWindow1 = 1;                                                                    █\n      2    2: export const cacheWindow2 = 2;                                                                    █\n      3    3: export const cacheWindow3 = 3;                                                                    🮄\n      4     : export const cacheWindow4 = 4;\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n      5    5: export const cacheWindow5 = 5;\n      6    6: export const cacheWindow6 = 6;\n      7    7: export const cacheWindow7 = 7;\n       ...\n     27   27: export const cacheWindow27 = 27;\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "command history",
+        2
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "$ ",
+        6
+      ],
+      [
+        "jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @- -",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "$ ",
+        7
+      ],
+      "jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from miss"
+    ],
+    [
+      "   ",
+      [
+        "$ ",
+        7
+      ],
+      "jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo evolog -r @ --no-grap"
+    ],
+    [],
+    [
+      [
+        "   ",
+        8
+      ],
+      [
+        "output",
+        9
+      ],
+      [
+        "                                                                                     ",
+        8
+      ],
+      [
+        "J/K",
+        10
+      ],
+      [
+        " scroll  ",
+        9
+      ],
+      [
+        "p",
+        10
+      ],
+      [
+        " hide",
+        9
+      ]
+    ],
+    [],
+    [
+      [
+        "   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @-  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "Modified JJ-COMMIT-DESCRIPTION:",
+        13
+      ],
+      [
+        "                                                                              ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   1",
+        14
+      ],
+      [
+        "     : ",
+        11
+      ],
+      [
+        "Configure",
+        15
+      ],
+      [
+        " ",
+        14
+      ],
+      [
+        "request",
+        15
+      ],
+      [
+        " ",
+        14
+      ],
+      [
+        "timeouts",
+        15
+      ],
+      [
+        "                                                                        ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "        ",
+        11
+      ],
+      [
+        "   1",
+        16
+      ],
+      [
+        ": ",
+        11
+      ],
+      [
+        "Experiment",
+        17
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "with",
+        17
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "forecast caching",
+        17
+      ],
+      [
+        "                                                                  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "Modified regular file README.md:",
+        18
+      ],
+      [
+        "                                                                           ",
+        8
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "       ...    # Forecast service                                                                                ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   3",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   3",
+        20
+      ],
+      [
+        ": Reliable forecasts for every city.                                                                ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   4",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   4",
+        20
+      ],
+      [
+        ":                                                                                                   ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   5",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   5",
+        20
+      ],
+      [
+        ": Requests time out after three seconds.                                                            ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "        ",
+        11
+      ],
+      [
+        "   6",
+        16
+      ],
+      [
+        ":                                                                                                   ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "        ",
+        11
+      ],
+      [
+        "   7",
+        16
+      ],
+      [
+        ": ",
+        11
+      ],
+      [
+        "Cache forecasts for two minutes.",
+        17
+      ],
+      [
+        "                                                                  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "Modified regular file config.json:",
+        18
+      ],
+      [
+        "                                                                         ",
+        8
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   1",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   1",
+        20
+      ],
+      [
+        ": {                                                                                                 ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   2",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   2",
+        20
+      ],
+      [
+        ":   \"requestTimeoutMs\": 3000,                                                                       ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   3",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   3",
+        16
+      ],
+      [
+        ":   \"cacheTtlSeconds\": ",
+        11
+      ],
+      [
+        "60",
+        15
+      ],
+      [
+        "120",
+        17
+      ],
+      [
+        "                                                                        ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   4",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   4",
+        20
+      ],
+      [
+        ": }                                                                                                 ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "Modified regular file src/cache.js:",
+        18
+      ],
+      [
+        "                                                                        ",
+        8
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   1",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   1",
+        20
+      ],
+      [
+        ": export const cacheWindow1 = 1;                                                                    ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   2",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   2",
+        20
+      ],
+      [
+        ": export const cacheWindow2 = 2;                                                                    ",
+        11
+      ],
+      [
+        "█",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   3",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   3",
+        20
+      ],
+      [
+        ": export const cacheWindow3 = 3;                                                                    ",
+        11
+      ],
+      [
+        "🮄",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   4",
+        14
+      ],
+      [
+        "     : ",
+        11
+      ],
+      [
+        "export const ",
+        14
+      ],
+      [
+        "cacheWindow4",
+        15
+      ],
+      [
+        " = ",
+        14
+      ],
+      [
+        "4",
+        15
+      ],
+      [
+        ";",
+        14
+      ]
+    ],
+    [
+      [
+        "        ",
+        11
+      ],
+      [
+        "   4",
+        16
+      ],
+      [
+        ": ",
+        11
+      ],
+      [
+        "export const ",
+        16
+      ],
+      [
+        "cacheTtlSeconds",
+        17
+      ],
+      [
+        " = ",
+        16
+      ],
+      [
+        "120",
+        17
+      ],
+      [
+        ";",
+        16
+      ],
+      [
+        " // Keep forecasts fresh.",
+        17
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   5",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   5",
+        20
+      ],
+      [
+        ": export const cacheWindow5 = 5;",
+        11
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   6",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   6",
+        20
+      ],
+      [
+        ": export const cacheWindow6 = 6;",
+        11
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "   7",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "   7",
+        20
+      ],
+      [
+        ": export const cacheWindow7 = 7;",
+        11
+      ]
+    ],
+    [
+      [
+        "       ...",
+        11
+      ]
+    ],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "  27",
+        19
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "  27",
+        20
+      ],
+      [
+        ": export const cacheWindow27 = 27;",
+        11
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "output  ",
+        3
+      ],
+      [
+        "y",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "copy  ",
+        3
+      ],
+      [
+        "v",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "space",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        21
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

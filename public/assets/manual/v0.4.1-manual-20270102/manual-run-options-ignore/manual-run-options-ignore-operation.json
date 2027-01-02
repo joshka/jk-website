@@ -1,0 +1,472 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 82,
+    "y": 31,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#24395d"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n▌  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 5dd3a350\n▌  │  Rebase source\n   │ ○  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   ├─╯  Rebase destination\n   ○  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n  Flags · this command only\n\n  › Working copy      ignore\n    Operation         latest\n    Immutable commits protected\n\n  Ignore skips both snapshotting and updating working-copy files.\n\n  Repository:\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9\n  Ho/rebase\n  Fixed to the repository that supplied these operands.\n  Options affect this command only. Normal operation integration stays enabled.\n\n  jj --no-pager --color always --repository\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9\n  Ho/rebase --ignore-working-copy rebase -r\n  5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o\n  fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n\n\n  j/k move  space change\n  enter apply to preview  esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "x",
+        6
+      ],
+      [
+        "npukwrn",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "5d",
+        3
+      ],
+      [
+        "d3a350",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Rebase source",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "y",
+        11
+      ],
+      [
+        "tllplov",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "f",
+        15
+      ],
+      [
+        "befcf71",
+        12
+      ]
+    ],
+    [
+      "   ├─╯  Rebase destination"
+    ],
+    [
+      "   ○  ",
+      [
+        "l",
+        11
+      ],
+      [
+        "xqploux",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "57",
+        15
+      ],
+      [
+        "45f48e",
+        12
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        16
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        18
+      ],
+      [
+        "Flags",
+        19
+      ],
+      [
+        " · this command only",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        21
+      ],
+      [
+        "› ",
+        22
+      ],
+      [
+        "Working copy      ignore",
+        21
+      ]
+    ],
+    [
+      [
+        "  ",
+        21
+      ],
+      [
+        "  ",
+        23
+      ],
+      [
+        "Operation         latest",
+        21
+      ]
+    ],
+    [
+      [
+        "  ",
+        21
+      ],
+      [
+        "  ",
+        23
+      ],
+      [
+        "Immutable commits protected",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "  Ignore skips both snapshotting and updating working-copy files.",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "  Repository:",
+        21
+      ]
+    ],
+    [
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9",
+        21
+      ]
+    ],
+    [
+      [
+        "  Ho/rebase",
+        21
+      ]
+    ],
+    [
+      [
+        "  Fixed to the repository that supplied these operands.",
+        21
+      ]
+    ],
+    [
+      [
+        "  Options affect this command only. Normal operation integration stays enabled.",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "  jj --no-pager --color always --repository",
+        21
+      ]
+    ],
+    [
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9",
+        21
+      ]
+    ],
+    [
+      [
+        "  Ho/rebase --ignore-working-copy rebase -r",
+        21
+      ]
+    ],
+    [
+      [
+        "  5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o",
+        21
+      ]
+    ],
+    [
+      [
+        "  fbefcf71f35ff529dc9df12a9acdf3c994a11fab",
+        21
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "  ",
+        21
+      ],
+      [
+        "j/k",
+        22
+      ],
+      [
+        " move  ",
+        23
+      ],
+      [
+        "space",
+        22
+      ],
+      [
+        " change",
+        23
+      ]
+    ],
+    [
+      [
+        "  ",
+        21
+      ],
+      [
+        "enter",
+        22
+      ],
+      [
+        " apply to preview  ",
+        23
+      ],
+      [
+        "esc",
+        22
+      ],
+      [
+        " cancel",
+        23
+      ]
+    ]
+  ],
+  "scrollback": []
+}

@@ -1,0 +1,521 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 39,
+    "y": 37,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#24395d"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n▌  @  ppvpqqrv demo@example.invalid 2026-01-01 12:00:00 747236f0\n▌  │  Rebase source\n   │ ○  rttuwptq demo@example.invalid 2026-01-01 12:00:00 000377cf\n   ├─╯  Rebase destination\n   ○  zklwwsrq demo@example.invalid 2026-01-01 12:00:00 after-baseline f719aa33\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n  Flags · this command only\n\n    Working copy      ignored (history)\n  › Operation         specific ID below\n    Immutable commits protected\n\n  Enter an operation ID (12+ hex digits), or clear it for latest. Historical edits\n  create concurrent history and leave working-copy files unchanged.\n\n  Repository:\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D\n  l5/rebase\n  Fixed to the repository that supplied these operands.\n  Options affect this command only. Normal operation integration stays enabled.\n  Operation:\n  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855\n  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86\n  Working-copy files are ignored. Refresh returns to latest history.\n\n  jj --no-pager --color always --repository\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D\n  l5/rebase --at-operation\n  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855\n  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86 rebase -r\n  747236f08d5ffa707b589d72fc01b5b331da448d -o\n  000377cf7cf9acf29214cd973880a1d1817b3fde\n\n  j/k move  space change\n  enter apply to preview  esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "p",
+        6
+      ],
+      [
+        "pvpqqrv",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "7",
+        3
+      ],
+      [
+        "47236f0",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Rebase source",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "r",
+        11
+      ],
+      [
+        "ttuwptq",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "0003",
+        15
+      ],
+      [
+        "77cf",
+        12
+      ]
+    ],
+    [
+      "   ├─╯  Rebase destination"
+    ],
+    [
+      "   ○  ",
+      [
+        "zk",
+        11
+      ],
+      [
+        "lwwsrq",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "after-baseline",
+        16
+      ],
+      " ",
+      [
+        "f",
+        15
+      ],
+      [
+        "719aa33",
+        12
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        17
+      ],
+      "  ",
+      [
+        "zz",
+        11
+      ],
+      [
+        "zzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        18
+      ],
+      " ",
+      [
+        "0000",
+        15
+      ],
+      [
+        "0000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        19
+      ],
+      [
+        "Flags",
+        20
+      ],
+      [
+        " · this command only",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        22
+      ],
+      [
+        "  ",
+        23
+      ],
+      [
+        "Working copy      ignored (history)",
+        22
+      ]
+    ],
+    [
+      [
+        "  ",
+        22
+      ],
+      [
+        "› ",
+        24
+      ],
+      [
+        "Operation         specific ID below",
+        22
+      ]
+    ],
+    [
+      [
+        "  ",
+        22
+      ],
+      [
+        "  ",
+        23
+      ],
+      [
+        "Immutable commits protected",
+        22
+      ]
+    ],
+    [],
+    [
+      [
+        "  Enter an operation ID (12+ hex digits), or clear it for latest. Historical edits",
+        22
+      ]
+    ],
+    [
+      [
+        "  create concurrent history and leave working-copy files unchanged.",
+        22
+      ]
+    ],
+    [],
+    [
+      [
+        "  Repository:",
+        22
+      ]
+    ],
+    [
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D",
+        22
+      ]
+    ],
+    [
+      [
+        "  l5/rebase",
+        22
+      ]
+    ],
+    [
+      [
+        "  Fixed to the repository that supplied these operands.",
+        22
+      ]
+    ],
+    [
+      [
+        "  Options affect this command only. Normal operation integration stays enabled.",
+        22
+      ]
+    ],
+    [
+      [
+        "  Operation:",
+        22
+      ]
+    ],
+    [
+      [
+        "  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855",
+        22
+      ]
+    ],
+    [
+      [
+        "  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86",
+        22
+      ]
+    ],
+    [
+      [
+        "  Working-copy files are ignored. Refresh returns to latest history.",
+        22
+      ]
+    ],
+    [],
+    [
+      [
+        "  jj --no-pager --color always --repository",
+        22
+      ]
+    ],
+    [
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D",
+        22
+      ]
+    ],
+    [
+      [
+        "  l5/rebase --at-operation",
+        22
+      ]
+    ],
+    [
+      [
+        "  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855",
+        22
+      ]
+    ],
+    [
+      [
+        "  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86 rebase -r",
+        22
+      ]
+    ],
+    [
+      [
+        "  747236f08d5ffa707b589d72fc01b5b331da448d -o",
+        22
+      ]
+    ],
+    [
+      [
+        "  000377cf7cf9acf29214cd973880a1d1817b3fde",
+        22
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        22
+      ],
+      [
+        "j/k",
+        24
+      ],
+      [
+        " move  ",
+        23
+      ],
+      [
+        "space",
+        24
+      ],
+      [
+        " change",
+        23
+      ]
+    ],
+    [
+      [
+        "  ",
+        22
+      ],
+      [
+        "enter",
+        24
+      ],
+      [
+        " apply to preview  ",
+        23
+      ],
+      [
+        "esc",
+        24
+      ],
+      [
+        " cancel",
+        23
+      ]
+    ]
+  ],
+  "scrollback": []
+}

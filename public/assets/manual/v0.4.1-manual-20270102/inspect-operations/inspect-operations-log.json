@@ -1,0 +1,640 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 13,
+    "y": 24,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#4a515d"
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  op log                                                                                               repo\n▌  @  6bbfedcd7cdb demo@demo-host default@ 1 year ago, lasted less than a microsecond                           █\n▌  │  create bookmark candidate pointing to commit 0dca11cb6a5150e74dab63c31c91b32634ac1596                     █\n▌  │  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo bookmark create candidat█\n   ○  6400ff95bbb3 demo@demo-host default@ 1 year ago, lasted less than a microsecond                           █\n   │  describe commit c3982456fa56bef7c111c1f8656b8868f9367cba                                                  █\n   │  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment █\n   ○  03011d808834 demo@demo-host default@ 1 year ago, lasted less than a microsecond                           █\n   │  snapshot working copy                                                                                     █\n   │  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment\n   ○  9e2c1afc6122 demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   │  new empty commit\n   │  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac\n   ○  fa8634aa4681 demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   │  snapshot working copy\n   │  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac\n   ○  a1ef9f69e0ff demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   │  new empty commit\n\n   op show 6bbfedcd7cdb                                                                       J/K scroll  p hide\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d diff  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "op log",
+        2
+      ],
+      [
+        "                                                                                               ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "@",
+        6
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "6bbfedcd7cdb",
+        4
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "demo@demo-host",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "default@",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "1 year ago, lasted less than a microsecond",
+        9
+      ],
+      [
+        "                           ",
+        5
+      ],
+      [
+        "█",
+        10
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  │  ",
+        5
+      ],
+      [
+        "create bookmark candidate pointing to commit 0dca11cb6a5150e74dab63c31c91b32634ac1596",
+        7
+      ],
+      [
+        "                     ",
+        5
+      ],
+      [
+        "█",
+        10
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  │  ",
+        5
+      ],
+      [
+        "args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo bookmark create candidat",
+        11
+      ],
+      [
+        "█",
+        10
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "6400ff95bbb3",
+        12
+      ],
+      " ",
+      [
+        "demo@demo-host",
+        13
+      ],
+      " ",
+      [
+        "default@",
+        14
+      ],
+      " ",
+      [
+        "1 year ago, lasted less than a microsecond",
+        15
+      ],
+      "                           ",
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   │  describe commit c3982456fa56bef7c111c1f8656b8868f9367cba                                                  ",
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment ",
+        17
+      ],
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "03011d808834",
+        12
+      ],
+      " ",
+      [
+        "demo@demo-host",
+        13
+      ],
+      " ",
+      [
+        "default@",
+        14
+      ],
+      " ",
+      [
+        "1 year ago, lasted less than a microsecond",
+        15
+      ],
+      "                           ",
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   │  snapshot working copy                                                                                     ",
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment",
+        17
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "9e2c1afc6122",
+        12
+      ],
+      " ",
+      [
+        "demo@demo-host",
+        13
+      ],
+      " ",
+      [
+        "default@",
+        14
+      ],
+      " ",
+      [
+        "1 year ago, lasted less than a microsecond",
+        15
+      ]
+    ],
+    [
+      "   │  new empty commit"
+    ],
+    [
+      "   │  ",
+      [
+        "args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac",
+        17
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "fa8634aa4681",
+        12
+      ],
+      " ",
+      [
+        "demo@demo-host",
+        13
+      ],
+      " ",
+      [
+        "default@",
+        14
+      ],
+      " ",
+      [
+        "1 year ago, lasted less than a microsecond",
+        15
+      ]
+    ],
+    [
+      "   │  snapshot working copy"
+    ],
+    [
+      "   │  ",
+      [
+        "args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac",
+        17
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "a1ef9f69e0ff",
+        12
+      ],
+      " ",
+      [
+        "demo@demo-host",
+        13
+      ],
+      " ",
+      [
+        "default@",
+        14
+      ],
+      " ",
+      [
+        "1 year ago, lasted less than a microsecond",
+        15
+      ]
+    ],
+    [
+      "   │  new empty commit"
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "op show 6bbfedcd7cdb",
+        19
+      ],
+      [
+        "                                                                       ",
+        18
+      ],
+      [
+        "J/K",
+        20
+      ],
+      [
+        " scroll  ",
+        19
+      ],
+      [
+        "p",
+        20
+      ],
+      [
+        " hide",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   Changed local bookmarks:",
+        21
+      ]
+    ],
+    [
+      [
+        "   candidate:",
+        21
+      ]
+    ],
+    [
+      [
+        "   ",
+        21
+      ],
+      [
+        "+",
+        22
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "nz",
+        23
+      ],
+      [
+        "srmlnq",
+        24
+      ],
+      [
+        " ",
+        25
+      ],
+      [
+        "0d",
+        26
+      ],
+      [
+        "ca11cb",
+        24
+      ],
+      [
+        " ",
+        25
+      ],
+      [
+        "candidate",
+        23
+      ],
+      [
+        " | ",
+        24
+      ],
+      [
+        "Experiment with forecast caching",
+        25
+      ]
+    ],
+    [
+      [
+        "   ",
+        21
+      ],
+      [
+        "-",
+        27
+      ],
+      [
+        " (absent)",
+        21
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        3
+      ],
+      [
+        "d",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff  ",
+        3
+      ],
+      [
+        "space",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

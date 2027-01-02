@@ -1,9 +1,10 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
-import { commands, supportLabel } from '../../lib/manual-data';
+import { commands, isOpen, supportLabel } from '../../lib/manual-data';
 import { media } from '../../lib/manual-media';
-import { manualLink } from '../../lib/manual';
-const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
+import { chapterTitle, manualLink } from '../../lib/manual';
+const title = new Map(media.scenarios.map((scenario) => [scenario.id, scenario.title]));
+const open = (ids: string[]) => ids.filter((id) => isOpen(id));
 ---
 
 <ManualLayout title="Coverage map" slug="coverage"
@@ -18,12 +19,12 @@ const recorded = new Set(media.scenarios.map((scenario) => scenario.id));
     <tbody>{commands.map((command) => (
       <tr>
         <td><a href={`${manualLink('reference')}#${command.id}`}>{command.title}</a><br /><code>{command.jj_form}</code></td>
-        <td><span class="manual-badge" data-support={command.support}>{supportLabel[command.support]}</span><br /><a href={manualLink(command.manual_slug)}>{command.manual_slug.replaceAll('-', ' ')}</a></td>
+        <td><span class="manual-badge" data-support={command.support}>{supportLabel[command.support]}</span><br /><a href={manualLink(command.manual_slug)}>{chapterTitle(command.manual_slug)}</a></td>
         <td>{command.scenario_ids.length > 0
-          ? command.scenario_ids.map((id) => <p><a href={`${manualLink('recordings')}#${id}`}>{id}</a></p>)
+          ? command.scenario_ids.map((id) => <p><a href={`${manualLink('recordings')}#${id}`}>{title.get(id) ?? id}</a></p>)
           : command.support === 'unavailable' ? 'Not in jk' : 'Not tested'}</td>
-        <td>{command.finding_ids.length > 0
-          ? command.finding_ids.map((id) => <p><a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></p>)
+        <td>{open(command.finding_ids).length > 0
+          ? open(command.finding_ids).map((id) => <p><a href={`${manualLink('audit')}#${id.toLowerCase()}`}>{id}</a></p>)
           : 'None'}</td>
       </tr>
     ))}</tbody>

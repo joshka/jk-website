@@ -1,0 +1,352 @@
+[
+  {
+    "checkpoint": "manual-command-mode-parse-error",
+    "viewport_text": "   jk                                                                                       forecast-demo.uD65DM\n\u258c  @  zkxuwxto demo@example.invalid 2026-01-01 12:00:00 f3079154\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  ynnpvrlm demo@example.invalid 2026-01-01 12:00:00 87986b26\n   \u2502  Configure request timeouts\n   \u25cb  okyxozqs demo@example.invalid 2026-01-01 12:00:00 495171c8\n   \u2502  Add the forecast endpoint\n   \u25cb  qyltvoql alex@example.com 2026-01-01 12:00:00 fd138c0e\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show zkxuwxto  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be src/cache.js                                                                                     +5 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 export function remember(city, forecast) {\n \u258c  1 + \u2502 const forecasts = new Map();\n \u258c  2 + \u2502\n \u258c  3 + \u2502 export function remember(city, forecast) {\n \u258c  4 + \u2502   forecasts.set(city, forecast);\n \u258c  5 + \u2502 }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   : status '\u258f\n   error: unterminated single quote\n   enter run   Ctrl-u clear   backspace edit   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-command-mode-jj-success",
+    "viewport_text": "   jk  status                                                                               forecast-demo.uD65DM\n   Working copy changes:\n   A src/cache.js\n   Working copy  (@) : zkxuwxto f3079154 Experiment with forecast caching\n   Parent commit (@-): ynnpvrlm 87986b26 Configure request timeouts\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-command-mode-failure",
+    "viewport_text": "   jk  sh -c 'printf \"cache check failed\\n\" >&2; exit 7'                                    forecast-demo.uD65DM\n   $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'\n   exit 7\n\n   cache check failed\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#dfe5ee",
+        "bg": "#782d32"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-command-mode-history",
+    "viewport_text": "   jk  command history                                                                      forecast-demo.uD65DM\n\u258c  $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'  exit 7: cache check failed\n   $ printf '%s\\n' 'Cache verification complete'\n   $ jj --repository /home/runner/work/jk/jk/target/forecast-demo.uD65DM status\n\n   output                                                                                     J/K scroll  p hide\n\n   $ sh -c 'printf \"cache check failed\\n\" >&2; exit 7'\n   cache check failed\n\n   exit 7, 1 ms\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d89191",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#8f96a4"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

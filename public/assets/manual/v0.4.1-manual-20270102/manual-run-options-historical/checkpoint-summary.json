@@ -1,0 +1,383 @@
+[
+  {
+    "checkpoint": "manual-run-options-historical-operation",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  ppvpqqrv demo@example.invalid 2026-01-01 12:00:00 747236f0\n\u258c  \u2502  Rebase source\n   \u2502 \u25cb  rttuwptq demo@example.invalid 2026-01-01 12:00:00 000377cf\n   \u251c\u2500\u256f  Rebase destination\n   \u25cb  zklwwsrq demo@example.invalid 2026-01-01 12:00:00 after-baseline f719aa33\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n  Flags \u00b7 this command only\n\n    Working copy      ignored (history)\n  \u203a Operation         specific ID below\n    Immutable commits protected\n\n  Enter an operation ID (12+ hex digits), or clear it for latest. Historical edits\n  create concurrent history and leave working-copy files unchanged.\n\n  Repository:\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D\n  l5/rebase\n  Fixed to the repository that supplied these operands.\n  Options affect this command only. Normal operation integration stays enabled.\n  Operation:\n  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855\n  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86\n  Working-copy files are ignored. Refresh returns to latest history.\n\n  jj --no-pager --color always --repository\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2D\n  l5/rebase --at-operation\n  ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d050855\n  5dd4400b33acc16411173e1de16f19be94ad06fd1776ae86 rebase -r\n  747236f08d5ffa707b589d72fc01b5b331da448d -o\n  000377cf7cf9acf29214cd973880a1d1817b3fde\n\n  j/k move  space change\n  enter apply to preview  esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#24395d"
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-historical-preview",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  ppvpqqrv demo@example.invalid 2026-01-01 12:00:00 747236f0\n\u258c  \u2502  Rebase source\n   \u2502 \u25cb  rttuwptq demo@example.invalid 2026-01-01 12:00:00 000377cf\n   \u251c\u2500\u256f  Rebase destination\n   \u25cb  zklwwsrq demo@example.invalid 2026-01-01 12:00:00 after-baseline f719aa33\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   Rebase revisions\n\n\n   Source: 747236f08d5ffa707b589d72fc01b5b331da448d\n   Source role: revision only\n   Moves the selected revision (-r); reconnects descendants to its old parents.\n   Destination: 000377cf7cf9acf29214cd973880a1d1817b3fde\n   Placement: onto\n   Makes this revision the new parent (-o).\n\n   ! Rewrites local history.\n   ! Ignores the current working-copy snapshot.\n   ! Runs at operation\n   ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d05\n   08555dd4400b33acc16411173e1de16f19be94ad06fd1776ae86.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.\n   lU2Dl5/rebase --at-operation\n   ae974202a61be02d06ba8a1f46bdce68799c673f53627945f5167fd88a021d3d58a766902d05\n   08555dd4400b33acc16411173e1de16f19be94ad06fd1776ae86 rebase -r\n   747236f08d5ffa707b589d72fc01b5b331da448d -o\n   000377cf7cf9acf29214cd973880a1d1817b3fde\n\n\n\n\n\n   enter run  y copy  esc cancel  f flags\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-historical-completed",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  ppvpqqrv demo@example.invalid 2026-01-01 12:00:00 4d22603b\n\u258c  \u2502  Rebase source\n   \u25cb  rttuwptq demo@example.invalid 2026-01-01 12:00:00 000377cf\n   \u2502  Rebase destination\n   \u25cb  zklwwsrq demo@example.invalid 2026-01-01 12:00:00 after-baseline f719aa33\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   show ppvpqqrv  Rebase source                                                               J/K scroll  p hide\n\n   Error: The working copy is stale (not updated since operation 546335247c36).\n   Hint: Run `jj workspace update-stale` to update it.\n   See https://docs.jj-vcs.dev/latest/working-copy/#stale-working-copy for more information.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                   \u2713 Completed at historical operation \u00b7 latest history refreshed \u00b7 g c history\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-historical-operation-result",
+    "viewport_text": "   jk  output                                                                                             rebase\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/run-options.BX10eN/workflows.lU2Dl5/rebase\n   Rebased 1 commits to destination.\n\n   success, 20 ms\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next row  / find  space page  g go  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

@@ -1,0 +1,537 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 85,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.RGLkCZ\n▌  @  uvrsnnrr demo@example.invalid 2026-01-01 12:00:00 27006e2e\n▌  │  Experiment with forecast caching\n   ○  pnsqowpy demo@example.invalid 2026-01-01 12:00:00 1c63eb59\n   │  Configure request timeouts\n   ○  ttqwnxyt demo@example.invalid 2026-01-01 12:00:00 6e97ff9b\n   │  Add the forecast endpoint\n   ○  tsynoyym alex@example.com 2026-01-01 12:00:00 61e130d1\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   Act\n\n▌  d  describe  enter saves\n   n  new       runs now\n   e  edit      runs now\n   s  squash    preview\n   r  rebase    preview\n   a  abandon   checks first\n   t  restore   preview\n   u  undo      preview\n   o  redo      preview\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter choose   esc close\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.RGLkCZ",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "u",
+        6
+      ],
+      [
+        "vrsnnrr",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2",
+        3
+      ],
+      [
+        "7006e2e",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Experiment with forecast caching",
+        8
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "p",
+        11
+      ],
+      [
+        "nsqowpy",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "1",
+        15
+      ],
+      [
+        "c63eb59",
+        12
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "tt",
+        11
+      ],
+      [
+        "qwnxyt",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "6e",
+        15
+      ],
+      [
+        "97ff9b",
+        12
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "ts",
+        11
+      ],
+      [
+        "ynoyym",
+        12
+      ],
+      " ",
+      [
+        "alex@example.com",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "61",
+        15
+      ],
+      [
+        "e130d1",
+        12
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        16
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "Act",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "▌",
+        20
+      ],
+      [
+        "  d  describe  enter saves",
+        21
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "n",
+        23
+      ],
+      [
+        "  new       runs now",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "e",
+        23
+      ],
+      [
+        "  edit      runs now",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "s",
+        23
+      ],
+      [
+        "  squash    preview",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "r",
+        23
+      ],
+      [
+        "  rebase    preview",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "a",
+        23
+      ],
+      [
+        "  abandon   checks first",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "t",
+        23
+      ],
+      [
+        "  restore   preview",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "u",
+        23
+      ],
+      [
+        "  undo      preview",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "o",
+        23
+      ],
+      [
+        "  redo      preview",
+        22
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "move",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "choose",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "close",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

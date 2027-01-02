@@ -1,0 +1,599 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 104,
+    "y": 37,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#959faf",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#e48383",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#090c15"
+    },
+    {
+      "bg": "#172926"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#172926"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#132020"
+    },
+    {
+      "bg": "#132020"
+    },
+    {
+      "fg": "#c7b461",
+      "bg": "#132020"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     client\n▌  @  slyltnyp alex@example.invalid 2026-01-01 12:00:00 demo d62bb1bb\n▌  │  Review cache publication\n   ○  wntmrwrx demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 20955df7\n   │  Prepare remote workflow\n   ◆  zzzzzzzz root() 00000000\n\n   show slyltnyp  Review cache publication                                                    J/K scroll  p hide\n\n ▾ cache.js                                                                                         +1 −0 ■■■■■\n        │ new file mode 100644\n ▌  1 + │ export const cacheTtlSeconds = 120;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   : git push --dry-run▏\n   error: git push is unavailable in command mode, including --dry-run; use the bookmark view's P action\n   enter run   Ctrl-u clear   backspace edit   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "client",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "s",
+        6
+      ],
+      [
+        "lyltnyp",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "alex@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo",
+        6
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "d",
+        3
+      ],
+      [
+        "62bb1bb",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Review cache publication",
+        8
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "w",
+        11
+      ],
+      [
+        "ntmrwrx",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "review-keep stable-a stable-b stable-c",
+        15
+      ],
+      " ",
+      [
+        "2",
+        16
+      ],
+      [
+        "0955df7",
+        12
+      ]
+    ],
+    [
+      "   │  Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        17
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        18
+      ],
+      " ",
+      [
+        "0",
+        16
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "show ",
+        20
+      ],
+      [
+        "s",
+        21
+      ],
+      [
+        "lyltnyp",
+        22
+      ],
+      [
+        "  ",
+        19
+      ],
+      [
+        "Review cache publication",
+        23
+      ],
+      [
+        "                                                    ",
+        19
+      ],
+      [
+        "J/K",
+        24
+      ],
+      [
+        " scroll  ",
+        20
+      ],
+      [
+        "p",
+        24
+      ],
+      [
+        " hide",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        " ",
+        19
+      ],
+      [
+        "▾ ",
+        25
+      ],
+      [
+        "cache.js                                                                                         ",
+        23
+      ],
+      [
+        "+1",
+        26
+      ],
+      [
+        " ",
+        23
+      ],
+      [
+        "−0",
+        27
+      ],
+      [
+        " ",
+        23
+      ],
+      [
+        "■■■■■",
+        26
+      ]
+    ],
+    [
+      [
+        " ",
+        28
+      ],
+      [
+        "       ",
+        29
+      ],
+      [
+        "│",
+        30
+      ],
+      [
+        " new file mode 100644",
+        29
+      ]
+    ],
+    [
+      [
+        " ",
+        31
+      ],
+      [
+        "▌  1 + ",
+        32
+      ],
+      [
+        "│",
+        33
+      ],
+      [
+        " ",
+        34
+      ],
+      [
+        "export",
+        35
+      ],
+      [
+        " ",
+        36
+      ],
+      [
+        "const",
+        35
+      ],
+      [
+        " cacheTtlSeconds = ",
+        36
+      ],
+      [
+        "120",
+        37
+      ],
+      [
+        ";",
+        36
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        38
+      ],
+      [
+        ": ",
+        39
+      ],
+      [
+        "git push --dry-run▏",
+        38
+      ]
+    ],
+    [
+      [
+        "   error: git push is unavailable in command mode, including --dry-run; use the bookmark view's P action",
+        38
+      ]
+    ],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        40
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "run",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "Ctrl-u",
+        40
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "clear",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "backspace",
+        40
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        40
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "cancel",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

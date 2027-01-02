@@ -1,0 +1,333 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 68,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4"
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  evolog -r scratch@                                                                            repo\n   ○  qvunquuu demo@example.invalid 2026-01-01 12:00:00 scratch@ f273ee42\n   │  (no description set)\n   │  -- operation 6fbe927de347 snapshot working copy\n   ○  qvunquuu/1 demo@example.invalid 2026-01-01 12:00:00 ae4a0d1c (hidden)\n      (empty) (no description set)\n      -- operation 152249469f9d create initial working-copy commit in workspace scratch\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "evolog -r scratch@",
+        2
+      ],
+      [
+        "                                                                            ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "q",
+        4
+      ],
+      [
+        "vunquuu",
+        5
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        6
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        7
+      ],
+      " ",
+      [
+        "scratch@",
+        8
+      ],
+      " ",
+      [
+        "f",
+        9
+      ],
+      [
+        "273ee42",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "(no description set)",
+        6
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "--",
+        5
+      ],
+      " operation ",
+      [
+        "6fbe927de347",
+        10
+      ],
+      " snapshot working copy"
+    ],
+    [
+      "   ○  ",
+      [
+        "q",
+        11
+      ],
+      [
+        "vunquuu",
+        5
+      ],
+      [
+        "/1",
+        11
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        6
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        7
+      ],
+      " ",
+      [
+        "ae",
+        9
+      ],
+      [
+        "4a0d1c",
+        5
+      ],
+      " (hidden)"
+    ],
+    [
+      "      ",
+      [
+        "(empty)",
+        8
+      ],
+      " ",
+      [
+        "(no description set)",
+        8
+      ]
+    ],
+    [
+      "      ",
+      [
+        "--",
+        5
+      ],
+      " operation ",
+      [
+        "152249469f9d",
+        10
+      ],
+      " create initial working-copy commit in workspace scratch"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

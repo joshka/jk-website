@@ -1,0 +1,278 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 59,
+    "y": 41,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    }
+  ],
+  "viewport_text": "   jk  -R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.FJoJKr/workflows.KbAxj4/workspaces/scr\n   Working copy changes:\n   A ../scratch/KEEP-ME.txt\n   Working copy  (@) : tnlrqrtt c740e08c (no description set)\n   Parent commit (@-): zmmpsltl 7c5df3bf Add workspace demo files\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   : describe -m 'Scope audit changed startup workspace' @▏\n   enter run   Ctrl-u clear   backspace edit   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "-R /home/runner/work/jk/jk/target/manual-fixtures/workspaces.FJoJKr/workflows.KbAxj4/workspaces/scr",
+        2
+      ]
+    ],
+    [
+      "   Working copy changes:"
+    ],
+    [
+      "   ",
+      [
+        "A ../scratch/KEEP-ME.txt",
+        3
+      ]
+    ],
+    [
+      "   Working copy  (@) : ",
+      [
+        "t",
+        4
+      ],
+      [
+        "nlrqrtt",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "c",
+        7
+      ],
+      [
+        "740e08c",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "(no description set)",
+        8
+      ]
+    ],
+    [
+      "   Parent commit (@-): ",
+      [
+        "zm",
+        9
+      ],
+      [
+        "mpsltl",
+        10
+      ],
+      " ",
+      [
+        "7",
+        11
+      ],
+      [
+        "c5df3bf",
+        10
+      ],
+      " Add workspace demo files"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        ": ",
+        13
+      ],
+      [
+        "describe -m 'Scope audit changed startup workspace' @▏",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        14
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "run",
+        15
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "Ctrl-u",
+        14
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "clear",
+        15
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "backspace",
+        14
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit",
+        15
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        14
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "cancel",
+        15
+      ]
+    ]
+  ],
+  "scrollback": []
+}

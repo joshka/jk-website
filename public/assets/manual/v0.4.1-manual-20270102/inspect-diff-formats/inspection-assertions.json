@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-diff-formats",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.63DEZ1/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "7b371d4a49867416ae40df1aa457ec5fec16a379",
+      "expected": "7b371d4a49867416ae40df1aa457ec5fec16a379"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n224016ba4c543dc6c29281ac4a7e1bc8c6b75acd\n4ca4b34d3cbceb32c350d030fa2e9a350e1183f1\n7b371d4a49867416ae40df1aa457ec5fec16a379\n99d219251d8c37f22dce127a4489b8b078489c81",
+      "expected": "0000000000000000000000000000000000000000\n224016ba4c543dc6c29281ac4a7e1bc8c6b75acd\n4ca4b34d3cbceb32c350d030fa2e9a350e1183f1\n7b371d4a49867416ae40df1aa457ec5fec16a379\n99d219251d8c37f22dce127a4489b8b078489c81"
+    }
+  ]
+}

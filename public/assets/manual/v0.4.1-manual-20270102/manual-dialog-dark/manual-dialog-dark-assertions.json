@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-dialog-dark",
+  "stage": "manual-dialog-dark",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.OaMQYp",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "76256b7dee48afe09a7e6c31dfe29e2ba64b6190",
+      "expected": "76256b7dee48afe09a7e6c31dfe29e2ba64b6190"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n098f18d84e934e50b694b99a7804a2b2b8d693cb\n315203aeb55ab0b655d5c1acb6ff16b5b469883c\n76256b7dee48afe09a7e6c31dfe29e2ba64b6190\ned52866025923858227a7b9f85c403245c434a58",
+      "expected": "0000000000000000000000000000000000000000\n098f18d84e934e50b694b99a7804a2b2b8d693cb\n315203aeb55ab0b655d5c1acb6ff16b5b469883c\n76256b7dee48afe09a7e6c31dfe29e2ba64b6190\ned52866025923858227a7b9f85c403245c434a58"
+    }
+  ]
+}

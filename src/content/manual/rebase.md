@@ -42,8 +42,8 @@ all of them.
 
 ## If the destination isn't listed
 
-Rebase offers only the changes the log is showing. Cancel, start jk with a wider log, such as
-`jk log -r 'all()'`, and try again. Or name both at the prompt:
+Rebase offers only the changes the log is showing. Cancel, open a wider log, such as
+`:log -r 'all()'`, and try again. Or name both at the prompt:
 
 ```text
 :rebase -s SOURCE -o DESTINATION

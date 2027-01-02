@@ -1,0 +1,491 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 95,
+    "y": 28,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#269d9a",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#3a3a3a"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#3a3a3a"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#3a3a3a",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#3a3a3a",
+      "bold": true
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#3a3a3a",
+      "bold": true
+    },
+    {
+      "fg": "#4e4e4e",
+      "bold": true
+    },
+    {
+      "fg": "#e0e6ee",
+      "bg": "#242c3a"
+    },
+    {
+      "fg": "#65d4cf",
+      "bg": "#242c3a",
+      "bold": true
+    },
+    {
+      "fg": "#8a8a8a"
+    },
+    {
+      "fg": "#4e4e4e"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#242c3a"
+    },
+    {
+      "fg": "#e0e6ee",
+      "bg": "#242c3a",
+      "bold": true
+    }
+  ],
+  "viewport_text": " jk                                                                                                       squash\n * @  rykuutqv demo@example.invalid 2026-01-01 12:00:00 a24316a7\n   │  Squash source\n›  ○  xwkkmztp demo@example.invalid 2026-01-01 12:00:00 2e97405e\n·  │  Squash destination\n   ◆  zzzzzzzz root() 00000000\n\n   show xwkkmztp  Squash destination                                                          J/K scroll  p hide\n\n ▾ destination.txt                                                                                  +1 −0 ■■■■■\n        │ new fil jj squash into 2e97405e6ee07e5bda1372ead4bec2f9431d56a4\n    ⋯   │ destina\n ▌  1 + │ destina\n                  Source 1: a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84\n                  Destination: 2e97405e6ee07e5bda1372ead4bec2f9431d56a4\n                  Scope: whole changes\n                  Message: keep destination description\n\n                  ! Rewrites local history.\n\n                  Command\n                  jj --repository\n                  /home/runner/work/jk/jk/target/manual-fixtures/squash.ITj0A2/workflows.2BkDT\n                  A/squash squash --from a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84 --into\n                  2e97405e6ee07e5bda1372ead4bec2f9431d56a4 --use-destination-message\n\n\n                  enter run  y copy  esc cancel  f flags\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        " jk ",
+        0
+      ],
+      "                                                                                                      squash"
+    ],
+    [
+      " * ",
+      [
+        "@",
+        1
+      ],
+      "  ",
+      [
+        "r",
+        2
+      ],
+      [
+        "ykuutqv",
+        3
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "demo@example.invalid",
+        5
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "2026-01-01 12:00:00",
+        6
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "a",
+        7
+      ],
+      [
+        "24316a7",
+        3
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Squash source",
+        4
+      ]
+    ],
+    [
+      [
+        "›",
+        4
+      ],
+      "  ○  ",
+      [
+        "x",
+        8
+      ],
+      [
+        "wkkmztp",
+        9
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        10
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        11
+      ],
+      " ",
+      [
+        "2",
+        12
+      ],
+      [
+        "e97405e",
+        9
+      ]
+    ],
+    [
+      [
+        "·",
+        4
+      ],
+      "  │  Squash destination"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        6
+      ],
+      "  ",
+      [
+        "z",
+        8
+      ],
+      [
+        "zzzzzzz",
+        9
+      ],
+      " ",
+      [
+        "root()",
+        13
+      ],
+      " ",
+      [
+        "0",
+        12
+      ],
+      [
+        "0000000",
+        9
+      ]
+    ],
+    [],
+    [
+      "   show ",
+      [
+        "x",
+        8
+      ],
+      [
+        "wkkmztp",
+        9
+      ],
+      "  ",
+      [
+        "Squash destination",
+        4
+      ],
+      "                                                          ",
+      [
+        "J/K",
+        0
+      ],
+      " scroll  ",
+      [
+        "p",
+        0
+      ],
+      " hide"
+    ],
+    [],
+    [
+      [
+        " ",
+        14
+      ],
+      [
+        "▾ ",
+        15
+      ],
+      [
+        "destination.txt                                                                                  ",
+        16
+      ],
+      [
+        "+1",
+        17
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "−0",
+        18
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "■■■■■",
+        17
+      ]
+    ],
+    [
+      " ",
+      [
+        "       ",
+        0
+      ],
+      [
+        "│",
+        19
+      ],
+      [
+        " new fil",
+        0
+      ],
+      [
+        " ",
+        20
+      ],
+      [
+        "jj squash into 2e97405e6ee07e5bda1372ead4bec2f9431d56a4",
+        21
+      ]
+    ],
+    [
+      " ",
+      [
+        "   ⋯   ",
+        22
+      ],
+      [
+        "│",
+        23
+      ],
+      [
+        " destina",
+        22
+      ]
+    ],
+    [
+      " ",
+      [
+        "▌  1 + ",
+        13
+      ],
+      [
+        "│",
+        23
+      ],
+      [
+        " destina",
+        13
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " Source 1: a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " Destination: 2e97405e6ee07e5bda1372ead4bec2f9431d56a4",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " Scope: whole changes",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " Message: keep destination description",
+        20
+      ]
+    ],
+    [],
+    [
+      "                 ",
+      [
+        " ",
+        20
+      ],
+      [
+        "! Rewrites local history.",
+        24
+      ]
+    ],
+    [],
+    [
+      "                 ",
+      [
+        " ",
+        20
+      ],
+      [
+        "Command",
+        25
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " jj --repository",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " /home/runner/work/jk/jk/target/manual-fixtures/squash.ITj0A2/workflows.2BkDT",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " A/squash squash --from a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84 --into",
+        20
+      ]
+    ],
+    [
+      "                 ",
+      [
+        " 2e97405e6ee07e5bda1372ead4bec2f9431d56a4 --use-destination-message",
+        20
+      ]
+    ],
+    [],
+    [],
+    [
+      "                 ",
+      [
+        " ",
+        20
+      ],
+      [
+        "enter",
+        21
+      ],
+      [
+        " run  ",
+        20
+      ],
+      [
+        "y",
+        21
+      ],
+      [
+        " copy  ",
+        20
+      ],
+      [
+        "esc",
+        21
+      ],
+      [
+        " cancel  ",
+        20
+      ],
+      [
+        "f",
+        21
+      ],
+      [
+        " flags",
+        20
+      ]
+    ]
+  ],
+  "scrollback": []
+}

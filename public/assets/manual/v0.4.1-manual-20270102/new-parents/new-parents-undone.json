@@ -1,0 +1,838 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 37,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#959faf",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#e48383",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#090c15"
+    },
+    {
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#131d31"
+    },
+    {
+      "bg": "#172926"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#172926"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#132020"
+    },
+    {
+      "bg": "#132020"
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.4rwVdi\n▌  @  vnyyyqsm demo@example.invalid 2026-01-01 12:00:00 ef84dbfb\n▌  │  Experiment with forecast caching\n   │ ○  ssowqknu alex@example.invalid 2026-01-01 12:00:00 4a0164d2\n   ├─╯  Document cache policy\n   ○  rqouynsy demo@example.invalid 2026-01-01 12:00:00 714f4748\n   │  Configure request timeouts\n   ○  mwqyvyyp demo@example.invalid 2026-01-01 12:00:00 272d6ac0\n   │  Add the forecast endpoint\n   ○  kvwkposy alex@example.com 2026-01-01 12:00:00 9affffaf\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   show vnyyyqsm  Experiment with forecast caching                                            J/K scroll  p hide\n\n ▾ src/cache.js                                                                                     +5 −0 ■■■■■\n        │ new file mode 100644\n    ⋯   │ export function remember(city, forecast) {\n ▌  1 + │ const forecasts = new Map();\n ▌  2 + │\n ▌  3 + │ export function remember(city, forecast) {\n ▌  4 + │   forecasts.set(city, forecast);\n ▌  5 + │ }\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.4rwVdi",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "v",
+        6
+      ],
+      [
+        "nyyyqsm",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "e",
+        3
+      ],
+      [
+        "f84dbfb",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Experiment with forecast caching",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "s",
+        11
+      ],
+      [
+        "sowqknu",
+        12
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "4",
+        15
+      ],
+      [
+        "a0164d2",
+        12
+      ]
+    ],
+    [
+      "   ├─╯  Document cache policy"
+    ],
+    [
+      "   ○  ",
+      [
+        "r",
+        11
+      ],
+      [
+        "qouynsy",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "7",
+        15
+      ],
+      [
+        "14f4748",
+        12
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "m",
+        11
+      ],
+      [
+        "wqyvyyp",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "2",
+        15
+      ],
+      [
+        "72d6ac0",
+        12
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "k",
+        11
+      ],
+      [
+        "vwkposy",
+        12
+      ],
+      " ",
+      [
+        "alex@example.com",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "9",
+        15
+      ],
+      [
+        "affffaf",
+        12
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        16
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "show ",
+        19
+      ],
+      [
+        "v",
+        20
+      ],
+      [
+        "nyyyqsm",
+        21
+      ],
+      [
+        "  ",
+        18
+      ],
+      [
+        "Experiment with forecast caching",
+        22
+      ],
+      [
+        "                                            ",
+        18
+      ],
+      [
+        "J/K",
+        23
+      ],
+      [
+        " scroll  ",
+        19
+      ],
+      [
+        "p",
+        23
+      ],
+      [
+        " hide",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        " ",
+        18
+      ],
+      [
+        "▾ src/",
+        24
+      ],
+      [
+        "cache.js                                                                                     ",
+        22
+      ],
+      [
+        "+5",
+        25
+      ],
+      [
+        " ",
+        22
+      ],
+      [
+        "−0",
+        26
+      ],
+      [
+        " ",
+        22
+      ],
+      [
+        "■■■■■",
+        25
+      ]
+    ],
+    [
+      [
+        " ",
+        27
+      ],
+      [
+        "       ",
+        28
+      ],
+      [
+        "│",
+        29
+      ],
+      [
+        " new file mode 100644",
+        28
+      ]
+    ],
+    [
+      [
+        " ",
+        30
+      ],
+      [
+        "   ⋯   ",
+        31
+      ],
+      [
+        "│",
+        32
+      ],
+      [
+        " export function remember(city, forecast) {",
+        31
+      ]
+    ],
+    [
+      [
+        " ",
+        33
+      ],
+      [
+        "▌  1 + ",
+        34
+      ],
+      [
+        "│",
+        35
+      ],
+      [
+        " ",
+        36
+      ],
+      [
+        "const",
+        37
+      ],
+      [
+        " forecasts = new ",
+        38
+      ],
+      [
+        "Map",
+        39
+      ],
+      [
+        "();",
+        38
+      ]
+    ],
+    [
+      [
+        " ",
+        33
+      ],
+      [
+        "▌  2 + ",
+        34
+      ],
+      [
+        "│",
+        35
+      ]
+    ],
+    [
+      [
+        " ",
+        33
+      ],
+      [
+        "▌  3 + ",
+        34
+      ],
+      [
+        "│",
+        35
+      ],
+      [
+        " ",
+        36
+      ],
+      [
+        "export",
+        37
+      ],
+      [
+        " ",
+        38
+      ],
+      [
+        "function",
+        37
+      ],
+      [
+        " ",
+        38
+      ],
+      [
+        "remember",
+        40
+      ],
+      [
+        "(city, forecast) {",
+        38
+      ]
+    ],
+    [
+      [
+        " ",
+        33
+      ],
+      [
+        "▌  4 + ",
+        34
+      ],
+      [
+        "│",
+        35
+      ],
+      [
+        " ",
+        36
+      ],
+      [
+        "  forecasts.",
+        38
+      ],
+      [
+        "set",
+        40
+      ],
+      [
+        "(city, forecast);",
+        38
+      ]
+    ],
+    [
+      [
+        " ",
+        33
+      ],
+      [
+        "▌  5 + ",
+        34
+      ],
+      [
+        "│",
+        35
+      ],
+      [
+        " ",
+        36
+      ],
+      [
+        "}",
+        38
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        2
+      ],
+      [
+        "enter",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        2
+      ],
+      [
+        "d",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        2
+      ],
+      [
+        "space",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        2
+      ],
+      [
+        "a",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        2
+      ],
+      [
+        "g",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        2
+      ],
+      [
+        "v",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        2
+      ],
+      [
+        "/",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        2
+      ],
+      [
+        ":",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        2
+      ],
+      [
+        "q",
+        41
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

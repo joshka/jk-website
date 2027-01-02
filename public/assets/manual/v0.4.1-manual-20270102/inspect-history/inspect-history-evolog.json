@@ -1,0 +1,407 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 68,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#487fd4"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  evolog -r mpvpmwkr                                                                                   repo\n   @  mpvpmwkr alex@example.invalid 2026-01-01 12:00:00 candidate 7e2a098a\n   │  Experiment with forecast caching\n   │  -- operation ce2ffd75397e describe commit 598173affa9013e55d3520f8e40352f29dc086e0\n   ○  mpvpmwkr/1 alex@example.invalid 2026-01-01 12:00:00 598173af (hidden)\n   │  Try a longer cache window\n   │  -- operation 6f0f50042979 snapshot working copy\n   ○  mpvpmwkr/2 alex@example.invalid 2026-01-01 12:00:00 10c3d0ce (hidden)\n      (empty) Try a longer cache window\n      -- operation b63ca710a2bc new empty commit\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "evolog -r mpvpmwkr",
+        2
+      ],
+      [
+        "                                                                                   ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        4
+      ],
+      "  ",
+      [
+        "m",
+        5
+      ],
+      [
+        "pvpmwkr",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "alex@example.invalid",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "2026-01-01 12:00:00",
+        9
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "candidate",
+        5
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "7",
+        10
+      ],
+      [
+        "e2a098a",
+        6
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Experiment with forecast caching",
+        7
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "--",
+        11
+      ],
+      " operation ",
+      [
+        "ce2ffd75397e",
+        12
+      ],
+      " describe commit 598173affa9013e55d3520f8e40352f29dc086e0"
+    ],
+    [
+      "   ○  ",
+      [
+        "m",
+        7
+      ],
+      [
+        "pvpmwkr",
+        11
+      ],
+      [
+        "/1",
+        7
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "59",
+        15
+      ],
+      [
+        "8173af",
+        11
+      ],
+      " (hidden)"
+    ],
+    [
+      "   │  Try a longer cache window"
+    ],
+    [
+      "   │  ",
+      [
+        "--",
+        11
+      ],
+      " operation ",
+      [
+        "6f0f50042979",
+        12
+      ],
+      " snapshot working copy"
+    ],
+    [
+      "   ○  ",
+      [
+        "m",
+        7
+      ],
+      [
+        "pvpmwkr",
+        11
+      ],
+      [
+        "/2",
+        7
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "1",
+        15
+      ],
+      [
+        "0c3d0ce",
+        11
+      ],
+      " (hidden)"
+    ],
+    [
+      "      ",
+      [
+        "(empty)",
+        16
+      ],
+      " Try a longer cache window"
+    ],
+    [
+      "      ",
+      [
+        "--",
+        11
+      ],
+      " operation ",
+      [
+        "b63ca710a2bc",
+        12
+      ],
+      " new empty commit"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        17
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

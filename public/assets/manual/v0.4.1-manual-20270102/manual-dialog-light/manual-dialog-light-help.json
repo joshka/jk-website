@@ -1,0 +1,652 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 85,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#000000",
+    "bg": "#ffffff"
+  },
+  "styles": [
+    {
+      "fg": "#ffffff",
+      "bg": "#0000bb",
+      "bold": true
+    },
+    {
+      "bg": "#e7eefc"
+    },
+    {
+      "fg": "#161616",
+      "bg": "#e7eefc"
+    },
+    {
+      "bg": "#bbcef5"
+    },
+    {
+      "fg": "#0000bb",
+      "bg": "#bbcef5",
+      "bold": true
+    },
+    {
+      "bg": "#e5edfc"
+    },
+    {
+      "bg": "#e5edfc",
+      "bold": true
+    },
+    {
+      "fg": "#0000bb",
+      "bg": "#e5edfc",
+      "bold": true
+    },
+    {
+      "fg": "#0000bb",
+      "bg": "#e7eefc",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.3DxNZ4\n   Help\n\n   This screen:\n   Enter          read the change         d              read its files\n   Space          mark                    l/h →/←        unfold, fold\n   /              find                    n/N            next, prior match\n   J/K            scroll the pane         p              hide the pane\n\n   Move:\n   j/k ↓/↑        move                    Ctrl-d/u       half a page\n   Ctrl-f/b       page                    PgDn/PgUp      page\n   g g Home       first row               G End          last row\n   Ctrl-j/k       scroll a line\n\n   Act:\n   a d            describe                a n            new\n   a e            edit                    a s            squash\n   a r            rebase                  a a            abandon\n   a t            restore                 a u            undo\n   a o            redo\n\n   Go to:\n   g l            log                     g h            home\n   g s            status                  g b            bookmarks\n   g w            workspaces              g o            operation log\n   g c            command history\n\n   View:\n   v d            jj's own diff           v e            evolog\n   v t            log template\n\n   Everywhere:\n   r              refresh                 :              run a jj command\n   !              run another program     ?              help\n   Esc Backspace  back one step           q              close, or quit\n   Ctrl-c         quit\n\n   j/k scroll   esc close\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.3DxNZ4",
+        2
+      ]
+    ],
+    [
+      [
+        "   ",
+        3
+      ],
+      [
+        "Help",
+        4
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "This screen:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Enter",
+        7
+      ],
+      [
+        "          read the change         ",
+        5
+      ],
+      [
+        "d",
+        7
+      ],
+      [
+        "              read its files",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Space",
+        7
+      ],
+      [
+        "          mark                    ",
+        5
+      ],
+      [
+        "l/h →/←",
+        7
+      ],
+      [
+        "        unfold, fold",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "/",
+        7
+      ],
+      [
+        "              find                    ",
+        5
+      ],
+      [
+        "n/N",
+        7
+      ],
+      [
+        "            next, prior match",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "J/K",
+        7
+      ],
+      [
+        "            scroll the pane         ",
+        5
+      ],
+      [
+        "p",
+        7
+      ],
+      [
+        "              hide the pane",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Move:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "j/k ↓/↑",
+        7
+      ],
+      [
+        "        move                    ",
+        5
+      ],
+      [
+        "Ctrl-d/u",
+        7
+      ],
+      [
+        "       half a page",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-f/b",
+        7
+      ],
+      [
+        "       page                    ",
+        5
+      ],
+      [
+        "PgDn/PgUp",
+        7
+      ],
+      [
+        "      page",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g g Home",
+        7
+      ],
+      [
+        "       first row               ",
+        5
+      ],
+      [
+        "G End",
+        7
+      ],
+      [
+        "          last row",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-j/k",
+        7
+      ],
+      [
+        "       scroll a line",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Act:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a d",
+        7
+      ],
+      [
+        "            describe                ",
+        5
+      ],
+      [
+        "a n",
+        7
+      ],
+      [
+        "            new",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a e",
+        7
+      ],
+      [
+        "            edit                    ",
+        5
+      ],
+      [
+        "a s",
+        7
+      ],
+      [
+        "            squash",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a r",
+        7
+      ],
+      [
+        "            rebase                  ",
+        5
+      ],
+      [
+        "a a",
+        7
+      ],
+      [
+        "            abandon",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a t",
+        7
+      ],
+      [
+        "            restore                 ",
+        5
+      ],
+      [
+        "a u",
+        7
+      ],
+      [
+        "            undo",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a o",
+        7
+      ],
+      [
+        "            redo",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Go to:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g l",
+        7
+      ],
+      [
+        "            log                     ",
+        5
+      ],
+      [
+        "g h",
+        7
+      ],
+      [
+        "            home",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g s",
+        7
+      ],
+      [
+        "            status                  ",
+        5
+      ],
+      [
+        "g b",
+        7
+      ],
+      [
+        "            bookmarks",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g w",
+        7
+      ],
+      [
+        "            workspaces              ",
+        5
+      ],
+      [
+        "g o",
+        7
+      ],
+      [
+        "            operation log",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g c",
+        7
+      ],
+      [
+        "            command history",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "View:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "v d",
+        7
+      ],
+      [
+        "            jj's own diff           ",
+        5
+      ],
+      [
+        "v e",
+        7
+      ],
+      [
+        "            evolog",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "v t",
+        7
+      ],
+      [
+        "            log template",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Everywhere:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "r",
+        7
+      ],
+      [
+        "              refresh                 ",
+        5
+      ],
+      [
+        ":",
+        7
+      ],
+      [
+        "              run a jj command",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "!",
+        7
+      ],
+      [
+        "              run another program     ",
+        5
+      ],
+      [
+        "?",
+        7
+      ],
+      [
+        "              help",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Esc Backspace",
+        7
+      ],
+      [
+        "  back one step           ",
+        5
+      ],
+      [
+        "q",
+        7
+      ],
+      [
+        "              close, or quit",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-c",
+        7
+      ],
+      [
+        "         quit",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        8
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        8
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "close",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

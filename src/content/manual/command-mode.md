@@ -17,7 +17,7 @@ Type what you would type after `jj`:
 :describe -m 'Explain the parser change' @
 ```
 
-A command with its own screen, such as `:status` or `:op log`, opens it. Any other shows what it
+A command with its own screen, such as `:log`, `:status` or `:op log`, opens it. Any other shows what it
 printed. The change you selected isn't passed along, so name the revision.
 
 In the output, `e` edits and reruns the command, and `Esc` goes back. If it changed the repository,

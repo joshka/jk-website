@@ -22,7 +22,7 @@ is colored by language, and the words that changed are marked.
 | `{` / `}`     | Go to the previous or next hunk.                         |
 | `f`           | List the files. `Enter` goes to one.                     |
 | `s`           | Put old and new side by side. Needs about 106 columns.   |
-| `/`           | Search. Case matters here, unlike in the log.            |
+| `/`           | Search, ignoring case. `n` and `N` move between matches. |
 | `a`           | Open the same actions as in the log.                     |
 | `Esc`         | Clear the search, then go back.                          |
 
@@ -50,14 +50,13 @@ To limit a diff to some files, use the prompt: `:diff -r @ src`.
 
 ## Find a change in the log
 
-`/` searches the rows you can see. In 0.4.0 it misses descriptions on lines where one
-branch joins another, even though it underlines them.
+`/` searches the rows you can see, ignoring case. Press it again to start a new search.
 
 `l` and `h` unfold and fold a change's details in place. A `~` row stands for changes the log leaves
 out. `Enter` or `l` on it opens them, and `h` or `Esc` returns.
 
-`v t` switches the log template. To see different changes, start with a revset, such as
-`jk log -r 'mine()'`.
+`v t` switches the log template. To see different changes, run `:log` with a revset, such as
+`:log -r 'mine()'`. `Esc` goes back to the log you had.
 
 ## See earlier versions of a change
 

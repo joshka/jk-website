@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-dialog-auto",
+  "stage": "manual-dialog-auto",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.RGLkCZ",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "27006e2e20cb29f28e952839b19962343ab31da2",
+      "expected": "27006e2e20cb29f28e952839b19962343ab31da2"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n1c63eb59c3690dc47b03f09769d84021f2254d95\n27006e2e20cb29f28e952839b19962343ab31da2\n61e130d1e7cbfd243889a54299fdbd9751cd0f48\n6e97ff9b5ed814b1ea711e94c187c52f4d972928",
+      "expected": "0000000000000000000000000000000000000000\n1c63eb59c3690dc47b03f09769d84021f2254d95\n27006e2e20cb29f28e952839b19962343ab31da2\n61e130d1e7cbfd243889a54299fdbd9751cd0f48\n6e97ff9b5ed814b1ea711e94c187c52f4d972928"
+    }
+  ]
+}

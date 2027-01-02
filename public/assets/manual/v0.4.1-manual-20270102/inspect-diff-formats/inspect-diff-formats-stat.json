@@ -1,0 +1,261 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 95,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  diff -r @ --stat                                                                                     repo\n   README.md    | 2 ++\n   config.json  | 2 +-\n   src/cache.js | 4 ++--\n   3 files changed, 5 insertions(+), 3 deletions(-)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  [/] file  f files  / find  v format  space page  g go  r refresh  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff -r @ --stat",
+        2
+      ],
+      [
+        "                                                                                     ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   README.md    | 2 ",
+      [
+        "++",
+        4
+      ]
+    ],
+    [
+      "   config.json  | 2 ",
+      [
+        "+",
+        4
+      ],
+      [
+        "-",
+        5
+      ]
+    ],
+    [
+      "   src/cache.js | 4 ",
+      [
+        "++",
+        4
+      ],
+      [
+        "--",
+        5
+      ]
+    ],
+    [
+      "   3 files changed, 5 insertions(+), 3 deletions(-)"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "[/]",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "file  ",
+        3
+      ],
+      [
+        "f",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        3
+      ],
+      [
+        "/",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "v",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "format  ",
+        3
+      ],
+      [
+        "space",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "q",
+        6
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

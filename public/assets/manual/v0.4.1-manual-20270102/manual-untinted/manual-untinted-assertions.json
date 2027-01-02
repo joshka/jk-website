@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-untinted",
+  "stage": "manual-untinted",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/squash.ITj0A2/workflows.2BkDTA/squash",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84",
+      "expected": "a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n2e97405e6ee07e5bda1372ead4bec2f9431d56a4\na24316a7fbbba44fee58b4b8d8c8b4dd616b0b84",
+      "expected": "0000000000000000000000000000000000000000\n2e97405e6ee07e5bda1372ead4bec2f9431d56a4\na24316a7fbbba44fee58b4b8d8c8b4dd616b0b84"
+    }
+  ]
+}

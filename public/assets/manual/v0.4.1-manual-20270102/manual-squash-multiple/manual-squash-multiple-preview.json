@@ -1,0 +1,543 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 23,
+    "y": 18,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#d58bf0"
+    },
+    {
+      "fg": "#75cf84",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#0f141f",
+      "bg": "#d58bf0"
+    },
+    {
+      "fg": "#4a515d"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "faint": true,
+      "strikethrough": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#223556"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     squash\n   ┊  (empty) (no description set)                                                               ↑ nknrsoqw new ▂\n   ┊ ◌  xyouymxv alex@example.invalid 2026-01-01 12:00:00 ae423f7c   goes into it                               █\n   ┊    Squash second source                                                                                    █\n   ┊ ◌  pmzottxp demo@example.invalid 2026-01-01 12:00:00 d93d7c6a   goes into it                               █\n   ┊    Squash source                                                                                           █\n▌  ○  ppzlukww demo@example.invalid 2026-01-01 12:00:00 4cb29548   into this                                    █\n▌  │  Squash destination                                                                                        ▔\n\n   Squash\n\n   Squash  xyouymxv  Squash second source\n   Squash  pmzottxp  Squash source\n   into    ppzlukww  Squash destination\n\n   Message  u keep the destination's    b combine them\n\n   $       jj squash --from xyouymxv --from pmzottxp --into ppzlukww -u\n   Result  No conflicts\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   / find   f flags   enter squash   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "squash",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        3
+      ],
+      "  ",
+      [
+        "(empty)",
+        4
+      ],
+      [
+        " ",
+        5
+      ],
+      [
+        "(no description set)",
+        4
+      ],
+      "                                                              ",
+      [
+        " ↑ nknrsoqw new ",
+        6
+      ],
+      [
+        "▂",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        3
+      ],
+      " ",
+      [
+        "◌",
+        8
+      ],
+      "  ",
+      [
+        "xyouymxv alex@example.invalid 2026-01-01 12:00:00 ae423f7c",
+        9
+      ],
+      "  ",
+      [
+        " goes into it ",
+        6
+      ],
+      "                              ",
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        3
+      ],
+      " ",
+      [
+        " ",
+        8
+      ],
+      "  ",
+      [
+        "Squash second source",
+        9
+      ],
+      "                                                                                    ",
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        3
+      ],
+      " ",
+      [
+        "◌",
+        8
+      ],
+      "  ",
+      [
+        "pmzottxp demo@example.invalid 2026-01-01 12:00:00 d93d7c6a",
+        9
+      ],
+      "  ",
+      [
+        " goes into it ",
+        6
+      ],
+      "                              ",
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        3
+      ],
+      " ",
+      [
+        " ",
+        8
+      ],
+      "  ",
+      [
+        "Squash source",
+        9
+      ],
+      "                                                                                           ",
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  ○  ",
+        11
+      ],
+      [
+        "p",
+        12
+      ],
+      [
+        "pzlukww",
+        13
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "demo@example.invalid",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "4",
+        16
+      ],
+      [
+        "cb29548",
+        13
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        " into this ",
+        0
+      ],
+      [
+        "                                   ",
+        11
+      ],
+      [
+        "█",
+        17
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  │  Squash destination                                                                                        ",
+        11
+      ],
+      [
+        "▔",
+        17
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "Squash",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Squash  ",
+        21
+      ],
+      [
+        "xyouymxv  ",
+        20
+      ],
+      [
+        "Squash second source",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Squash  ",
+        21
+      ],
+      [
+        "pmzottxp  ",
+        20
+      ],
+      [
+        "Squash source",
+        22
+      ]
+    ],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "into    ",
+        21
+      ],
+      [
+        "ppzlukww  ",
+        20
+      ],
+      [
+        "Squash destination",
+        22
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Message ",
+        21
+      ],
+      [
+        " ",
+        23
+      ],
+      [
+        "u",
+        24
+      ],
+      [
+        " keep the destination's ",
+        23
+      ],
+      [
+        "  ",
+        20
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "b",
+        25
+      ],
+      [
+        " combine them",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "$       ",
+        21
+      ],
+      [
+        "jj squash --from xyouymxv --from pmzottxp --into ppzlukww -u",
+        20
+      ]
+    ],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Result  No conflicts",
+        21
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        26
+      ],
+      [
+        " destination   ",
+        1
+      ],
+      [
+        "/",
+        26
+      ],
+      [
+        " find   ",
+        1
+      ],
+      [
+        "f",
+        26
+      ],
+      [
+        " flags   ",
+        1
+      ],
+      [
+        "enter",
+        26
+      ],
+      [
+        " squash   ",
+        1
+      ],
+      [
+        "esc",
+        26
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

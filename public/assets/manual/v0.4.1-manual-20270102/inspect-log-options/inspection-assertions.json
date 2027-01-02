@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-log-options",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.qqLGiD/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "3cf403fdaa39d45b191a1f9c66e1417dbf289901",
+      "expected": "3cf403fdaa39d45b191a1f9c66e1417dbf289901"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n2ef060b8e85976786442d00c3782b79c803dbdd3\n3cf403fdaa39d45b191a1f9c66e1417dbf289901\n3fd60bbe1c40e4361eccf0ff3902385f3950e0da\nf7de31ef08d3243f99b55ce01d76391725375c6d",
+      "expected": "0000000000000000000000000000000000000000\n2ef060b8e85976786442d00c3782b79c803dbdd3\n3cf403fdaa39d45b191a1f9c66e1417dbf289901\n3fd60bbe1c40e4361eccf0ff3902385f3950e0da\nf7de31ef08d3243f99b55ce01d76391725375c6d"
+    }
+  ]
+}

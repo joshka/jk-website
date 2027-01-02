@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-squash",
+  "stage": "manual-squash-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/squash.rP3pEw/workflows.UkJASd/squash",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "41e460cf503ccabc71d7bd3f511d80147afca6f7",
+      "expected": "41e460cf503ccabc71d7bd3f511d80147afca6f7"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n41e460cf503ccabc71d7bd3f511d80147afca6f7\n6c559d317d74b796f60ebc228d91cf2c19d06cdd",
+      "expected": "0000000000000000000000000000000000000000\n41e460cf503ccabc71d7bd3f511d80147afca6f7\n6c559d317d74b796f60ebc228d91cf2c19d06cdd"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-history",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "7e2a098a7c858f3c24605955f827a810bca622a7",
+      "expected": "7e2a098a7c858f3c24605955f827a810bca622a7"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n2e5d0c923a08f708de34521e59cb952164b3e8c1\n4d21b2d41bca8319b5f7443d256ac61b3abca7c0\n7e2a098a7c858f3c24605955f827a810bca622a7\nf7acfd6460df9d76b9c8d739825f1068effa592b",
+      "expected": "0000000000000000000000000000000000000000\n2e5d0c923a08f708de34521e59cb952164b3e8c1\n4d21b2d41bca8319b5f7443d256ac61b3abca7c0\n7e2a098a7c858f3c24605955f827a810bca622a7\nf7acfd6460df9d76b9c8d739825f1068effa592b"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#487fd4"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  show -r scratch@                                                                              repo\n   $ jj show -r scratch@\n\n   Commit ID: f273ee421b931794ea04b89d789ca4498c60f98e\n   Change ID: qvunquuuzsropttptpqryvxmrvskuvzw\n   Author   :<redacted> Author <demo@example.invalid> (2026-01-01 12:00:00)\n   Committer: Alex Developer <alex@example.invalid> (2026-01-01 12:00:00)\n\n       (no description set)\n\n   Added regular file KEEP-ME.txt:\n           1: workspace files remain after metadata changes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "show -r scratch@",
+        2
+      ],
+      [
+        "                                                                              ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj show -r scratch@",
+        4
+      ]
+    ],
+    [],
+    [
+      "   Commit ID: ",
+      [
+        "f273ee421b931794ea04b89d789ca4498c60f98e",
+        5
+      ]
+    ],
+    [
+      "   Change ID: ",
+      [
+        "qvunquuuzsropttptpqryvxmrvskuvzw",
+        6
+      ]
+    ],
+    [
+      "   Author   :<redacted> Author <",
+      [
+        "demo@example.invalid",
+        7
+      ],
+      "> (",
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      ")"
+    ],
+    [
+      "   Committer: ",
+      [
+        "Alex Developer",
+        7
+      ],
+      " <",
+      [
+        "alex@example.invalid",
+        7
+      ],
+      "> (",
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      ")"
+    ],
+    [],
+    [
+      "   ",
+      [
+        "    (no description set)",
+        7
+      ]
+    ],
+    [],
+    [
+      "   ",
+      [
+        "Added regular file KEEP-ME.txt:",
+        9
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   1",
+        10
+      ],
+      ": ",
+      [
+        "workspace files remain after metadata changes",
+        11
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

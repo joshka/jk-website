@@ -1,0 +1,296 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 29,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#487fd4"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  op diff --operation 6bbfedcd7cdb                                                                     repo\n   From operation: 6400ff95bbb3 (2026-01-01 12:00:00) describe commit c3982456fa56bef7c111c1f8656b8868f9367cba\n     To operation: 6bbfedcd7cdb (2026-01-01 12:00:00) create bookmark candidate pointing to commit 0dca11cb6a515\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "op diff --operation 6bbfedcd7cdb",
+        2
+      ],
+      [
+        "                                                                     ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   From operation: ",
+      [
+        "6400ff95bbb3",
+        4
+      ],
+      " (",
+      [
+        "2026-01-01 12:00:00",
+        5
+      ],
+      ") describe commit c3982456fa56bef7c111c1f8656b8868f9367cba"
+    ],
+    [
+      "     To operation: ",
+      [
+        "6bbfedcd7cdb",
+        4
+      ],
+      " (",
+      [
+        "2026-01-01 12:00:00",
+        5
+      ],
+      ") create bookmark candidate pointing to commit 0dca11cb6a515"
+    ],
+    [],
+    [
+      "   Changed local bookmarks:"
+    ],
+    [
+      "   candidate:"
+    ],
+    [
+      "   ",
+      [
+        "+",
+        6
+      ],
+      " ",
+      [
+        "nz",
+        7
+      ],
+      [
+        "srmlnq",
+        8
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "0d",
+        10
+      ],
+      [
+        "ca11cb",
+        8
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "candidate",
+        7
+      ],
+      [
+        " | ",
+        8
+      ],
+      [
+        "Experiment with forecast caching",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "-",
+        11
+      ],
+      " (absent)"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

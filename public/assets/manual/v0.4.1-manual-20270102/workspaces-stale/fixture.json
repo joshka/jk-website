@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/workspaces/repo",
+  "kind": "workspaces-stale",
+  "initial_commit": "b4edc05c16439ab0a077cc13c849831618cbecf6",
+  "initial_operation": "fd7023d9b4802c4838252300ae31f10d89429d676fb53ad6e350666c4974d3f820660383bf2fd6ada426eae99f6a0b95d739da5c695d1638dd04528589e0ad8b",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

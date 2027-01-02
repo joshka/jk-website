@@ -1,0 +1,20 @@
+{
+  "scenario": "abandon-probe-failure",
+  "stage": "abandon-probe-failure",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.OIVyBt",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "1acfbc16e06ae942a0f2127131cc8baa04d2684a",
+      "expected": "1acfbc16e06ae942a0f2127131cc8baa04d2684a"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n1acfbc16e06ae942a0f2127131cc8baa04d2684a\n3a3c70fd7cdacdc2f86673408115ca87b1e36c91\n3c28e6661e73d6d9c8414de61b777257e009f520\n809966351ccd9f8fc77912e4456bb55e45a1aa8e\ne7d9f67fc9e3c63f3a9be93c591f514fc5ba00be",
+      "expected": "0000000000000000000000000000000000000000\n1acfbc16e06ae942a0f2127131cc8baa04d2684a\n3a3c70fd7cdacdc2f86673408115ca87b1e36c91\n3c28e6661e73d6d9c8414de61b777257e009f520\n809966351ccd9f8fc77912e4456bb55e45a1aa8e\ne7d9f67fc9e3c63f3a9be93c591f514fc5ba00be"
+    }
+  ]
+}

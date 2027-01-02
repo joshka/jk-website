@@ -43,7 +43,7 @@ python3 scripts/import-manual-evidence.py \
   --source ../jk/manual-audit \
   --evidence ../jk/manual-audit/target/manual-recordings/ci-RUN_ID \
   --review-index ../jk/manual-audit/docs/manual-evidence-index.json \
-  --version v0.3.0-manual-20260921
+  --version v0.4.1-manual-20270102
 pnpm build
 pnpm check:site
 ```

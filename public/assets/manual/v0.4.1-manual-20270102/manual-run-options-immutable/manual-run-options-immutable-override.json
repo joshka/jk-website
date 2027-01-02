@@ -1,0 +1,458 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 41,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n▌  @  sumllnlz demo@example.invalid 2026-01-01 12:00:00 00748e0f\n▌  │  Rebase source\n   │ ○  vpollqzt demo@example.invalid 2026-01-01 12:00:00 4b2c2976\n   ├─╯  Rebase destination\n   ◆  rlwvqnuw demo@example.invalid 2026-01-01 12:00:00 6860f538\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   Rebase revisions\n\n\n   Source: 00748e0f2517d21834537b36f4b0629dcec0d195\n   Source role: revision only\n   Moves the selected revision (-r); reconnects descendants to its old parents.\n   Destination: 4b2c2976f581621a1aebc3ed050f4dce8df13046\n   Placement: onto\n   Makes this revision the new parent (-o).\n\n   ! Rewrites local history.\n   ! May rewrite immutable commits.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/manual-fixtures/run-options-immutable.2jLp94/\n   workflows.P7z4dJ/rebase --ignore-immutable rebase -r\n   00748e0f2517d21834537b36f4b0629dcec0d195 -o\n   4b2c2976f581621a1aebc3ed050f4dce8df13046\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel  f flags\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "s",
+        6
+      ],
+      [
+        "umllnlz",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        5
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "007",
+        3
+      ],
+      [
+        "48e0f",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Rebase source",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "v",
+        10
+      ],
+      [
+        "pollqzt",
+        11
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        12
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        13
+      ],
+      " ",
+      [
+        "4",
+        14
+      ],
+      [
+        "b2c2976",
+        11
+      ]
+    ],
+    [
+      "   ├─╯  Rebase destination"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        15
+      ],
+      "  ",
+      [
+        "r",
+        10
+      ],
+      [
+        "lwvqnuw",
+        11
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        12
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        13
+      ],
+      " ",
+      [
+        "6",
+        14
+      ],
+      [
+        "860f538",
+        11
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        15
+      ],
+      "  ",
+      [
+        "z",
+        10
+      ],
+      [
+        "zzzzzzz",
+        11
+      ],
+      " ",
+      [
+        "root()",
+        16
+      ],
+      " ",
+      [
+        "000",
+        14
+      ],
+      [
+        "00000",
+        11
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        17
+      ],
+      [
+        "Rebase revisions",
+        18
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   Source: 00748e0f2517d21834537b36f4b0629dcec0d195",
+        19
+      ]
+    ],
+    [
+      [
+        "   Source role: revision only",
+        19
+      ]
+    ],
+    [
+      [
+        "   Moves the selected revision (-r); reconnects descendants to its old parents.",
+        19
+      ]
+    ],
+    [
+      [
+        "   Destination: 4b2c2976f581621a1aebc3ed050f4dce8df13046",
+        19
+      ]
+    ],
+    [
+      [
+        "   Placement: onto",
+        19
+      ]
+    ],
+    [
+      [
+        "   Makes this revision the new parent (-o).",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "! Rewrites local history.",
+        20
+      ]
+    ],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "! May rewrite immutable commits.",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "Command",
+        21
+      ]
+    ],
+    [
+      [
+        "   jj --repository",
+        19
+      ]
+    ],
+    [
+      [
+        "   /home/runner/work/jk/jk/target/manual-fixtures/run-options-immutable.2jLp94/",
+        19
+      ]
+    ],
+    [
+      [
+        "   workflows.P7z4dJ/rebase --ignore-immutable rebase -r",
+        19
+      ]
+    ],
+    [
+      [
+        "   00748e0f2517d21834537b36f4b0629dcec0d195 -o",
+        19
+      ]
+    ],
+    [
+      [
+        "   4b2c2976f581621a1aebc3ed050f4dce8df13046",
+        19
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        22
+      ],
+      [
+        " run  ",
+        1
+      ],
+      [
+        "y",
+        22
+      ],
+      [
+        " copy  ",
+        1
+      ],
+      [
+        "esc",
+        22
+      ],
+      [
+        " cancel  ",
+        1
+      ],
+      [
+        "f",
+        22
+      ],
+      [
+        " flags",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

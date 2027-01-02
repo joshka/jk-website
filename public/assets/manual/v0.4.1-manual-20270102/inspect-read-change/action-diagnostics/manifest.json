@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "results": [
+    {
+      "tape": "inspect-read-change.tape",
+      "status": "passed"
+    }
+  ],
+  "problems": [],
+  "media": [
+    {
+      "name": "betamax-betamax-inspect-read-change-r1-m1.inspect-read-change.mp4",
+      "label": "inspect-read-change.tape (mp4)",
+      "type": "video/mp4"
+    },
+    {
+      "name": "betamax-betamax-inspect-read-change-r1-m2.inspect-read-change-description.png",
+      "label": "inspect-read-change-description.png",
+      "type": "image/png"
+    },
+    {
+      "name": "betamax-betamax-inspect-read-change-r1-m3.inspect-read-change-files.png",
+      "label": "inspect-read-change-files.png",
+      "type": "image/png"
+    },
+    {
+      "name": "betamax-betamax-inspect-read-change-r1-m4.inspect-read-change-next.png",
+      "label": "inspect-read-change-next.png",
+      "type": "image/png"
+    },
+    {
+      "name": "betamax-betamax-inspect-read-change-r1-m5.inspect-read-change-side-by-side.png",
+      "label": "inspect-read-change-side-by-side.png",
+      "type": "image/png"
+    }
+  ]
+}

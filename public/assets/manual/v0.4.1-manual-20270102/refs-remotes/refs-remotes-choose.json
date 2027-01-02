@@ -1,0 +1,373 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 40,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  bookmark list                                                                               client\n▌  demo: ryvvspnw aa5bf2f0 Review cache publication\n   review-keep: qmqwxllt 1347c152 Prepare remote workflow\n   stable-a: qmqwxllt 1347c152 Prepare remote workflow\n   stable-b: qmqwxllt 1347c152 Prepare remote workflow\n   stable-c: qmqwxllt 1347c152 Prepare remote workflow\n\n   Fetch from remote\n\n▌  fixture\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter preview   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "bookmark list",
+        2
+      ],
+      [
+        "                                                                               ",
+        1
+      ],
+      [
+        "client",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "demo",
+        6
+      ],
+      [
+        ": ",
+        5
+      ],
+      [
+        "r",
+        7
+      ],
+      [
+        "yvvspnw",
+        8
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "a",
+        4
+      ],
+      [
+        "a5bf2f0",
+        8
+      ],
+      [
+        " Review cache publication",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "review-keep",
+        10
+      ],
+      ": ",
+      [
+        "q",
+        11
+      ],
+      [
+        "mqwxllt",
+        12
+      ],
+      " ",
+      [
+        "1",
+        13
+      ],
+      [
+        "347c152",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-a",
+        10
+      ],
+      ": ",
+      [
+        "q",
+        11
+      ],
+      [
+        "mqwxllt",
+        12
+      ],
+      " ",
+      [
+        "1",
+        13
+      ],
+      [
+        "347c152",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-b",
+        10
+      ],
+      ": ",
+      [
+        "q",
+        11
+      ],
+      [
+        "mqwxllt",
+        12
+      ],
+      " ",
+      [
+        "1",
+        13
+      ],
+      [
+        "347c152",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-c",
+        10
+      ],
+      ": ",
+      [
+        "q",
+        11
+      ],
+      [
+        "mqwxllt",
+        12
+      ],
+      " ",
+      [
+        "1",
+        13
+      ],
+      [
+        "347c152",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [],
+    [
+      [
+        "   ",
+        14
+      ],
+      [
+        "Fetch from remote",
+        15
+      ]
+    ],
+    [],
+    [
+      [
+        "▌",
+        16
+      ],
+      [
+        "  fixture",
+        17
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "move",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "preview",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        18
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "cancel",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

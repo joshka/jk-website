@@ -1,0 +1,435 @@
+[
+  {
+    "checkpoint": "inspect-root-forms-custom-log",
+    "viewport_text": "   jk  log -T builtin_log_oneline                                                                           repo\n\u258c  @  qswsxtln alex 2026-01-01 12:00:00 candidate 32f0241e Experiment with forecast caching\n   \u25cb  qztqkmmn alex 2026-01-01 12:00:00 e626f8b7 Configure request timeouts\n   \u25cb  zxylqnor alex 2026-01-01 12:00:00 51320e5b Add the forecast endpoint\n\n   show qswsxtln  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be README.md                                                                                        +2 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n      \u22ef   \u2502 2 unchanged lines \u00b7 # Forecast service                                                              \u2588\n   3  3   \u2502 Reliable forecasts for every city.                                                                  \u2588\n   4  4   \u2502                                                                                                     \u2588\n   5  5   \u2502 Requests time out after three seconds.                                                              \u2588\n \u258c    6 + \u2502                                                                                                     \u2588\n \u258c    7 + \u2502 Cache forecasts for two minutes.                                                                    \u2588\n \u25be config.json                                                                                      +1 \u22121 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 {                                                                                                   \u2588\n   2  2   \u2502   \"requestTimeoutMs\": 3000,                                                                         \u2588\n \u258c 3    - \u2502   \"cacheTtlSeconds\": 60                                                                             \u2588\n \u258c    3 + \u2502   \"cacheTtlSeconds\": 120                                                                            \u2588\n   4  4   \u2502 }                                                                                                   \u2588\n \u25be src/cache.js                                                                                     +2 \u22122 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 export const cacheWindow1 = 1;                                                                      \u2588\n   2  2   \u2502 export const cacheWindow2 = 2;                                                                      \u2588\n   3  3   \u2502 export const cacheWindow3 = 3;                                                                      \u2588\n \u258c 4    - \u2502 export const cacheWindow4 = 4;                                                                      \u2588\n \u258c    4 + \u2502 export const cacheTtlSeconds = 120; // Keep forecasts fresh.                                        \u2588\n   5  5   \u2502 export const cacheWindow5 = 5;                                                                      \u2588\n   6  6   \u2502 export const cacheWindow6 = 6;                                                                      \u2588\n   7  7   \u2502 export const cacheWindow7 = 7;                                                                      \u2588\n      \u22ef   \u2502 19 unchanged lines                                                                                  \u2588\n  27 27   \u2502 export const cacheWindow27 = 27;                                                                    \u2580\n  28 28   \u2502 export const cacheWindow28 = 28;\n  29 29   \u2502 export const cacheWindow29 = 29;\n \u258c30    - \u2502 export const cacheWindow30 = 30;\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#302027"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#302027"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#241a22"
+      },
+      {
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4e2e35"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#224031"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-root-forms-multi-show",
+    "viewport_text": "   jk  show @ @-                                                                                            repo\n   Commit ID: 32f0241ef4788391034285c5d28fcc60806072e6                                                          \u2588\n   Change ID: qswsxtlnpkvpwukxtkzpypyznmkvmlky                                                                  \u2588\n   Bookmarks: candidate candidate@git                                                                           \u2588\n   Author   : Alex Developer <alex@example.invalid> (2026-01-01 12:00:00)                                       \u2588\n   Committer: Alex Developer <alex@example.invalid> (2026-01-01 12:00:00)                                       \u2588\n                                                                                                                \u2588\n       Experiment with forecast caching                                                                         \u2588\n                                                                                                                \u2588\n   Modified regular file README.md:                                                                             \u2588\n       ...    # Forecast service                                                                                \u2588\n      3    3: Reliable forecasts for every city.                                                                \u2588\n      4    4:                                                                                                   \u2588\n      5    5: Requests time out after three seconds.                                                            \u2588\n           6:                                                                                                   \u2588\n           7: Cache forecasts for two minutes.                                                                  \u2588\n   Modified regular file config.json:                                                                           \u2588\n      1    1: {                                                                                                 \u2588\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       \u2588\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        \u2588\n      4    4: }                                                                                                 \u2588\n   Modified regular file src/cache.js:                                                                          \u2588\n      1    1: export const cacheWindow1 = 1;                                                                    \u2588\n      2    2: export const cacheWindow2 = 2;                                                                    \u2594\n      3    3: export const cacheWindow3 = 3;\n      4     : export const cacheWindow4 = 4;\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n      5    5: export const cacheWindow5 = 5;\n      6    6: export const cacheWindow6 = 6;\n      7    7: export const cacheWindow7 = 7;\n       ...\n     27   27: export const cacheWindow27 = 27;\n     28   28: export const cacheWindow28 = 28;\n     29   29: export const cacheWindow29 = 29;\n     30     : export const cacheWindow30 = 30;\n   ? help  j/k scroll  / find  space page  g go  r refresh  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#4a515d"
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#c26265",
+        "faint": true
+      },
+      {
+        "fg": "#52aa60",
+        "faint": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#52aa60",
+        "underline": "single"
+      },
+      {
+        "fg": "#c26265"
+      },
+      {
+        "fg": "#c26265",
+        "underline": "single"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-root-forms-fileset-status",
+    "viewport_text": "   jk  status README.md config.json                                                                         repo\n   Working copy changes:\n   M README.md\n   M config.json\n   Working copy  (@) : qswsxtln 32f0241e candidate | Experiment with forecast caching\n   Parent commit (@-): qztqkmmn e626f8b7 Configure request timeouts\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-root-forms-full-status",
+    "viewport_text": "   jk  status                                                                                               repo\n   Working copy changes:\n   M README.md\n   M config.json\n   M src/cache.js\n   Working copy  (@) : qswsxtln 32f0241e candidate | Experiment with forecast caching\n   Parent commit (@-): qztqkmmn e626f8b7 Configure request timeouts\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  }
+]

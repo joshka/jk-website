@@ -1,0 +1,305 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 79,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  op show 6bbfedcd7cdb                                                                                 repo\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next row  d diff  / find  space page  g go  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "op show 6bbfedcd7cdb",
+        2
+      ],
+      [
+        "                                                                                 ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [],
+    [
+      [
+        "   Changed local bookmarks:",
+        4
+      ]
+    ],
+    [
+      [
+        "   candidate:",
+        4
+      ]
+    ],
+    [
+      [
+        "   ",
+        4
+      ],
+      [
+        "+",
+        5
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "nz",
+        6
+      ],
+      [
+        "srmlnq",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "0d",
+        9
+      ],
+      [
+        "ca11cb",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "candidate",
+        6
+      ],
+      [
+        " | ",
+        7
+      ],
+      [
+        "Experiment with forecast caching",
+        8
+      ]
+    ],
+    [
+      [
+        "   ",
+        4
+      ],
+      [
+        "-",
+        10
+      ],
+      [
+        " (absent)",
+        4
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "J/K",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "next row  ",
+        3
+      ],
+      [
+        "d",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff  ",
+        3
+      ],
+      [
+        "/",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "Esc",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

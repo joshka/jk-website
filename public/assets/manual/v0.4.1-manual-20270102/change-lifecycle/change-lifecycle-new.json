@@ -1,0 +1,589 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 37,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.szpMJe\n▌  @  lmmttmlw alex@example.invalid 2026-01-01 12:00:00 745e20c7\n▌  │  (empty) (no description set)\n   ○  ptuzszsv demo@example.invalid 2026-01-01 12:00:00 7a99d108\n   │  Tune forecast cache lifetime\n   ○  plkxpzxr demo@example.invalid 2026-01-01 12:00:00 14d00948\n   │  Configure request timeouts\n   ○  zqrlykty demo@example.invalid 2026-01-01 12:00:00 afdd473c\n   │  Add the forecast endpoint\n   ○  qznkwwpm alex@example.com 2026-01-01 12:00:00 6b497f48\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   show lmmttmlw  (no description set)                                                        J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.szpMJe",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "l",
+        6
+      ],
+      [
+        "mmttmlw",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "alex@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "74",
+        3
+      ],
+      [
+        "5e20c7",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "(empty)",
+        11
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "(no description set)",
+        11
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "pt",
+        12
+      ],
+      [
+        "uzszsv",
+        13
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "7a",
+        16
+      ],
+      [
+        "99d108",
+        13
+      ]
+    ],
+    [
+      "   │  Tune forecast cache lifetime"
+    ],
+    [
+      "   ○  ",
+      [
+        "pl",
+        12
+      ],
+      [
+        "kxpzxr",
+        13
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "1",
+        16
+      ],
+      [
+        "4d00948",
+        13
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "zq",
+        12
+      ],
+      [
+        "rlykty",
+        13
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "a",
+        16
+      ],
+      [
+        "fdd473c",
+        13
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "q",
+        12
+      ],
+      [
+        "znkwwpm",
+        13
+      ],
+      " ",
+      [
+        "alex@example.com",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "6",
+        16
+      ],
+      [
+        "b497f48",
+        13
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        17
+      ],
+      "  ",
+      [
+        "zz",
+        12
+      ],
+      [
+        "zzzzzz",
+        13
+      ],
+      " ",
+      [
+        "root()",
+        18
+      ],
+      " ",
+      [
+        "0",
+        16
+      ],
+      [
+        "0000000",
+        13
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "show ",
+        20
+      ],
+      [
+        "l",
+        21
+      ],
+      [
+        "mmttmlw",
+        22
+      ],
+      [
+        "  ",
+        19
+      ],
+      [
+        "(no description set)",
+        23
+      ],
+      [
+        "                                                        ",
+        19
+      ],
+      [
+        "J/K",
+        24
+      ],
+      [
+        " scroll  ",
+        20
+      ],
+      [
+        "p",
+        24
+      ],
+      [
+        " hide",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "   (empty)",
+        25
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        2
+      ],
+      [
+        "enter",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        2
+      ],
+      [
+        "d",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        2
+      ],
+      [
+        "space",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        2
+      ],
+      [
+        "a",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        2
+      ],
+      [
+        "g",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        2
+      ],
+      [
+        "v",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        2
+      ],
+      [
+        "/",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        2
+      ],
+      [
+        ":",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        2
+      ],
+      [
+        "q",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

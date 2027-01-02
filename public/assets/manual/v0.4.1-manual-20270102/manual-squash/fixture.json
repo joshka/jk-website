@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/squash.rP3pEw/workflows.UkJASd/squash",
+  "kind": "squash",
+  "initial_commit": "41e460cf503ccabc71d7bd3f511d80147afca6f7",
+  "initial_operation": "bfc8c9a0e0445cbbd6d9cf44890275679ef8c29cee03d7aa12300d75bc69edb3d02250c2695f49d2e3f1b9cb1c859ec5052cd0bc3e0329686bcab8edab239b57",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

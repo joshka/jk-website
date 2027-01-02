@@ -1,0 +1,387 @@
+[
+  {
+    "checkpoint": "workspaces-lifecycle-cancel",
+    "viewport_text": "   jk  workspace list                                                                                repo\n   * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\u258c    scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n\n   Forget workspace metadata?\n\n\n   Workspace  scratch\n   Path\n   /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows\n   .EB7NNu/workspaces/scratch\n\n   Files are not deleted. Only jj workspace metadata is forgotten.\n\n   Exact command\n   jj --no-pager --color always --repository /home/runner/work/jk/jk/target/m\n   anual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspaces/repo workspac\n   e forget scratch\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run   y copy   \u2191/\u2193 scroll   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-lifecycle-add",
+    "viewport_text": "   jk  workspace list                                                                                repo\n   * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\u258c    scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n\n   Add workspace\n\n\n   Workspace  scratch\n   Path\n   /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows\n   .EB7NNu/workspaces/scratch\n\n   Destination\n   /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows\n   .EB7NNu/workspaces/manual-added\n   Name        manual-added\n   Starts from lqumutpz bcc0314f Add workspace demo files\n\n   Exact command\n   jj --no-pager --color always --repository /home/runner/work/jk/jk/target/m\n   anual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspaces/repo workspac\n   e add /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/wor\n   kflows.EB7NNu/workspaces/manual-added --name manual-added\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run   y copy   \u2191/\u2193 scroll   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-lifecycle-collision",
+    "viewport_text": "   jk  workspace list                                                                                repo\n   * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\u258c    manual-renamed  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/wo\n     scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n   log -r trunk()..manual-renamed@                                                     J/K scroll  p hide\n\n   \u25cb  snuomkky alex@example.invalid 2026-01-01 12:00:00 manual-renamed@ 8310ef8a\n   \u2502  (empty) (no description set)\n   \u25c6  lqumutpz demo@example.invalid 2026-01-01 12:00:00 bcc0314f\n   \u2502  Add workspace demo files\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   Rename workspace failed: Error: Failed to rename a workspace\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "workspaces-lifecycle-finished",
+    "viewport_text": "   jk  workspace list                                                                                repo\n\u258c  * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n     scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n\n   log -r trunk()..default@                                                            J/K scroll  p hide\n\n   @  lxwssxuz demo@example.invalid 2026-01-01 12:00:00 default@ 586dde43\n   \u2502  (empty) Workspace lifecycle demo\n   \u25c6  lqumutpz demo@example.invalid 2026-01-01 12:00:00 bcc0314f\n   \u2502  Add workspace demo files\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   Forget workspace metadata succeeded \u00b7 g c history \u00b7 g o operations\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  }
+]

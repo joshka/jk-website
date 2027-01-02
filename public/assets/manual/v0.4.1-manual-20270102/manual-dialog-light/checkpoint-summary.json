@@ -1,0 +1,270 @@
+[
+  {
+    "checkpoint": "manual-dialog-light-actions",
+    "viewport_text": "   jk                                                                                       forecast-demo.3DxNZ4\n\u258c  @  uvxrmwtx demo@example.invalid 2026-01-01 12:00:00 21c4934e\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  kylkwvlr demo@example.invalid 2026-01-01 12:00:00 150c8aa0\n   \u2502  Configure request timeouts\n   \u25cb  onytoqlk demo@example.invalid 2026-01-01 12:00:00 ab634633\n   \u2502  Add the forecast endpoint\n   \u25cb  lyoxnsqk alex@example.com 2026-01-01 12:00:00 4244eeef\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   Act\n\n\u258c  d  describe  enter saves\n   n  new       runs now\n   e  edit      runs now\n   s  squash    preview\n   r  rebase    preview\n   a  abandon   checks first\n   t  restore   preview\n   u  undo      preview\n   o  redo      preview\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter choose   esc close\n",
+    "styles": [
+      {
+        "fg": "#ffffff",
+        "bg": "#0000bb",
+        "bold": true
+      },
+      {
+        "bg": "#e7eefc"
+      },
+      {
+        "fg": "#161616",
+        "bg": "#e7eefc"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "bg": "#c1d3f6"
+      },
+      {
+        "fg": "#005c00",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#802680",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#555555",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#5c5c00",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#0b6565",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#3d3dbe",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bold": true
+      },
+      {
+        "fg": "#555555"
+      },
+      {
+        "fg": "#bbbb00"
+      },
+      {
+        "fg": "#00bbbb"
+      },
+      {
+        "fg": "#bb00bb",
+        "bold": true
+      },
+      {
+        "fg": "#22cccc",
+        "bold": true
+      },
+      {
+        "fg": "#00bb00"
+      },
+      {
+        "bg": "#bbcef5"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#bbcef5",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#afc5f2",
+        "bold": true
+      },
+      {
+        "bg": "#afc5f2"
+      },
+      {
+        "bg": "#e5edfc"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#e5edfc",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#e7eefc",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-dialog-light-description",
+    "viewport_text": "   jk                                                                                       forecast-demo.3DxNZ4\n\u258c  @  uvxrmwtx demo@example.invalid 2026-01-01 12:00:00 21c4934e\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  kylkwvlr demo@example.invalid 2026-01-01 12:00:00 150c8aa0\n   \u2502  Configure request timeouts\n   \u25cb  onytoqlk demo@example.invalid 2026-01-01 12:00:00 ab634633\n   \u2502  Add the forecast endpoint\n   \u25cb  lyoxnsqk alex@example.com 2026-01-01 12:00:00 4244eeef\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   Describe uvxrmwtx\n\n   Experiment with forecast caching\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   Enter save \u00b7 Esc cancel \u00b7 Ctrl-j newline \u00b7 Ctrl-u clear \u00b7 arrows move\n",
+    "styles": [
+      {
+        "fg": "#ffffff",
+        "bg": "#0000bb",
+        "bold": true
+      },
+      {
+        "bg": "#e7eefc"
+      },
+      {
+        "fg": "#161616",
+        "bg": "#e7eefc"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "bg": "#c1d3f6"
+      },
+      {
+        "fg": "#005c00",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#802680",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#555555",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#5c5c00",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#0b6565",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#3d3dbe",
+        "bg": "#c1d3f6",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bold": true
+      },
+      {
+        "fg": "#555555"
+      },
+      {
+        "fg": "#bbbb00"
+      },
+      {
+        "fg": "#00bbbb"
+      },
+      {
+        "fg": "#bb00bb",
+        "bold": true
+      },
+      {
+        "fg": "#22cccc",
+        "bold": true
+      },
+      {
+        "fg": "#00bb00"
+      },
+      {
+        "bg": "#bbcef5"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#bbcef5",
+        "bold": true
+      },
+      {
+        "bg": "#e5edfc"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#e7eefc",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-dialog-light-help",
+    "viewport_text": "   jk                                                                                       forecast-demo.3DxNZ4\n   Help\n\n   This screen:\n   Enter          read the change         d              read its files\n   Space          mark                    l/h \u2192/\u2190        unfold, fold\n   /              find                    n/N            next, prior match\n   J/K            scroll the pane         p              hide the pane\n\n   Move:\n   j/k \u2193/\u2191        move                    Ctrl-d/u       half a page\n   Ctrl-f/b       page                    PgDn/PgUp      page\n   g g Home       first row               G End          last row\n   Ctrl-j/k       scroll a line\n\n   Act:\n   a d            describe                a n            new\n   a e            edit                    a s            squash\n   a r            rebase                  a a            abandon\n   a t            restore                 a u            undo\n   a o            redo\n\n   Go to:\n   g l            log                     g h            home\n   g s            status                  g b            bookmarks\n   g w            workspaces              g o            operation log\n   g c            command history\n\n   View:\n   v d            jj's own diff           v e            evolog\n   v t            log template\n\n   Everywhere:\n   r              refresh                 :              run a jj command\n   !              run another program     ?              help\n   Esc Backspace  back one step           q              close, or quit\n   Ctrl-c         quit\n\n   j/k scroll   esc close\n",
+    "styles": [
+      {
+        "fg": "#ffffff",
+        "bg": "#0000bb",
+        "bold": true
+      },
+      {
+        "bg": "#e7eefc"
+      },
+      {
+        "fg": "#161616",
+        "bg": "#e7eefc"
+      },
+      {
+        "bg": "#bbcef5"
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#bbcef5",
+        "bold": true
+      },
+      {
+        "bg": "#e5edfc"
+      },
+      {
+        "bg": "#e5edfc",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#e5edfc",
+        "bold": true
+      },
+      {
+        "fg": "#0000bb",
+        "bg": "#e7eefc",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

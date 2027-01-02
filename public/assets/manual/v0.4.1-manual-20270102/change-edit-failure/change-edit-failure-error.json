@@ -1,0 +1,433 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 103,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.VHfCRx\n   @  uvpwuzvx demo@example.invalid 2026-01-01 12:00:00 c38b3aeb\n   │  Experiment with forecast caching\n   ○  owswtnnv demo@example.invalid 2026-01-01 12:00:00 164d6296\n   │  Configure request timeouts\n   ○  vvkrupuz demo@example.invalid 2026-01-01 12:00:00 56b041f2\n   │  Add the forecast endpoint\n   ○  qyoumtuv alex@example.com 2026-01-01 12:00:00 1f4290e8\n   │  Document the forecast service\n▌  ◆  zzzzzzzz root() 00000000\n\n   show zzzzzzzz  (no description set)                                                        J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\njj edit failed: Error: The …  ? help  enter read  d files  space mark  a act  g go  v view  ...  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.VHfCRx",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "u",
+        4
+      ],
+      [
+        "vpwuzvx",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "c",
+        9
+      ],
+      [
+        "38b3aeb",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Experiment with forecast caching",
+        6
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "o",
+        10
+      ],
+      [
+        "wswtnnv",
+        11
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        12
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        13
+      ],
+      " ",
+      [
+        "16",
+        14
+      ],
+      [
+        "4d6296",
+        11
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "v",
+        10
+      ],
+      [
+        "vkrupuz",
+        11
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        12
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        13
+      ],
+      " ",
+      [
+        "5",
+        14
+      ],
+      [
+        "6b041f2",
+        11
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "q",
+        10
+      ],
+      [
+        "youmtuv",
+        11
+      ],
+      " ",
+      [
+        "alex@example.com",
+        12
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        13
+      ],
+      " ",
+      [
+        "1f",
+        14
+      ],
+      [
+        "4290e8",
+        11
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      [
+        "▌",
+        15
+      ],
+      [
+        "  ",
+        16
+      ],
+      [
+        "◆",
+        17
+      ],
+      [
+        "  ",
+        16
+      ],
+      [
+        "z",
+        18
+      ],
+      [
+        "zzzzzzz",
+        19
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "root()",
+        20
+      ],
+      [
+        " ",
+        16
+      ],
+      [
+        "0",
+        21
+      ],
+      [
+        "0000000",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "show ",
+        23
+      ],
+      [
+        "z",
+        24
+      ],
+      [
+        "zzzzzzz",
+        25
+      ],
+      [
+        "  ",
+        22
+      ],
+      [
+        "(no description set)",
+        26
+      ],
+      [
+        "                                                        ",
+        22
+      ],
+      [
+        "J/K",
+        27
+      ],
+      [
+        " scroll  ",
+        23
+      ],
+      [
+        "p",
+        27
+      ],
+      [
+        " hide",
+        23
+      ]
+    ],
+    [],
+    [
+      [
+        "   (empty)",
+        28
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "jj edit failed: Error: The …  ? help  enter read  d files  space mark  a act  g go  v view  ...  q quit",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

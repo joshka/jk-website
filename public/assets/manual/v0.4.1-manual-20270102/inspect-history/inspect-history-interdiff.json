@@ -1,0 +1,838 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#4a515d"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#c26265",
+      "underline": "single"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#c26265",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60",
+      "faint": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  interdiff --from @- --to @                                                                           repo\n   $ jj interdiff --from @- --to @                                                                              █\n                                                                                                                █\n   Modified JJ-COMMIT-DESCRIPTION:                                                                              █\n      1     : Configure request timeouts                                                                        █\n           1: Experiment with forecast caching                                                                  █\n   Modified regular file README.md:                                                                             █\n       ...    # Forecast service                                                                                █\n      3    3: Reliable forecasts for every city.                                                                █\n      4    4:                                                                                                   █\n      5    5: Requests time out after three seconds.                                                            █\n           6:                                                                                                   █\n           7: Cache forecasts for two minutes.                                                                  █\n   Modified regular file config.json:                                                                           █\n      1    1: {                                                                                                 █\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       █\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        █\n      4    4: }                                                                                                 █\n   Modified regular file src/cache.js:                                                                          █\n      1    1: export const cacheWindow1 = 1;                                                                    █\n      2    2: export const cacheWindow2 = 2;                                                                    █\n      3    3: export const cacheWindow3 = 3;                                                                    █\n      4     : export const cacheWindow4 = 4;                                                                    █\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.                                      █\n      5    5: export const cacheWindow5 = 5;                                                                    █\n      6    6: export const cacheWindow6 = 6;                                                                    █\n      7    7: export const cacheWindow7 = 7;                                                                    █\n       ...                                                                                                      █\n     27   27: export const cacheWindow27 = 27;                                                                  █\n     28   28: export const cacheWindow28 = 28;                                                                  █\n     29   29: export const cacheWindow29 = 29;                                                                  █\n     30     : export const cacheWindow30 = 30;                                                                  █\n          30: export const cacheLimit = 256; // Bound memory usage.                                             █\n     31   31: export const cacheWindow31 = 31;\n     32   32: export const cacheWindow32 = 32;\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "interdiff --from @- --to @",
+        2
+      ],
+      [
+        "                                                                           ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj interdiff --from @- --to @                                                                              ",
+        4
+      ],
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "                                                                                                                ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified JJ-COMMIT-DESCRIPTION:",
+        7
+      ],
+      "                                                                              ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        8
+      ],
+      "     : ",
+      [
+        "Configure",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "request",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "timeouts",
+        9
+      ],
+      "                                                                        ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   1",
+        10
+      ],
+      ": ",
+      [
+        "Experiment",
+        11
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "with",
+        11
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "forecast caching",
+        11
+      ],
+      "                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file README.md:",
+        12
+      ],
+      [
+        "                                                                             ",
+        4
+      ],
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "       ...    # Forecast service                                                                                ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        13
+      ],
+      " ",
+      [
+        "   3",
+        14
+      ],
+      ": Reliable forecasts for every city.                                                                ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        13
+      ],
+      " ",
+      [
+        "   4",
+        14
+      ],
+      ":                                                                                                   ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   5",
+        13
+      ],
+      " ",
+      [
+        "   5",
+        14
+      ],
+      ": Requests time out after three seconds.                                                            ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   6",
+        10
+      ],
+      ":                                                                                                   ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   7",
+        10
+      ],
+      ": ",
+      [
+        "Cache forecasts for two minutes.",
+        11
+      ],
+      "                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file config.json:",
+        12
+      ],
+      [
+        "                                                                           ",
+        4
+      ],
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        13
+      ],
+      " ",
+      [
+        "   1",
+        14
+      ],
+      ": {                                                                                                 ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   2",
+        13
+      ],
+      " ",
+      [
+        "   2",
+        14
+      ],
+      ":   \"requestTimeoutMs\": 3000,                                                                       ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        8
+      ],
+      " ",
+      [
+        "   3",
+        10
+      ],
+      ":   \"cacheTtlSeconds\": ",
+      [
+        "60",
+        9
+      ],
+      [
+        "120",
+        11
+      ],
+      "                                                                        ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        13
+      ],
+      " ",
+      [
+        "   4",
+        14
+      ],
+      ": }                                                                                                 ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file src/cache.js:",
+        12
+      ],
+      [
+        "                                                                          ",
+        4
+      ],
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        13
+      ],
+      " ",
+      [
+        "   1",
+        14
+      ],
+      ": export const cacheWindow1 = 1;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   2",
+        13
+      ],
+      " ",
+      [
+        "   2",
+        14
+      ],
+      ": export const cacheWindow2 = 2;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        13
+      ],
+      " ",
+      [
+        "   3",
+        14
+      ],
+      ": export const cacheWindow3 = 3;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        8
+      ],
+      "     : ",
+      [
+        "export const ",
+        8
+      ],
+      [
+        "cacheWindow4",
+        9
+      ],
+      [
+        " = ",
+        8
+      ],
+      [
+        "4",
+        9
+      ],
+      [
+        ";",
+        8
+      ],
+      "                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   4",
+        10
+      ],
+      ": ",
+      [
+        "export const ",
+        10
+      ],
+      [
+        "cacheTtlSeconds",
+        11
+      ],
+      [
+        " = ",
+        10
+      ],
+      [
+        "120",
+        11
+      ],
+      [
+        ";",
+        10
+      ],
+      [
+        " // Keep forecasts fresh.",
+        11
+      ],
+      "                                      ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   5",
+        13
+      ],
+      " ",
+      [
+        "   5",
+        14
+      ],
+      ": export const cacheWindow5 = 5;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   6",
+        13
+      ],
+      " ",
+      [
+        "   6",
+        14
+      ],
+      ": export const cacheWindow6 = 6;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   7",
+        13
+      ],
+      " ",
+      [
+        "   7",
+        14
+      ],
+      ": export const cacheWindow7 = 7;                                                                    ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "       ...                                                                                                      ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "  27",
+        13
+      ],
+      " ",
+      [
+        "  27",
+        14
+      ],
+      ": export const cacheWindow27 = 27;                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "  28",
+        13
+      ],
+      " ",
+      [
+        "  28",
+        14
+      ],
+      ": export const cacheWindow28 = 28;                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "  29",
+        13
+      ],
+      " ",
+      [
+        "  29",
+        14
+      ],
+      ": export const cacheWindow29 = 29;                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "  30",
+        8
+      ],
+      "     : ",
+      [
+        "export const ",
+        8
+      ],
+      [
+        "cacheWindow30",
+        9
+      ],
+      [
+        " = ",
+        8
+      ],
+      [
+        "30",
+        9
+      ],
+      [
+        ";",
+        8
+      ],
+      "                                                                  ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "        ",
+      [
+        "  30",
+        10
+      ],
+      ": ",
+      [
+        "export const ",
+        10
+      ],
+      [
+        "cacheLimit",
+        11
+      ],
+      [
+        " = ",
+        10
+      ],
+      [
+        "256",
+        11
+      ],
+      [
+        ";",
+        10
+      ],
+      [
+        " // Bound memory usage.",
+        11
+      ],
+      "                                             ",
+      [
+        "█",
+        6
+      ]
+    ],
+    [
+      "   ",
+      [
+        "  31",
+        13
+      ],
+      " ",
+      [
+        "  31",
+        14
+      ],
+      ": export const cacheWindow31 = 31;"
+    ],
+    [
+      "   ",
+      [
+        "  32",
+        13
+      ],
+      " ",
+      [
+        "  32",
+        14
+      ],
+      ": export const cacheWindow32 = 32;"
+    ],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        15
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

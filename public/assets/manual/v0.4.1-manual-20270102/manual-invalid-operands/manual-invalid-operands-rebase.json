@@ -1,0 +1,636 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 32,
+    "y": 19,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#0f141f",
+      "bg": "#d58bf0"
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#ff8782",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n   @  wtxqookn demo@example.invalid 2026-01-01 12:00:00 d3e9fe4f   moves\n   │  Rebase source\n   │ ○  lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572   moves\n   ├─╯  Rebase destination\n▌  ○  rrsyvvtw demo@example.invalid 2026-01-01 12:00:00 7e8c824c   onto this\n▌  │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   Rebase\n\n   Move    wtxqookn  Rebase source\n   Move    lwklxqut  Rebase destination\n   onto    rrsyvvtw  Rebase base\n\n   What     r this change    b its branch    s with descendants\n   Where    o onto    A after    B before\n\n   $       jj rebase -r wtxqookn -r lwklxqut -o rrsyvvtw\n   Result  Nothing would change.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   space add another   / find   f flags   enter rebase   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "w",
+        4
+      ],
+      [
+        "txqookn",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "d",
+        9
+      ],
+      [
+        "3e9fe4f",
+        5
+      ],
+      "  ",
+      [
+        " moves",
+        10
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Rebase source",
+        6
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "l",
+        11
+      ],
+      [
+        "wklxqut",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "5",
+        15
+      ],
+      [
+        "ae77572",
+        12
+      ],
+      "  ",
+      [
+        " moves",
+        10
+      ]
+    ],
+    [
+      "   ├─╯  Rebase destination"
+    ],
+    [
+      [
+        "▌",
+        16
+      ],
+      [
+        "  ○  ",
+        17
+      ],
+      [
+        "r",
+        18
+      ],
+      [
+        "rsyvvtw",
+        19
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "demo@example.invalid",
+        20
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "2026-01-01 12:00:00",
+        21
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "7",
+        22
+      ],
+      [
+        "e8c824c",
+        19
+      ],
+      [
+        "  ",
+        17
+      ],
+      [
+        " onto this",
+        0
+      ]
+    ],
+    [
+      [
+        "▌",
+        16
+      ],
+      [
+        "  │  Rebase base",
+        17
+      ]
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        8
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        23
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "Rebase",
+        25
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Move    ",
+        27
+      ],
+      [
+        "wtxqookn  ",
+        26
+      ],
+      [
+        "Rebase source",
+        28
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Move    ",
+        27
+      ],
+      [
+        "lwklxqut  ",
+        26
+      ],
+      [
+        "Rebase destination",
+        28
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "onto    ",
+        27
+      ],
+      [
+        "rrsyvvtw  ",
+        26
+      ],
+      [
+        "Rebase base",
+        28
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "What    ",
+        27
+      ],
+      [
+        " ",
+        29
+      ],
+      [
+        "r",
+        30
+      ],
+      [
+        " this change ",
+        29
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "b",
+        31
+      ],
+      [
+        " its branch ",
+        27
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "s",
+        31
+      ],
+      [
+        " with descendants",
+        27
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Where   ",
+        27
+      ],
+      [
+        " ",
+        29
+      ],
+      [
+        "o",
+        30
+      ],
+      [
+        " onto ",
+        29
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "A",
+        31
+      ],
+      [
+        " after ",
+        27
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "B",
+        31
+      ],
+      [
+        " before",
+        27
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "$       ",
+        27
+      ],
+      [
+        "jj rebase -r wtxqookn -r lwklxqut -o rrsyvvtw",
+        26
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Result  ",
+        27
+      ],
+      [
+        "Nothing would change.",
+        32
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        33
+      ],
+      [
+        " destination   ",
+        1
+      ],
+      [
+        "space",
+        33
+      ],
+      [
+        " add another   ",
+        1
+      ],
+      [
+        "/",
+        33
+      ],
+      [
+        " find   ",
+        1
+      ],
+      [
+        "f",
+        33
+      ],
+      [
+        " flags   ",
+        1
+      ],
+      [
+        "enter",
+        33
+      ],
+      [
+        " rebase   ",
+        1
+      ],
+      [
+        "esc",
+        33
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

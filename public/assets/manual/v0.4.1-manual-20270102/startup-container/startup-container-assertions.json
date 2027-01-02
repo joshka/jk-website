@@ -1,0 +1,20 @@
+{
+  "scenario": "startup-container",
+  "stage": "startup-container",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/container.X8eCYZ/container/default",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "031a5ed9dbb8e6ce39bfa024b0b2ac3f1d151919",
+      "expected": "031a5ed9dbb8e6ce39bfa024b0b2ac3f1d151919"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n031a5ed9dbb8e6ce39bfa024b0b2ac3f1d151919\n2a5ce993c65b1e696244e6aa951501da88518b55",
+      "expected": "0000000000000000000000000000000000000000\n031a5ed9dbb8e6ce39bfa024b0b2ac3f1d151919\n2a5ce993c65b1e696244e6aa951501da88518b55"
+    }
+  ]
+}

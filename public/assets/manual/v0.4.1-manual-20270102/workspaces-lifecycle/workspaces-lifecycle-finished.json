@@ -1,0 +1,404 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 38,
+    "y": 8,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#269d9a",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  workspace list                                                                                repo\n▌  * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n     scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n\n   log -r trunk()..default@                                                            J/K scroll  p hide\n\n   @  lxwssxuz demo@example.invalid 2026-01-01 12:00:00 default@ 586dde43\n   │  (empty) Workspace lifecycle demo\n   ◆  lqumutpz demo@example.invalid 2026-01-01 12:00:00 bcc0314f\n   │  Add workspace demo files\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   Forget workspace metadata succeeded · g c history · g o operations\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "workspace list",
+        2
+      ],
+      [
+        "                                                                                ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "*",
+        6
+      ],
+      [
+        " ",
+        5
+      ],
+      [
+        "default",
+        7
+      ],
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        " ",
+        8
+      ],
+      " ",
+      [
+        "scratch",
+        9
+      ],
+      "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace"
+    ],
+    [],
+    [],
+    [
+      [
+        "   ",
+        10
+      ],
+      [
+        "log -r trunk()..default@",
+        11
+      ],
+      [
+        "                                                            ",
+        10
+      ],
+      [
+        "J/K",
+        12
+      ],
+      [
+        " scroll  ",
+        11
+      ],
+      [
+        "p",
+        12
+      ],
+      [
+        " hide",
+        11
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        13
+      ],
+      [
+        "@",
+        14
+      ],
+      [
+        "  ",
+        13
+      ],
+      [
+        "lx",
+        15
+      ],
+      [
+        "wssxuz",
+        16
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "demo@example.invalid",
+        18
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "2026-01-01 12:00:00",
+        19
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "default@",
+        20
+      ],
+      [
+        " ",
+        17
+      ],
+      [
+        "5",
+        21
+      ],
+      [
+        "86dde43",
+        16
+      ]
+    ],
+    [
+      [
+        "   │  ",
+        13
+      ],
+      [
+        "(empty)",
+        20
+      ],
+      [
+        " Workspace lifecycle demo",
+        17
+      ]
+    ],
+    [
+      [
+        "   ",
+        13
+      ],
+      [
+        "◆",
+        19
+      ],
+      [
+        "  ",
+        13
+      ],
+      [
+        "lq",
+        22
+      ],
+      [
+        "umutpz",
+        23
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "demo@example.invalid",
+        24
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "2026-01-01 12:00:00",
+        25
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "b",
+        26
+      ],
+      [
+        "cc0314f",
+        23
+      ]
+    ],
+    [
+      [
+        "   │  Add workspace demo files",
+        13
+      ]
+    ],
+    [
+      [
+        "   ~",
+        13
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   Forget workspace metadata succeeded · g c history · g o operations",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

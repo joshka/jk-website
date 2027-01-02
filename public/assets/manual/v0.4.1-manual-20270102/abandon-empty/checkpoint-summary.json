@@ -1,0 +1,361 @@
+[
+  {
+    "checkpoint": "abandon-empty-action",
+    "viewport_text": "   jk                                                                                       forecast-demo.uNhstv\n\u258c  @  tqktlzov alex@example.invalid 2026-01-01 12:00:00 063eebb6\n\u258c  \u2502  (empty) Empty checkpoint\n   \u25cb  nkyqnukz demo@example.invalid 2026-01-01 12:00:00 1daf7584\n   \u2502  Experiment with forecast caching\n   \u25cb  kosmxnyz demo@example.invalid 2026-01-01 12:00:00 2245d639\n   \u2502  Configure request timeouts\n   \u25cb  upknoypk demo@example.invalid 2026-01-01 12:00:00 57afca0f\n   \u2502  Add the forecast endpoint\n   \u25cb  rklswsou alex@example.com 2026-01-01 12:00:00 2a3f0139\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   Act\n\n\u258c  d  describe  enter saves\n   n  new       runs now\n   e  edit      runs now\n   s  squash    preview\n   r  rebase    preview\n   a  abandon   checks first\n   t  restore   preview\n   u  undo      preview\n   o  redo      preview\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter choose   esc close\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#284069",
+        "bold": true
+      },
+      {
+        "bg": "#284069"
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "abandon-empty-replacement",
+    "viewport_text": "   jk                                                                                       forecast-demo.uNhstv\n\u258c  @  xlluxqlk alex@example.invalid 2026-01-01 12:00:00 cf0fa50b\n\u258c  \u2502  (empty) (no description set)\n   \u25cb  nkyqnukz demo@example.invalid 2026-01-01 12:00:00 1daf7584\n   \u2502  Experiment with forecast caching\n   \u25cb  kosmxnyz demo@example.invalid 2026-01-01 12:00:00 2245d639\n   \u2502  Configure request timeouts\n   \u25cb  upknoypk demo@example.invalid 2026-01-01 12:00:00 57afca0f\n   \u2502  Add the forecast endpoint\n   \u25cb  rklswsou alex@example.com 2026-01-01 12:00:00 2a3f0139\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show xlluxqlk  (no description set)                                                        J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "abandon-empty-undone",
+    "viewport_text": "   jk                                                                                       forecast-demo.uNhstv\n\u258c  @  tqktlzov alex@example.invalid 2026-01-01 12:00:00 063eebb6\n\u258c  \u2502  (empty) Empty checkpoint\n   \u25cb  nkyqnukz demo@example.invalid 2026-01-01 12:00:00 1daf7584\n   \u2502  Experiment with forecast caching\n   \u25cb  kosmxnyz demo@example.invalid 2026-01-01 12:00:00 2245d639\n   \u2502  Configure request timeouts\n   \u25cb  upknoypk demo@example.invalid 2026-01-01 12:00:00 57afca0f\n   \u2502  Add the forecast endpoint\n   \u25cb  rklswsou alex@example.com 2026-01-01 12:00:00 2a3f0139\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show tqktlzov  Empty checkpoint                                                            J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

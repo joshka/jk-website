@@ -1,0 +1,488 @@
+[
+  {
+    "checkpoint": "inspect-operations-log",
+    "viewport_text": "   jk  op log                                                                                               repo\n\u258c  @  6bbfedcd7cdb demo@demo-host default@ 1 year ago, lasted less than a microsecond                           \u2588\n\u258c  \u2502  create bookmark candidate pointing to commit 0dca11cb6a5150e74dab63c31c91b32634ac1596                     \u2588\n\u258c  \u2502  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo bookmark create candidat\u2588\n   \u25cb  6400ff95bbb3 demo@demo-host default@ 1 year ago, lasted less than a microsecond                           \u2588\n   \u2502  describe commit c3982456fa56bef7c111c1f8656b8868f9367cba                                                  \u2588\n   \u2502  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment \u2588\n   \u25cb  03011d808834 demo@demo-host default@ 1 year ago, lasted less than a microsecond                           \u2588\n   \u2502  snapshot working copy                                                                                     \u2588\n   \u2502  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo describe -m 'Experiment\n   \u25cb  9e2c1afc6122 demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   \u2502  new empty commit\n   \u2502  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac\n   \u25cb  fa8634aa4681 demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   \u2502  snapshot working copy\n   \u2502  args: jj -R /home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo new -m 'Try a longer cac\n   \u25cb  a1ef9f69e0ff demo@demo-host default@ 1 year ago, lasted less than a microsecond\n   \u2502  new empty commit\n\n   op show 6bbfedcd7cdb                                                                       J/K scroll  p hide\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d diff  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#4a515d"
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-operations-show",
+    "viewport_text": "   jk  op show 6bbfedcd7cdb                                                                                 repo\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next row  d diff  / find  space page  g go  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-operations-diff",
+    "viewport_text": "   jk  op diff --operation 6bbfedcd7cdb                                                                     repo\n   From operation: 6400ff95bbb3 (2026-01-01 12:00:00) describe commit c3982456fa56bef7c111c1f8656b8868f9367cba\n     To operation: 6bbfedcd7cdb (2026-01-01 12:00:00) create bookmark candidate pointing to commit 0dca11cb6a515\n\n   Changed local bookmarks:\n   candidate:\n   + nzsrmlnq 0dca11cb candidate | Experiment with forecast caching\n   - (absent)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#c26265"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-operations-returned",
+    "viewport_text": "   jk                                                                                                       repo\n\u258c  @  nzsrmlnq alex@example.invalid 2026-01-01 12:00:00 candidate 0dca11cb\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  nqlpmvlm alex@example.invalid 2026-01-01 12:00:00 6685d1c5\n   \u2502  Configure request timeouts\n   \u25cb  vxppvnxm alex@example.invalid 2026-01-01 12:00:00 97e573c8\n   \u2502  Add the forecast endpoint\n   \u25cb  rzxxnvtp alex@example.invalid 2026-01-01 12:00:00 main a4892460\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show nzsrmlnq  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be README.md                                                                                        +2 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n      \u22ef   \u2502 2 unchanged lines \u00b7 # Forecast service                                                              \u2588\n   3  3   \u2502 Reliable forecasts for every city.                                                                  \u2588\n   4  4   \u2502                                                                                                     \u2588\n   5  5   \u2502 Requests time out after three seconds.                                                              \u2588\n \u258c    6 + \u2502                                                                                                     \u2588\n \u258c    7 + \u2502 Cache forecasts for two minutes.                                                                    \u2588\n \u25be config.json                                                                                      +1 \u22121 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 {                                                                                                   \u2588\n   2  2   \u2502   \"requestTimeoutMs\": 3000,                                                                         \u2588\n \u258c 3    - \u2502   \"cacheTtlSeconds\": 60                                                                             \u2588\n \u258c    3 + \u2502   \"cacheTtlSeconds\": 120                                                                            \u2588\n   4  4   \u2502 }                                                                                                   \u2588\n \u25be src/cache.js                                                                                     +2 \u22122 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 export const cacheWindow1 = 1;                                                                      \u2594\n   2  2   \u2502 export const cacheWindow2 = 2;\n   3  3   \u2502 export const cacheWindow3 = 3;\n \u258c 4    - \u2502 export const cacheWindow4 = 4;\n \u258c    4 + \u2502 export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n   5  5   \u2502 export const cacheWindow5 = 5;\n   6  6   \u2502 export const cacheWindow6 = 6;\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#302027"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#302027"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#241a22"
+      },
+      {
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4e2e35"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#224031"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  }
+]

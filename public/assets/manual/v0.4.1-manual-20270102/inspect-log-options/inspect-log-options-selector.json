@@ -1,0 +1,536 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 38,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  log                                                                                                  repo\n▌  @  kyttwwns alex@example.invalid 2026-01-01 12:00:00 candidate 3cf403fd\n▌  │  Experiment with forecast caching\n   ○  qwlmrwol alex@example.invalid 2026-01-01 12:00:00 f7de31ef\n   │  Configure request timeouts\n   ○  wuromlvw alex@example.invalid 2026-01-01 12:00:00 3fd60bbe\n   │  Add the forecast endpoint\n   ○  oqzxqqqt alex@example.invalid 2026-01-01 12:00:00 main 2ef060b8\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   Log template\n\n▌  configured         jj configured template\n   comfortable        builtin_log_comfortable\n   compact            builtin_log_compact\n   full description   builtin_log_compact_full_description\n   detailed           builtin_log_detailed\n   oneline            builtin_log_oneline\n   redacted           builtin_log_redacted\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter apply   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "log",
+        2
+      ],
+      [
+        "                                                                                                  ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "@",
+        6
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "k",
+        7
+      ],
+      [
+        "yttwwns",
+        8
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "alex@example.invalid",
+        10
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "2026-01-01 12:00:00",
+        11
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "candidate",
+        7
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "3c",
+        4
+      ],
+      [
+        "f403fd",
+        8
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  │  ",
+        5
+      ],
+      [
+        "Experiment with forecast caching",
+        9
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "q",
+        12
+      ],
+      [
+        "wlmrwol",
+        13
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "f",
+        16
+      ],
+      [
+        "7de31ef",
+        13
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "w",
+        12
+      ],
+      [
+        "uromlvw",
+        13
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "3f",
+        16
+      ],
+      [
+        "d60bbe",
+        13
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "o",
+        12
+      ],
+      [
+        "qzxqqqt",
+        13
+      ],
+      " ",
+      [
+        "alex@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "main",
+        17
+      ],
+      " ",
+      [
+        "2",
+        16
+      ],
+      [
+        "ef060b8",
+        13
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        18
+      ],
+      "  ",
+      [
+        "z",
+        12
+      ],
+      [
+        "zzzzzzz",
+        13
+      ],
+      " ",
+      [
+        "root()",
+        19
+      ],
+      " ",
+      [
+        "0",
+        16
+      ],
+      [
+        "0000000",
+        13
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Log template",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "▌",
+        22
+      ],
+      [
+        "  configured         jj configured template",
+        23
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "comfortable",
+        25
+      ],
+      [
+        "        builtin_log_comfortable",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "compact",
+        25
+      ],
+      [
+        "            builtin_log_compact",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "full description",
+        25
+      ],
+      [
+        "   builtin_log_compact_full_description",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "detailed",
+        25
+      ],
+      [
+        "           builtin_log_detailed",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "oneline",
+        25
+      ],
+      [
+        "            builtin_log_oneline",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "redacted",
+        25
+      ],
+      [
+        "           builtin_log_redacted",
+        24
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "move",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "apply",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "cancel",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

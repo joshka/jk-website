@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "results": [
+    {
+      "tape": "manual-rebase-forecast.tape",
+      "status": "passed"
+    }
+  ],
+  "problems": [],
+  "media": [
+    {
+      "name": "betamax-betamax-rewrite-manual-rebase-forecast-r1-m1.manual-rebase-forecast.mp4",
+      "label": "manual-rebase-forecast.tape (mp4)",
+      "type": "video/mp4"
+    },
+    {
+      "name": "betamax-betamax-rewrite-manual-rebase-forecast-r1-m2.manual-rebase-forecast-conflict.png",
+      "label": "manual-rebase-forecast-conflict.png",
+      "type": "image/png"
+    },
+    {
+      "name": "betamax-betamax-rewrite-manual-rebase-forecast-r1-m3.manual-rebase-forecast-merge.png",
+      "label": "manual-rebase-forecast-merge.png",
+      "type": "image/png"
+    },
+    {
+      "name": "betamax-betamax-rewrite-manual-rebase-forecast-r1-m4.manual-rebase-forecast-success.png",
+      "label": "manual-rebase-forecast-success.png",
+      "type": "image/png"
+    }
+  ]
+}

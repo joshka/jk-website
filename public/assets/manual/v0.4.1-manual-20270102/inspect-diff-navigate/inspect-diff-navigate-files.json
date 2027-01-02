@@ -1,0 +1,667 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 58,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#4a515d"
+    },
+    {
+      "fg": "#c26265",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#c26265",
+      "underline": "single"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  diff -r @ --color-words                                                                              repo\n▌  Modified regular file README.md:    | 2 ++  [file 1/3]                                                       █\n       ...    # Forecast service                                                                                █\n      3    3: Reliable forecasts for every city.                                                                █\n      4    4:                                                                                                   █\n      5    5: Requests time out after three seconds.                                                            █\n           6:                                                                                                   █\n           7: Cache forecasts for two minutes.                                                                  █\n   Modified regular file config.json:                                                                           █\n      1    1: {                                                                                                 █\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       █\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        █\n      4    4: }                                                                                                 █\n   Modified regular file src/cache.js:                                                                          █\n      1    1: export const cacheWindow1 = 1;                                                                    █\n      2    2: export const cacheWindow2 = 2;                                                                    █\n      3    3: export const cacheWindow3 = 3;                                                                    █\n      4     : export const cacheWindow4 = 4;                                                                    █\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.                                      █\n      5    5: export const cacheWindow5 = 5;                                                                    █\n      6    6: export const cacheWindow6 = 6;                                                                    █\n      7    7: export const cacheWindow7 = 7;                                                                    ▔\n       ...\n     27   27: export const cacheWindow27 = 27;\n     28   28: export const cacheWindow28 = 28;\n     29   29: export const cacheWindow29 = 29;\n\n   Diff files\n\n▌   1/3 README.md\n    2/3 config.json\n    3/3 src/cache.js\n\n\n\n   j/k move   enter jump   esc close\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff -r @ --color-words",
+        2
+      ],
+      [
+        "                                                                              ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "Modified regular file README.md:",
+        6
+      ],
+      [
+        "    | 2 ",
+        5
+      ],
+      [
+        "++",
+        7
+      ],
+      [
+        "  [file 1/3]                                                       ",
+        5
+      ],
+      [
+        "█",
+        8
+      ]
+    ],
+    [
+      "       ...    # Forecast service                                                                                ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        10
+      ],
+      " ",
+      [
+        "   3",
+        11
+      ],
+      ": Reliable forecasts for every city.                                                                ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        10
+      ],
+      " ",
+      [
+        "   4",
+        11
+      ],
+      ":                                                                                                   ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   5",
+        10
+      ],
+      " ",
+      [
+        "   5",
+        11
+      ],
+      ": Requests time out after three seconds.                                                            ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   6",
+        12
+      ],
+      ":                                                                                                   ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   7",
+        12
+      ],
+      ": ",
+      [
+        "Cache forecasts for two minutes.",
+        13
+      ],
+      "                                                                  ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file config.json:",
+        14
+      ],
+      [
+        "                                                                           ",
+        15
+      ],
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        10
+      ],
+      " ",
+      [
+        "   1",
+        11
+      ],
+      ": {                                                                                                 ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   2",
+        10
+      ],
+      " ",
+      [
+        "   2",
+        11
+      ],
+      ":   \"requestTimeoutMs\": 3000,                                                                       ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        17
+      ],
+      " ",
+      [
+        "   3",
+        12
+      ],
+      ":   \"cacheTtlSeconds\": ",
+      [
+        "60",
+        18
+      ],
+      [
+        "120",
+        13
+      ],
+      "                                                                        ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        10
+      ],
+      " ",
+      [
+        "   4",
+        11
+      ],
+      ": }                                                                                                 ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file src/cache.js:",
+        14
+      ],
+      [
+        "                                                                          ",
+        15
+      ],
+      [
+        "█",
+        16
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        10
+      ],
+      " ",
+      [
+        "   1",
+        11
+      ],
+      ": export const cacheWindow1 = 1;                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   2",
+        10
+      ],
+      " ",
+      [
+        "   2",
+        11
+      ],
+      ": export const cacheWindow2 = 2;                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        10
+      ],
+      " ",
+      [
+        "   3",
+        11
+      ],
+      ": export const cacheWindow3 = 3;                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        17
+      ],
+      "     : ",
+      [
+        "export const ",
+        17
+      ],
+      [
+        "cacheWindow4",
+        18
+      ],
+      [
+        " = ",
+        17
+      ],
+      [
+        "4",
+        18
+      ],
+      [
+        ";",
+        17
+      ],
+      "                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "        ",
+      [
+        "   4",
+        12
+      ],
+      ": ",
+      [
+        "export const ",
+        12
+      ],
+      [
+        "cacheTtlSeconds",
+        13
+      ],
+      [
+        " = ",
+        12
+      ],
+      [
+        "120",
+        13
+      ],
+      [
+        ";",
+        12
+      ],
+      [
+        " // Keep forecasts fresh.",
+        13
+      ],
+      "                                      ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   5",
+        10
+      ],
+      " ",
+      [
+        "   5",
+        11
+      ],
+      ": export const cacheWindow5 = 5;                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   6",
+        10
+      ],
+      " ",
+      [
+        "   6",
+        11
+      ],
+      ": export const cacheWindow6 = 6;                                                                    ",
+      [
+        "█",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   7",
+        10
+      ],
+      " ",
+      [
+        "   7",
+        11
+      ],
+      ": export const cacheWindow7 = 7;                                                                    ",
+      [
+        "▔",
+        9
+      ]
+    ],
+    [
+      "       ..."
+    ],
+    [
+      "   ",
+      [
+        "  27",
+        10
+      ],
+      " ",
+      [
+        "  27",
+        11
+      ],
+      ": export const cacheWindow27 = 27;"
+    ],
+    [
+      "   ",
+      [
+        "  28",
+        10
+      ],
+      " ",
+      [
+        "  28",
+        11
+      ],
+      ": export const cacheWindow28 = 28;"
+    ],
+    [
+      "   ",
+      [
+        "  29",
+        10
+      ],
+      " ",
+      [
+        "  29",
+        11
+      ],
+      ": export const cacheWindow29 = 29;"
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "Diff files",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "▌",
+        21
+      ],
+      [
+        "   1/3 README.md",
+        22
+      ]
+    ],
+    [
+      [
+        "    2/3 config.json",
+        23
+      ]
+    ],
+    [
+      [
+        "    3/3 src/cache.js",
+        23
+      ]
+    ],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "move",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jump",
+        3
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        24
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "close",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

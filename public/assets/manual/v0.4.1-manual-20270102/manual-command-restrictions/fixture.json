@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.ANtn6i/client",
+  "kind": "refs",
+  "initial_commit": "d62bb1bb33238a45b545b0a29c96c59b8818341d",
+  "initial_operation": "c2b53962284744f2c80f8c613e1f001b579690d7252ab8b12a78c29570e8bef92123158186125f73f950c939a023b22c23989c9f606d1ae75430d855af116eb3",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

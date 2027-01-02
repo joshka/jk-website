@@ -1,0 +1,107 @@
+Env JK_SOURCE_REPO "/home/runner/work/jk/jk"
+Env JK_BIN "/home/runner/work/jk/jk/target/manual-build/jk"
+Env JK_MANUAL_ARTIFACT_DIR "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context"
+Env JK_MANUAL_SCENARIO "audit-scope-context"
+
+Require jj
+Set Shell "bash"
+Set Theme "Aardvark Ink"
+Set FontSize 20
+Set Width 1280
+Set Height 900
+Set Padding 0
+Set Margin 0
+Set WindowBar ""
+Set BorderRadius 0
+Set WindowBorder 0
+Set CursorBlink false
+Set Framerate 15
+Set KeyboardOverlay Input
+Set TypingSpeed 80ms
+Set WaitTimeout 60s
+
+Hide
+Type@0ms "source \"${JK_SOURCE_REPO:-$PWD}/scripts/manual-fixture.sh\" workspaces"
+Enter
+Wait+Screen "JK_FIXTURE_READY"
+Type@0ms "jj -R \"$repo\" bookmark create audit-context; jj -R \"$scratch_workspace\" status; python3 \"$source_repo/scripts/manual-audit-assert.py\" prepare \"$manual_real_jj\" \"$repo\" \"$scratch_workspace\" \"$manual_artifacts\""
+Enter
+Wait+Screen "MANUAL_AUDIT_BASELINE_READY"
+Type@0ms "clear; \"$bin\" -R \"$repo\" -n 8"
+Enter
+Wait+Screen "Workspace lifecycle demo"
+Type "gb"
+Wait+Screen "jk  bookmark list"
+Wait+Screen "audit-context"
+Show
+Caption "Bookmarks have their own action menu, on the same key as in the log."
+Sleep 3s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-bookmarks.png"
+State "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-bookmarks.json"
+Type "a"
+Wait+Screen "dry run"
+Sleep 3s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-hidden-help.png"
+State "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-hidden-help.json"
+Caption "Escape closes it. The help key lists every key that works here."
+Escape
+Wait+Screen "jk  bookmark list"
+Sleep 1s
+Type "?"
+Wait+Screen "This screen:"
+Sleep 3s
+Escape
+Wait+Screen "jk  bookmark list"
+Type "gh"
+Wait+Screen "Workspace lifecycle demo"
+Type "gw"
+Wait+Screen "jk  workspace list"
+Wait+Screen "scratch"
+Type "j"
+Type "vs"
+Wait+Screen "KEEP-ME.txt"
+Caption "We are inspecting scratch. The arbitrary command prompt does not name its execution workspace."
+Sleep 3s
+Type ":describe -m 'Scope audit changed startup workspace' @"
+Sleep 3s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-input.png"
+State "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-input.json"
+Enter
+Wait+Screen "$ jj describe -m"
+Caption "The command succeeded. Repository assertions show it changed default; scratch stayed unchanged."
+Sleep 4s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-result.png"
+State "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-result.json"
+Backspace
+Wait+Screen "KEEP-ME.txt"
+Caption ""
+Hide
+Ctrl+c
+Sleep 300ms
+Type@0ms "python3 \"$source_repo/scripts/manual-audit-assert.py\" scope \"$manual_real_jj\" \"$repo\" \"$scratch_workspace\" \"$manual_artifacts\""
+Enter
+Wait+Screen "MANUAL_AUDIT_SCOPE_CONFIRMED"
+Type@0ms "clear; \"$bin\" -R \"$repo\" -n 8"
+Enter
+Wait+Screen "Scope audit changed startup workspace"
+Show
+Caption "Recover in the repository that actually changed: Undo restores its previous description."
+Sleep 3s
+Type "a"
+Wait+Screen "Act"
+Type "u"
+Wait+Screen "jj undo"
+Sleep 2s
+Enter
+Wait+Screen "Undid operation"
+Wait+Screen "Workspace lifecycle demo"
+Sleep 3s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-recovered.png"
+State "/home/runner/work/jk/jk/target/manual-ci/audit-scope-context/audit-scope-context-recovered.json"
+Caption ""
+Hide
+Type "q"
+Sleep 300ms
+Type@0ms "python3 \"$source_repo/scripts/manual-audit-assert.py\" recovered \"$manual_real_jj\" \"$repo\" \"$scratch_workspace\" \"$manual_artifacts\""
+Enter
+Wait+Screen "MANUAL_AUDIT_RECOVERED_CONFIRMED"
