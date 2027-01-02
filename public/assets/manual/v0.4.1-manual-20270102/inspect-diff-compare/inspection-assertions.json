@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-diff-compare",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.lWTa1J/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "df41ba1baecc73bb4281498f100ff1c672c47a2b",
+      "expected": "df41ba1baecc73bb4281498f100ff1c672c47a2b"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n60545398b2f7f58442e4b1c9adf988c8596dc300\nb7a14bd6cf4f2ec29ba61eca1a4fef35e6773128\nc9a86a9f776faeb4e12ee7e66258414dc3caf40f\ndf41ba1baecc73bb4281498f100ff1c672c47a2b",
+      "expected": "0000000000000000000000000000000000000000\n60545398b2f7f58442e4b1c9adf988c8596dc300\nb7a14bd6cf4f2ec29ba61eca1a4fef35e6773128\nc9a86a9f776faeb4e12ee7e66258414dc3caf40f\ndf41ba1baecc73bb4281498f100ff1c672c47a2b"
+    }
+  ]
+}

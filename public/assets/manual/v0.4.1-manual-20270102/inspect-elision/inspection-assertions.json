@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-elision",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.HGGrsQ/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "ed089cb65964140a592d04228cbcdd7f30254dcd",
+      "expected": "ed089cb65964140a592d04228cbcdd7f30254dcd"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n2869dbaf254cb6b01f91ed32ecc23df6c43a9918\n44c33351bb8a857a874d7e022912fee2f28dd2e9\ndc602a5390e7cd0d8b6f0ccd3751301727e1c0dd\ned089cb65964140a592d04228cbcdd7f30254dcd",
+      "expected": "0000000000000000000000000000000000000000\n2869dbaf254cb6b01f91ed32ecc23df6c43a9918\n44c33351bb8a857a874d7e022912fee2f28dd2e9\ndc602a5390e7cd0d8b6f0ccd3751301727e1c0dd\ned089cb65964140a592d04228cbcdd7f30254dcd"
+    }
+  ]
+}

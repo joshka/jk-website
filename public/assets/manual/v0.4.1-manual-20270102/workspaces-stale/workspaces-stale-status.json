@@ -1,0 +1,282 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 68,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    }
+  ],
+  "viewport_text": "   jk  -R /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/workspac\n   Working copy changes:\n   A ../scratch/KEEP-ME.txt\n   D ../scratch/README.md\n   Working copy  (@) : owlpktno d9143e49 Refresh scratch description\n   Parent commit (@-): psonouvt fe8d55bb Add workspace demo files\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "-R /home/runner/work/jk/jk/target/manual-fixtures/workspaces-stale.TIxSzI/workflows.8sI1Pn/workspac",
+        2
+      ]
+    ],
+    [
+      "   Working copy changes:"
+    ],
+    [
+      "   ",
+      [
+        "A ../scratch/KEEP-ME.txt",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "D ../scratch/README.md",
+        4
+      ]
+    ],
+    [
+      "   Working copy  (@) : ",
+      [
+        "o",
+        5
+      ],
+      [
+        "wlpktno",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "d",
+        8
+      ],
+      [
+        "9143e49",
+        6
+      ],
+      [
+        " Refresh scratch description",
+        7
+      ]
+    ],
+    [
+      "   Parent commit (@-): ",
+      [
+        "p",
+        9
+      ],
+      [
+        "sonouvt",
+        10
+      ],
+      " ",
+      [
+        "f",
+        11
+      ],
+      [
+        "e8d55bb",
+        10
+      ],
+      " Add workspace demo files"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        13
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        13
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        13
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        13
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        13
+      ],
+      [
+        "r",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        13
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        13
+      ]
+    ]
+  ],
+  "scrollback": []
+}

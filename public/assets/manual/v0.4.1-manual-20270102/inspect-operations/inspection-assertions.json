@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-operations",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "0dca11cb6a5150e74dab63c31c91b32634ac1596",
+      "expected": "0dca11cb6a5150e74dab63c31c91b32634ac1596"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n0dca11cb6a5150e74dab63c31c91b32634ac1596\n6685d1c549fd6ea997515973142e89ddb0563fbc\n97e573c8af3de416278f72dd1e42d93422360fdd\na489246085b8185679f411e8555d322f22fbfe2f",
+      "expected": "0000000000000000000000000000000000000000\n0dca11cb6a5150e74dab63c31c91b32634ac1596\n6685d1c549fd6ea997515973142e89ddb0563fbc\n97e573c8af3de416278f72dd1e42d93422360fdd\na489246085b8185679f411e8555d322f22fbfe2f"
+    }
+  ]
+}

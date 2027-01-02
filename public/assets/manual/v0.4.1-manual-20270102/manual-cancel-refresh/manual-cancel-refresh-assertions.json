@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-cancel-refresh",
+  "stage": "manual-cancel-refresh",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.TksfU8",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "274c2f85e75cd7ebd165447be706bca71248828b",
+      "expected": "274c2f85e75cd7ebd165447be706bca71248828b"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n274c2f85e75cd7ebd165447be706bca71248828b\n4906782d8de722037e87a688d665a1281a36a81a\n84945ba9751c060b6e0d0626982a148963e27750\na0643fa6252d50269015530f3aa69d64cac1fb35",
+      "expected": "0000000000000000000000000000000000000000\n274c2f85e75cd7ebd165447be706bca71248828b\n4906782d8de722037e87a688d665a1281a36a81a\n84945ba9751c060b6e0d0626982a148963e27750\na0643fa6252d50269015530f3aa69d64cac1fb35"
+    }
+  ]
+}

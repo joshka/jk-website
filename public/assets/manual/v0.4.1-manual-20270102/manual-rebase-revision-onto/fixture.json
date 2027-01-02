@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.8erWW8/workflows.ebhRWD/rebase",
+  "kind": "rebase",
+  "initial_commit": "bc9dbbe71989c50236372d674a0fffe861d38261",
+  "initial_operation": "12308e21eb076ba7571ed2d3577dc14deba58fde064c3042743a6b742c2ab50a8c8a9f74a92f6d8199f5b2b26a877f0dcfaae24884a4ca1c6cd93e8823012a98",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

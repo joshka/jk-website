@@ -1,0 +1,571 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 35,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#4a515d"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#c26265",
+      "underline": "single"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  diff --from main --to candidate --git                                                                repo\n   diff --git a/README.md b/README.md                                                                           █\n   index d5d13cadb6..9a77a7b2df 100644                                                                          █\n   --- a/README.md                                                                                              █\n   +++ b/README.md                                                                                              █\n   @@ -1,3 +1,7 @@ # Forecast service                                                                           █\n    # Forecast service                                                                                          █\n                                                                                                                █\n    Reliable forecasts for every city.                                                                          █\n   +                                                                                                            █\n   +Requests time out after three seconds.                                                                      █\n   +                                                                                                            █\n   +Cache forecasts for two minutes.                                                                            █\n   diff --git a/config.json b/config.json                                                                       █\n   index f8aed8a9c3..ce5492e67d 100644                                                                          █\n   --- a/config.json                                                                                            █\n   +++ b/config.json                                                                                            █\n   @@ -1,4 +1,4 @@                                                                                              █\n    {                                                                                                           █\n      \"requestTimeoutMs\": 3000,                                                                                 █\n   -  \"cacheTtlSeconds\": 60                                                                                     █\n   +  \"cacheTtlSeconds\": 120                                                                                    █\n    }                                                                                                           █\n   diff --git a/src/cache.js b/src/cache.js                                                                     🮄\n   index dee624489b..d2ecfb2838 100644\n   --- a/src/cache.js\n   +++ b/src/cache.js\n   @@ -1,7 +1,7 @@\n    export const cacheWindow1 = 1;\n    export const cacheWindow2 = 2;\n    export const cacheWindow3 = 3;\n   -export const cacheWindow4 = 4;\n   +export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n    export const cacheWindow5 = 5;\n    export const cacheWindow6 = 6;\n   ? help  j/k scroll  [/] file  f files  / find  v format  space page  g go  r refresh  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff --from main --to candidate --git",
+        2
+      ],
+      [
+        "                                                                ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "diff --git a/README.md b/README.md",
+        4
+      ],
+      "                                                                           ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "index d5d13cadb6..9a77a7b2df 100644",
+        4
+      ],
+      "                                                                          ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "--- a/README.md",
+        4
+      ],
+      "                                                                                              ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+++ b/README.md",
+        4
+      ],
+      "                                                                                              ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@@ -1,3 +1,7 @@ # Forecast service",
+        6
+      ],
+      "                                                                           ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "    # Forecast service                                                                                          ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "                                                                                                                ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "    Reliable forecasts for every city.                                                                          ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+",
+        7
+      ],
+      "                                                                                                            ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+",
+        7
+      ],
+      [
+        "Requests time out after three seconds.",
+        8
+      ],
+      "                                                                      ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+",
+        7
+      ],
+      "                                                                                                            ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+",
+        7
+      ],
+      [
+        "Cache forecasts for two minutes.",
+        8
+      ],
+      "                                                                            ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "diff --git a/config.json b/config.json",
+        4
+      ],
+      "                                                                       ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "index f8aed8a9c3..ce5492e67d 100644",
+        4
+      ],
+      "                                                                          ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "--- a/config.json",
+        4
+      ],
+      "                                                                                            ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+++ b/config.json",
+        4
+      ],
+      "                                                                                            ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@@ -1,4 +1,4 @@",
+        6
+      ],
+      "                                                                                              ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "    {                                                                                                           ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "      \"requestTimeoutMs\": 3000,                                                                                 ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "-  \"cacheTtlSeconds\": ",
+        9
+      ],
+      [
+        "60",
+        10
+      ],
+      "                                                                                     ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+  \"cacheTtlSeconds\": ",
+        7
+      ],
+      [
+        "120",
+        8
+      ],
+      "                                                                                    ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "    }                                                                                                           ",
+      [
+        "█",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "diff --git a/src/cache.js b/src/cache.js",
+        4
+      ],
+      "                                                                     ",
+      [
+        "🮄",
+        5
+      ]
+    ],
+    [
+      "   ",
+      [
+        "index dee624489b..d2ecfb2838 100644",
+        4
+      ]
+    ],
+    [
+      "   ",
+      [
+        "--- a/src/cache.js",
+        4
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+++ b/src/cache.js",
+        4
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@@ -1,7 +1,7 @@",
+        6
+      ]
+    ],
+    [
+      "    export const cacheWindow1 = 1;"
+    ],
+    [
+      "    export const cacheWindow2 = 2;"
+    ],
+    [
+      "    export const cacheWindow3 = 3;"
+    ],
+    [
+      "   ",
+      [
+        "-export const ",
+        9
+      ],
+      [
+        "cacheWindow4",
+        10
+      ],
+      [
+        " = ",
+        9
+      ],
+      [
+        "4",
+        10
+      ],
+      [
+        ";",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "+export const ",
+        7
+      ],
+      [
+        "cacheTtlSeconds",
+        8
+      ],
+      [
+        " = ",
+        7
+      ],
+      [
+        "120",
+        8
+      ],
+      [
+        ";",
+        7
+      ],
+      [
+        " // Keep forecasts fresh.",
+        8
+      ]
+    ],
+    [
+      "    export const cacheWindow5 = 5;"
+    ],
+    [
+      "    export const cacheWindow6 = 6;"
+    ],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "[/]",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "file  ",
+        3
+      ],
+      [
+        "f",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        3
+      ],
+      [
+        "/",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "v",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "format  ",
+        3
+      ],
+      [
+        "space",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "q",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

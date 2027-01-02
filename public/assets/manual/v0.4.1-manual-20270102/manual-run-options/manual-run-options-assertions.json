@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-run-options",
+  "stage": "manual-run-options",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.Ym9slO/workflows.dcjSI1/rebase",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "408ed386992224d2b897ac09d0841e21618eef2f",
+      "expected": "408ed386992224d2b897ac09d0841e21618eef2f"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n408ed386992224d2b897ac09d0841e21618eef2f\n4dfb73ba7c35c3a97d7f9d437d43004a1b48a612\nfdb043194f555f33267bd5737b6f58f63695060a",
+      "expected": "0000000000000000000000000000000000000000\n408ed386992224d2b897ac09d0841e21618eef2f\n4dfb73ba7c35c3a97d7f9d437d43004a1b48a612\nfdb043194f555f33267bd5737b6f58f63695060a"
+    }
+  ]
+}

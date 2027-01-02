@@ -1,0 +1,43 @@
+{
+  "scenario": "audit-scope-context",
+  "stage": "scope",
+  "status": "passed",
+  "assertions": [
+    {
+      "name": "sibling working-copy identity and description stay unchanged",
+      "passed": true,
+      "actual": {
+        "description": "",
+        "commit": "c740e08c133ea1945cef541c3275418322fbda7c"
+      },
+      "expected": {
+        "description": "",
+        "commit": "c740e08c133ea1945cef541c3275418322fbda7c"
+      }
+    },
+    {
+      "name": "both original workspace registrations remain",
+      "passed": true,
+      "actual": [
+        "default",
+        "scratch"
+      ],
+      "expected": [
+        "default",
+        "scratch"
+      ]
+    },
+    {
+      "name": "command from sibling inspection changes startup working copy",
+      "passed": true,
+      "actual": "Scope audit changed startup workspace",
+      "expected": "Scope audit changed startup workspace"
+    },
+    {
+      "name": "bookmark action menu is visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/workspaces.Ka3wpN/workflows.rT1Wby/workspaces/repo",
+  "kind": "workspaces",
+  "initial_commit": "caa5b81074296384e9f12a8fb0a87abd587b1b9b",
+  "initial_operation": "152249469f9df6ca8786fcee52b87149598bf5cb0b6ba70b8c560ffc8148cfd18795241f290034af099419fdf487c6ba0bae2d611cfbb360a2763d886afcf529",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

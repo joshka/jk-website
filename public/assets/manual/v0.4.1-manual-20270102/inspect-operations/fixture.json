@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.7s4I5c/repo",
+  "kind": "inspection",
+  "initial_commit": "0dca11cb6a5150e74dab63c31c91b32634ac1596",
+  "initial_operation": "6bbfedcd7cdb95bb504c10ca474bace61c18130787f9735728c9bca15bcd4b530289e9b187d5a198be1d413bd53df16c90ca2a05d3d0d6a55e4b2b3bff703593",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

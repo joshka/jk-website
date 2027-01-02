@@ -1,0 +1,20 @@
+{
+  "scenario": "new-parents",
+  "stage": "new-parents-undone",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.4rwVdi",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "ef84dbfb0d811b0788c20052afc4cd93bb8e4685",
+      "expected": "ef84dbfb0d811b0788c20052afc4cd93bb8e4685"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n272d6ac0356d1b1a36e1269a30163235deec3113\n4a0164d23806cde65baa6c1410cff5e040de2011\n714f4748df688a7fc39e0123b49025b81cdbde01\n9affffafd181cc8b0d0b02a4ee9c5c9a4fcb145c\nef84dbfb0d811b0788c20052afc4cd93bb8e4685",
+      "expected": "0000000000000000000000000000000000000000\n272d6ac0356d1b1a36e1269a30163235deec3113\n4a0164d23806cde65baa6c1410cff5e040de2011\n714f4748df688a7fc39e0123b49025b81cdbde01\n9affffafd181cc8b0d0b02a4ee9c5c9a4fcb145c\nef84dbfb0d811b0788c20052afc4cd93bb8e4685"
+    }
+  ]
+}

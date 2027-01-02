@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-invalid-operands",
+  "stage": "manual-invalid-operands",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.z5Dddh/workflows.X0sJLs/rebase",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "d3e9fe4f77a0c7d300bada1b50b83c7ba2cbc835",
+      "expected": "d3e9fe4f77a0c7d300bada1b50b83c7ba2cbc835"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n5ae7757240f6e225efbf6aa16a512be3918a2639\n7e8c824c2665302c68635b3082a98a504968e07c\nd3e9fe4f77a0c7d300bada1b50b83c7ba2cbc835",
+      "expected": "0000000000000000000000000000000000000000\n5ae7757240f6e225efbf6aa16a512be3918a2639\n7e8c824c2665302c68635b3082a98a504968e07c\nd3e9fe4f77a0c7d300bada1b50b83c7ba2cbc835"
+    }
+  ]
+}

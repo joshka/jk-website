@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.z5Dddh/workflows.X0sJLs/rebase",
+  "kind": "run-options",
+  "initial_commit": "d3e9fe4f77a0c7d300bada1b50b83c7ba2cbc835",
+  "initial_operation": "eea5974e5e4a2fe9e78e5e324593b044b3aae1a4182685d67510f6905ce9dded683f707090dee6e2e8def06a6b63a03e4f072f5da52c32e16dae29535de04898",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

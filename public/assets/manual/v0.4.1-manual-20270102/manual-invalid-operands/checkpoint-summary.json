@@ -1,0 +1,465 @@
+[
+  {
+    "checkpoint": "manual-invalid-operands-rebase",
+    "viewport_text": "   jk                                                                                                     rebase\n   @  wtxqookn demo@example.invalid 2026-01-01 12:00:00 d3e9fe4f   moves\n   \u2502  Rebase source\n   \u2502 \u25cb  lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572   moves\n   \u251c\u2500\u256f  Rebase destination\n\u258c  \u25cb  rrsyvvtw demo@example.invalid 2026-01-01 12:00:00 7e8c824c   onto this\n\u258c  \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   Rebase\n\n   Move    wtxqookn  Rebase source\n   Move    lwklxqut  Rebase destination\n   onto    rrsyvvtw  Rebase base\n\n   What     r this change    b its branch    s with descendants\n   Where    o onto    A after    B before\n\n   $       jj rebase -r wtxqookn -r lwklxqut -o rrsyvvtw\n   Result  Nothing would change.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   space add another   / find   f flags   enter rebase   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#0f141f",
+        "bg": "#d58bf0"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#7ea6e3",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#284069"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#284069",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#ff8782",
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-invalid-operands-restore",
+    "viewport_text": "   jk                                                                                                     rebase\n * @  wtxqookn demo@example.invalid 2026-01-01 12:00:00 d3e9fe4f\n   \u2502  Rebase source\n\u258c* \u2502 \u25cb  lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572\n\u258c  \u251c\u2500\u256f  Rebase destination\n   \u25cb  rrsyvvtw demo@example.invalid 2026-01-01 12:00:00 7e8c824c\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   show lwklxqut  Rebase destination                                                          J/K scroll  p hide\n\n \u25be destination.txt                                                                                  +1 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 destination contents\n \u258c  1 + \u2502 destination contents\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nmark 2/2  Restore needs one source re\u2026  ? help  enter read  d files  space mark  a act  g go  v view  ...  q \u2026\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#7ea6e3",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-invalid-operands-squash",
+    "viewport_text": "   jk                                                                                                     rebase\n   @  wtxqookn demo@example.invalid 2026-01-01 12:00:00 110532a5\n   \u2502  Rebase source\n   \u2502 \u25cc  lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572   goes into it\n   \u2502    Rebase destination\n\u258c  \u25cb  rrsyvvtw demo@example.invalid 2026-01-01 12:00:00 e25a1dd8   into this\n\u258c  \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   Squash\n\n   Squash  lwklxqut  Rebase destination\n   into    rrsyvvtw  Rebase base\n\n   Message  u keep the destination's    b combine them\n\n   $       jj squash --from lwklxqut --into rrsyvvtw -u\n   Result  Rebased 1 descendant commits\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   / find   f flags   enter squash   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#c26265"
+      },
+      {
+        "faint": true,
+        "strikethrough": true
+      },
+      {
+        "fg": "#0f141f",
+        "bg": "#d58bf0"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#7ea6e3",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#5fb1ad",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "bg": "#284069"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#284069",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

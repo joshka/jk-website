@@ -1,0 +1,302 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#75cf84",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  commit -m 'Finalize forecast caching'                                                forecast-demo.2DRk4U\n   $ jj commit -m 'Finalize forecast caching'\n\n   Working copy  (@) now at: kxywoswk 1c335433 (empty) (no description set)\n   Parent commit (@-)      : uvnpmqsv f0d4b6f5 Finalize forecast caching\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "commit -m 'Finalize forecast caching'",
+        2
+      ],
+      [
+        "                                                ",
+        1
+      ],
+      [
+        "forecast-demo.2DRk4U",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj commit -m 'Finalize forecast caching'",
+        4
+      ]
+    ],
+    [],
+    [
+      "   Working copy  (@) now at: ",
+      [
+        "k",
+        5
+      ],
+      [
+        "xywoswk",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "1",
+        8
+      ],
+      [
+        "c335433",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "(empty)",
+        9
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "(no description set)",
+        9
+      ]
+    ],
+    [
+      "   Parent commit (@-)      : ",
+      [
+        "uv",
+        10
+      ],
+      [
+        "npmqsv",
+        11
+      ],
+      " ",
+      [
+        "f",
+        12
+      ],
+      [
+        "0d4b6f5",
+        11
+      ],
+      " Finalize forecast caching"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        13
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

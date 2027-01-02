@@ -3,7 +3,7 @@ Output target/media/conflict.gif
 
 Set Shell "bash"
 Set Theme "Aardvark Ink"
-Set Columns 112
+Set Columns 114
 Set Rows 33
 Set FontSize 18
 # The site shows these on its own background, so leave out Betamax's backdrop and padding.

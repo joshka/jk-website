@@ -1,0 +1,601 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 30,
+    "y": 19,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#0f141f",
+      "bg": "#d58bf0"
+    },
+    {
+      "fg": "#d58bf0"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n   @  xnmysuot demo@example.invalid 2026-01-01 12:00:00 ddf2b7dd   moves here\n   ┊  Rebase source\n▌  ○  olvwslvp demo@example.invalid 2026-01-01 12:00:00 96f7c03f   onto this\n▌  │  Rebase destination\n   ○  zxqoqrsu demo@example.invalid 2026-01-01 12:00:00 561c4264\n   │  Rebase base\n   ~\n\n   Rebase\n\n   Move    xnmysuot  Rebase source\n   onto    olvwslvp  Rebase destination\n\n   What     r this change    b its branch    s with descendants\n   Where    o onto    A after    B before\n\n   $       jj rebase -s xnmysuot -o olvwslvp\n   Result  1 commit gets a new parent, no new conflicts\n   /       Rebase destination\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   space add another   / find   f flags   enter rebase   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "x",
+        4
+      ],
+      [
+        "nmysuot",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "d",
+        9
+      ],
+      [
+        "df2b7dd",
+        5
+      ],
+      "  ",
+      [
+        " moves here",
+        10
+      ]
+    ],
+    [
+      "   ",
+      [
+        "┊",
+        11
+      ],
+      "  ",
+      [
+        "Rebase source",
+        6
+      ]
+    ],
+    [
+      [
+        "▌",
+        12
+      ],
+      [
+        "  ○  ",
+        13
+      ],
+      [
+        "o",
+        14
+      ],
+      [
+        "lvwslvp",
+        15
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "demo@example.invalid",
+        16
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "2026-01-01 12:00:00",
+        17
+      ],
+      [
+        " ",
+        13
+      ],
+      [
+        "9",
+        18
+      ],
+      [
+        "6f7c03f",
+        15
+      ],
+      [
+        "  ",
+        13
+      ],
+      [
+        " onto this",
+        0
+      ]
+    ],
+    [
+      [
+        "▌",
+        12
+      ],
+      [
+        "  │  Rebase destination",
+        13
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "z",
+        19
+      ],
+      [
+        "xqoqrsu",
+        20
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        21
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        22
+      ],
+      " ",
+      [
+        "5",
+        23
+      ],
+      [
+        "61c4264",
+        20
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ~"
+    ],
+    [],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "Rebase",
+        25
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Move    ",
+        27
+      ],
+      [
+        "xnmysuot  ",
+        26
+      ],
+      [
+        "Rebase source",
+        28
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "onto    ",
+        27
+      ],
+      [
+        "olvwslvp  ",
+        26
+      ],
+      [
+        "Rebase destination",
+        28
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "What     ",
+        27
+      ],
+      [
+        "r",
+        29
+      ],
+      [
+        " this change ",
+        27
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "b",
+        29
+      ],
+      [
+        " its branch ",
+        27
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        30
+      ],
+      [
+        "s",
+        31
+      ],
+      [
+        " with descendants",
+        30
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Where   ",
+        27
+      ],
+      [
+        " ",
+        30
+      ],
+      [
+        "o",
+        31
+      ],
+      [
+        " onto ",
+        30
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "A",
+        29
+      ],
+      [
+        " after ",
+        27
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "B",
+        29
+      ],
+      [
+        " before",
+        27
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "$       ",
+        27
+      ],
+      [
+        "jj rebase -s xnmysuot -o olvwslvp",
+        26
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Result  ",
+        27
+      ],
+      [
+        "1 commit gets a new parent",
+        26
+      ],
+      [
+        ", no new conflicts",
+        27
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "/       ",
+        29
+      ],
+      [
+        "Rebase destination",
+        26
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        32
+      ],
+      [
+        " destination   ",
+        1
+      ],
+      [
+        "space",
+        32
+      ],
+      [
+        " add another   ",
+        1
+      ],
+      [
+        "/",
+        32
+      ],
+      [
+        " find   ",
+        1
+      ],
+      [
+        "f",
+        32
+      ],
+      [
+        " flags   ",
+        1
+      ],
+      [
+        "enter",
+        32
+      ],
+      [
+        " rebase   ",
+        1
+      ],
+      [
+        "esc",
+        32
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

@@ -1,0 +1,586 @@
+[
+  {
+    "checkpoint": "command-bookmarks-tracked",
+    "viewport_text": "   jk  bookmark list                                                                               client\n\u258c  demo: souuwskp bfec9a57 Review cache publication\n   incoming: wspttnrp 6c9ea90d Publish upstream release notes\n   review-keep: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-a: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-b: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-c: vkouqzwu 3870e0a3 Prepare remote workflow\n\n   log -r trunk()..demo                                                                J/K scroll  p hide\n\n   @  souuwskp alex@example.invalid 2026-01-01 12:00:00 demo bfec9a57\n   \u2502  Review cache publication\n   \u25cb  vkouqzwu demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 3870e0a3\n   \u2502  Prepare remote workflow\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  a act  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "command-bookmarks-untracked",
+    "viewport_text": "   jk  bookmark list                                                                               client\n\u258c  demo: souuwskp bfec9a57 Review cache publication\n   incoming: wspttnrp 6c9ea90d Publish upstream release notes\n   incoming@fixture: wspttnrp 6c9ea90d Publish upstream release notes\n   review-keep: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-a: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-b: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-c: vkouqzwu 3870e0a3 Prepare remote workflow\n\n   log -r trunk()..demo                                                                J/K scroll  p hide\n\n   @  souuwskp alex@example.invalid 2026-01-01 12:00:00 demo bfec9a57\n   \u2502  Review cache publication\n   \u25cb  vkouqzwu demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 3870e0a3\n   \u2502  Prepare remote workflow\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  a act  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "command-bookmarks-renamed",
+    "viewport_text": "   jk  bookmark list                                                                               client\n\u258c  demo: souuwskp bfec9a57 Review cache publication\n   incoming@fixture: wspttnrp 6c9ea90d Publish upstream release notes\n   local-review: wspttnrp 6c9ea90d Publish upstream release notes\n   review-keep: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-a: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-b: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-c: vkouqzwu 3870e0a3 Prepare remote workflow\n\n   log -r trunk()..demo                                                                J/K scroll  p hide\n\n   @  souuwskp alex@example.invalid 2026-01-01 12:00:00 demo bfec9a57\n   \u2502  Review cache publication\n   \u25cb  vkouqzwu demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 3870e0a3\n   \u2502  Prepare remote workflow\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  a act  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  },
+  {
+    "checkpoint": "command-bookmarks-forgotten",
+    "viewport_text": "   jk  bookmark list                                                                               client\n\u258c  demo: souuwskp bfec9a57 Review cache publication\n   incoming@fixture: wspttnrp 6c9ea90d Publish upstream release notes\n   review-keep: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-a: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-b: vkouqzwu 3870e0a3 Prepare remote workflow\n   stable-c: vkouqzwu 3870e0a3 Prepare remote workflow\n\n   log -r trunk()..demo                                                                J/K scroll  p hide\n\n   @  souuwskp alex@example.invalid 2026-01-01 12:00:00 demo bfec9a57\n   \u2502  Review cache publication\n   \u25cb  vkouqzwu demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 3870e0a3\n   \u2502  Prepare remote workflow\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  a act  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#c88ee1",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#af5bd1",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      106,
+      43
+    ]
+  }
+]

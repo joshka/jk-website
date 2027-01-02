@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-restore",
+  "stage": "manual-restore-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/restore.VpNBda/workflows.rWwYFC/restore",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "1f932e87a6e8e5b0ea3002cfec3c15c4d9862794",
+      "expected": "1f932e87a6e8e5b0ea3002cfec3c15c4d9862794"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n1f932e87a6e8e5b0ea3002cfec3c15c4d9862794\n3f0f86540fb6ee543d07eba93043d9e6dba41281",
+      "expected": "0000000000000000000000000000000000000000\n1f932e87a6e8e5b0ea3002cfec3c15c4d9862794\n3f0f86540fb6ee543d07eba93043d9e6dba41281"
+    }
+  ]
+}

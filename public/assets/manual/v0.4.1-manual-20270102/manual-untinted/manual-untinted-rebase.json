@@ -1,0 +1,316 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 76,
+    "y": 25,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#269d9a",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#65d4cf",
+      "bg": "#242c3a",
+      "bold": true
+    },
+    {
+      "fg": "#e0e6ee",
+      "bg": "#242c3a"
+    },
+    {
+      "fg": "#a1aebe",
+      "bg": "#242c3a"
+    }
+  ],
+  "viewport_text": " jk                                                                                                       squash\n * @  rykuutqv demo@example.invalid 2026-01-01 12:00:00 a24316a7\n   │  Squash source\n›* ○  xwkkmztp demo@example.invalid 2026-01-01 12:00:00 2e97405e\n·  │  Squash destination\n   ◆  zzzzzzzz root() 00000000\n\n\n\n\n\n\n\n\n               Choose rebase destination\n\n               Source: a24316a7fbbb, 2e97405e6ee0\n               Scope: revision only (-r)   r revision  b branch  s descendants\n               Place: onto (-o)   o onto  A after  B before\n               Search:\n               › 000000000000\n\n               / find  j/k move  enter preview  esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        " jk ",
+        0
+      ],
+      "                                                                                                      squash"
+    ],
+    [
+      " * ",
+      [
+        "@",
+        1
+      ],
+      "  ",
+      [
+        "r",
+        2
+      ],
+      [
+        "ykuutqv",
+        3
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "demo@example.invalid",
+        5
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "2026-01-01 12:00:00",
+        6
+      ],
+      [
+        " ",
+        4
+      ],
+      [
+        "a",
+        7
+      ],
+      [
+        "24316a7",
+        3
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Squash source",
+        4
+      ]
+    ],
+    [
+      [
+        "›",
+        4
+      ],
+      "* ○  ",
+      [
+        "x",
+        8
+      ],
+      [
+        "wkkmztp",
+        9
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        10
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        11
+      ],
+      " ",
+      [
+        "2",
+        12
+      ],
+      [
+        "e97405e",
+        9
+      ]
+    ],
+    [
+      [
+        "·",
+        4
+      ],
+      "  │  Squash destination"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        6
+      ],
+      "  ",
+      [
+        "z",
+        8
+      ],
+      [
+        "zzzzzzz",
+        9
+      ],
+      " ",
+      [
+        "root()",
+        13
+      ],
+      " ",
+      [
+        "0",
+        12
+      ],
+      [
+        "0000000",
+        9
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "             ",
+      [
+        "  Choose rebase destination",
+        14
+      ]
+    ],
+    [],
+    [
+      "             ",
+      [
+        "  Source: a24316a7fbbb, 2e97405e6ee0",
+        15
+      ]
+    ],
+    [
+      "             ",
+      [
+        "  Scope: revision only (-r)   r revision  b branch  s descendants",
+        15
+      ]
+    ],
+    [
+      "             ",
+      [
+        "  Place: onto (-o)   o onto  A after  B before",
+        15
+      ]
+    ],
+    [
+      "             ",
+      [
+        "  Search:",
+        15
+      ]
+    ],
+    [
+      "             ",
+      [
+        "  ",
+        15
+      ],
+      [
+        "› ",
+        14
+      ],
+      [
+        "000000000000",
+        15
+      ]
+    ],
+    [],
+    [
+      "             ",
+      [
+        "  ",
+        15
+      ],
+      [
+        "/",
+        14
+      ],
+      [
+        " find  ",
+        16
+      ],
+      [
+        "j/k",
+        14
+      ],
+      [
+        " move  ",
+        16
+      ],
+      [
+        "enter",
+        14
+      ],
+      [
+        " preview  ",
+        16
+      ],
+      [
+        "esc",
+        14
+      ],
+      [
+        " cancel",
+        16
+      ]
+    ]
+  ],
+  "scrollback": []
+}

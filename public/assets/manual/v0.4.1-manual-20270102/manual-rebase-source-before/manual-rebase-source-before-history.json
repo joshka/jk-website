@@ -1,0 +1,299 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 36,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#223556"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  command history                                                                                    rebase\n▌  $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.nkmxxL/workflows.vl4ePF/rebase rebase\n\n\n\n   output                                                                                     J/K scroll  p hide\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.nkmxxL/workflows.vl4ePF/rebase reba\n   Skipped rebase of 2 commits that were already in place.\n   Rebased 2 descendant commits.\n\n   success, 30 ms, operation 6113518febe0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "command history",
+        2
+      ],
+      [
+        "                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "$ ",
+        6
+      ],
+      [
+        "jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.nkmxxL/workflows.vl4ePF/rebase rebase",
+        5
+      ]
+    ],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        7
+      ],
+      [
+        "output",
+        8
+      ],
+      [
+        "                                                                                     ",
+        7
+      ],
+      [
+        "J/K",
+        9
+      ],
+      [
+        " scroll  ",
+        8
+      ],
+      [
+        "p",
+        9
+      ],
+      [
+        " hide",
+        8
+      ]
+    ],
+    [],
+    [
+      [
+        "   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/rebase.nkmxxL/workflows.vl4ePF/rebase reba",
+        10
+      ]
+    ],
+    [
+      [
+        "   Skipped rebase of 2 commits that were already in place.",
+        10
+      ]
+    ],
+    [
+      [
+        "   Rebased 2 descendant commits.",
+        10
+      ]
+    ],
+    [],
+    [
+      [
+        "   success, 30 ms, operation 6113518febe0",
+        10
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "output  ",
+        3
+      ],
+      [
+        "y",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "copy  ",
+        3
+      ],
+      [
+        "v",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "space",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        11
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

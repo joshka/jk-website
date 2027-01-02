@@ -1,0 +1,317 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 47,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#269d9a",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  workspace list                                                                                repo\n   * default  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n▌    scratch  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace\n\n\n   Forget workspace metadata?\n\n\n   Workspace  scratch\n   Path\n   /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows\n   .EB7NNu/workspaces/scratch\n\n   Files are not deleted. Only jj workspace metadata is forgotten.\n\n   Exact command\n   jj --no-pager --color always --repository /home/runner/work/jk/jk/target/m\n   anual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspaces/repo workspac\n   e forget scratch\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run   y copy   ↑/↓ scroll   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "workspace list",
+        2
+      ],
+      [
+        "                                                                                ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "*",
+        4
+      ],
+      " ",
+      [
+        "default",
+        5
+      ],
+      "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace"
+    ],
+    [
+      [
+        "▌",
+        6
+      ],
+      [
+        "  ",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "scratch",
+        9
+      ],
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspace",
+        7
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        " ",
+        10
+      ],
+      [
+        "  Forget workspace metadata?",
+        11
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "Workspace  ",
+        13
+      ],
+      [
+        "scratch",
+        12
+      ]
+    ],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "Path",
+        13
+      ]
+    ],
+    [
+      [
+        "   /home/runner/work/jk/jk/target/manual-fixtures/workspaces.V5g3cg/workflows",
+        12
+      ]
+    ],
+    [
+      [
+        "   .EB7NNu/workspaces/scratch",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "Files are not deleted. Only jj workspace metadata is forgotten.",
+        14
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "Exact command",
+        13
+      ]
+    ],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "jj --no-pager --color always --repository /home/runner/work/jk/jk/target/m",
+        15
+      ]
+    ],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "anual-fixtures/workspaces.V5g3cg/workflows.EB7NNu/workspaces/repo workspac",
+        15
+      ]
+    ],
+    [
+      [
+        "   ",
+        12
+      ],
+      [
+        "e forget scratch",
+        15
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        16
+      ],
+      [
+        " run   ",
+        1
+      ],
+      [
+        "y",
+        16
+      ],
+      [
+        " copy   ",
+        1
+      ],
+      [
+        "↑/↓",
+        16
+      ],
+      [
+        " scroll   ",
+        1
+      ],
+      [
+        "esc",
+        16
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

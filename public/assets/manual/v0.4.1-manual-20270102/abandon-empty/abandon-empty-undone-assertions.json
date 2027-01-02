@@ -1,0 +1,20 @@
+{
+  "scenario": "abandon-empty",
+  "stage": "abandon-empty-undone",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.uNhstv",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "063eebb64f6314bdac3ecff1cb0298431f2e1b6b",
+      "expected": "063eebb64f6314bdac3ecff1cb0298431f2e1b6b"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n063eebb64f6314bdac3ecff1cb0298431f2e1b6b\n1daf758457c02435bc1ccfe1e833b030410acf9f\n2245d6394142659e4c5b6d36a702e7087610a42d\n2a3f0139f1c8e3111d0c7ab28b51aff4ac9187ec\n57afca0fb1650123f6fb3cd8e651c29e1791b605",
+      "expected": "0000000000000000000000000000000000000000\n063eebb64f6314bdac3ecff1cb0298431f2e1b6b\n1daf758457c02435bc1ccfe1e833b030410acf9f\n2245d6394142659e4c5b6d36a702e7087610a42d\n2a3f0139f1c8e3111d0c7ab28b51aff4ac9187ec\n57afca0fb1650123f6fb3cd8e651c29e1791b605"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "source_index": "manual/v0.4.1-manual-20270102/review-index.json",
+  "source_index_sha256": "da1652fe7f773bbb3aec428456d335f40b48da3d7de25e8a0ee2f8b2b6534b4d",
+  "review": {
+    "id": "manual-restore",
+    "title": "Restore the working copy, then undo it",
+    "status": "ready",
+    "source_tape": "tapes/manual/rewrite/manual-restore.tape",
+    "source_tape_sha256": "905ee011aa4a3b85913d5bdb8471df65ef60a265e2528af76fc17f405a32af64",
+    "website": {
+      "path": "assets/manual/v0.4.1-manual-20270102/manual-restore"
+    },
+    "problems": [],
+    "checkpoints": [
+      {
+        "id": "manual-restore-preview",
+        "png": "manual-restore-preview.png",
+        "state": "manual-restore-preview.json",
+        "png_sha256": "76c22913f81edcbc8de263e4cf61de4b2c28843a97a80cedafbdce7dd207ac68",
+        "state_sha256": "2fa86ef14b2471630c66f6b7fa93c242461b5c729590b874dc3077575f07c932",
+        "pixel_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Viewed in a contact sheet at 540 to 660 pixels wide. The expected jk 0.4.1 screen is shown, with readable text, no clipping or stray characters, and a caption that fits it."
+        },
+        "text_style_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Read the screen text in the image. A script checked the paired terminal state for the jk header, color styles, control characters, panics and local paths."
+        },
+        "pixel_review_source": "target/manual-recordings/reviews/0.4.1.json",
+        "text_style_review_source": "target/manual-recordings/reviews/0.4.1.json"
+      },
+      {
+        "id": "manual-restore-success",
+        "png": "manual-restore-success.png",
+        "state": "manual-restore-success.json",
+        "png_sha256": "0d6154bf09ab70130fb3dd9fdbbd0f2afd61cfa1072d1d34559327e185b2c38d",
+        "state_sha256": "4aa19c61fd23b5bf7f4b6a7660a8aacfa7a92ed003f84ce561cde070ca001eef",
+        "pixel_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Viewed in a contact sheet at 540 to 660 pixels wide. The expected jk 0.4.1 screen is shown, with readable text, no clipping or stray characters, and a caption that fits it."
+        },
+        "text_style_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Read the screen text in the image. A script checked the paired terminal state for the jk header, color styles, control characters, panics and local paths."
+        },
+        "pixel_review_source": "target/manual-recordings/reviews/0.4.1.json",
+        "text_style_review_source": "target/manual-recordings/reviews/0.4.1.json"
+      },
+      {
+        "id": "manual-restore-recovered",
+        "png": "manual-restore-recovered.png",
+        "state": "manual-restore-recovered.json",
+        "png_sha256": "c948f3c34c7228b263d448e19a80b97117315624a91f12f15f1f21d583748e94",
+        "state_sha256": "ca7050140c19e3c909ed0994d8a5e90cf89c3bea4429d7d2349f7ac95279de41",
+        "pixel_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Viewed in a contact sheet at 540 to 660 pixels wide. The expected jk 0.4.1 screen is shown, with readable text, no clipping or stray characters, and a caption that fits it."
+        },
+        "text_style_review": {
+          "status": "reviewed",
+          "reviewer": "Claude Opus 5.6",
+          "reviewed_at": "2027-01-02T09:00:00Z",
+          "findings": [],
+          "summary": "Read the screen text in the image. A script checked the paired terminal state for the jk header, color styles, control characters, panics and local paths."
+        },
+        "pixel_review_source": "target/manual-recordings/reviews/0.4.1.json",
+        "text_style_review_source": "target/manual-recordings/reviews/0.4.1.json"
+      }
+    ],
+    "metadata_path": "target/manual-recordings/ci-53274689406/manual-evidence-manual-restore/capture-metadata.json",
+    "metadata_sha256": "980258865619db11cbdc0fca2930388a92e7c41bde02654f9bf418da1255c7af",
+    "evidence_directory": "target/manual-recordings/ci-53274689406/manual-evidence-manual-restore",
+    "evidence_status": "passed",
+    "source_commit": "caf6ec3177a78bdd1eea646de61304475febc38c",
+    "pr_head_commit": "caf6ec3177a78bdd1eea646de61304475febc38c",
+    "source_manifest_sha256": "e433cacb5d7f8c20288f047b032ae0fa1a043894d00dbb138efaa699134f5003",
+    "source_matches_checkout": true,
+    "binary": {
+      "invoked_path": "/home/runner/work/jk/jk/target/manual-build/jk",
+      "path": "/home/runner/work/jk/jk/target/manual-build/jk",
+      "sha256": "a9b6cfcef059583d5cdd2903a3497038602d62e739a6ffdc68bc16c231945adf",
+      "version": "jk 0.4.1",
+      "version_exit_code": 0
+    },
+    "jj": {
+      "invoked_path": "/home/runner/.cargo/bin/jj",
+      "path": "/home/runner/.cargo/bin/jj",
+      "sha256": "7febd536e9cbad2353c8ad42e45fc8d48bb49346126dae5f1cf7c985708c7545",
+      "version": "jj 0.48.0-7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
+      "version_exit_code": 0
+    },
+    "betamax": {
+      "invoked_path": "/home/runner/work/_temp/betamax-QvPVab/bin/betamax",
+      "path": "/home/runner/work/_temp/betamax-QvPVab/bin/betamax",
+      "sha256": "85365b7fa7d0326b1935eb624b07def3f020164c3d91f23c5046aa27932cd674",
+      "version": "betamax 0.6.0",
+      "version_exit_code": 0
+    },
+    "ci_run": {
+      "id": "53274689406",
+      "attempt": "1",
+      "url": "https://github.com/joshka/jk/actions/runs/53274689406"
+    },
+    "assertions": [
+      {
+        "path": "manual-restore-cancelled-assertions.json",
+        "sha256": "fab4f9314681c336ef16807beb1d7e6ea6e1c9663504ef6b62ed8800cc1539b7",
+        "bytes": 803
+      },
+      {
+        "path": "manual-restore-success-assertions.json",
+        "sha256": "76a29c506afbcaa24118393e1d6d9cf53b2bceeb6533d47eef6ac9388cc40a08",
+        "bytes": 515
+      },
+      {
+        "path": "manual-restore-undone-assertions.json",
+        "sha256": "5699fe50f299cc28fe0a99777eb69b3c4da8a7ca649b6e28022eeb1c0e2faaea",
+        "bytes": 800
+      }
+    ],
+    "video": {
+      "path": "manual-restore.mp4",
+      "sha256": "c26a0f69cb908909f962abf90479d8413a418914d2422577748c73c47c067df7",
+      "bytes": 306722
+    },
+    "video_review": {
+      "status": "reviewed",
+      "reviewer": "Claude Opus 5.6",
+      "reviewed_at": "2027-01-02T09:00:00Z",
+      "findings": [],
+      "summary": "Viewed eight evenly spaced frames from the whole video, not continuous playback. They follow the tape in order, show the expected jk 0.4.1 screens with captions and keys, and end on a complete screen.",
+      "sha256": "c26a0f69cb908909f962abf90479d8413a418914d2422577748c73c47c067df7"
+    },
+    "source_snapshot_status": "preserved",
+    "video_review_source": "target/manual-recordings/reviews/0.4.1.json",
+    "pixel_review_complete": true,
+    "text_style_review_complete": true,
+    "video_review_complete": true
+  }
+}

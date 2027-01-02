@@ -1,0 +1,458 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 41,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n▌  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 5dd3a350\n▌  │  Rebase source\n   │ ○  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   ├─╯  Rebase destination\n   ○  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   Rebase revisions\n\n\n   Source: 5dd3a3509a18bf13a56965d4b2df73f1c1df1b50\n   Source role: revision only\n   Moves the selected revision (-r); reconnects descendants to its old parents.\n   Destination: fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n   Placement: onto\n   Makes this revision the new parent (-o).\n\n   ! Rewrites local history.\n   ! Ignores the current working-copy snapshot.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.\n   Ddz9Ho/rebase --ignore-working-copy rebase -r\n   5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o\n   fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel  f flags\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "x",
+        6
+      ],
+      [
+        "npukwrn",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "5d",
+        3
+      ],
+      [
+        "d3a350",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Rebase source",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "y",
+        11
+      ],
+      [
+        "tllplov",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "f",
+        15
+      ],
+      [
+        "befcf71",
+        12
+      ]
+    ],
+    [
+      "   ├─╯  Rebase destination"
+    ],
+    [
+      "   ○  ",
+      [
+        "l",
+        11
+      ],
+      [
+        "xqploux",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "57",
+        15
+      ],
+      [
+        "45f48e",
+        12
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        16
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "Rebase revisions",
+        19
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   Source: 5dd3a3509a18bf13a56965d4b2df73f1c1df1b50",
+        20
+      ]
+    ],
+    [
+      [
+        "   Source role: revision only",
+        20
+      ]
+    ],
+    [
+      [
+        "   Moves the selected revision (-r); reconnects descendants to its old parents.",
+        20
+      ]
+    ],
+    [
+      [
+        "   Destination: fbefcf71f35ff529dc9df12a9acdf3c994a11fab",
+        20
+      ]
+    ],
+    [
+      [
+        "   Placement: onto",
+        20
+      ]
+    ],
+    [
+      [
+        "   Makes this revision the new parent (-o).",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "! Rewrites local history.",
+        21
+      ]
+    ],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "! Ignores the current working-copy snapshot.",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        20
+      ],
+      [
+        "Command",
+        22
+      ]
+    ],
+    [
+      [
+        "   jj --repository",
+        20
+      ]
+    ],
+    [
+      [
+        "   /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.",
+        20
+      ]
+    ],
+    [
+      [
+        "   Ddz9Ho/rebase --ignore-working-copy rebase -r",
+        20
+      ]
+    ],
+    [
+      [
+        "   5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o",
+        20
+      ]
+    ],
+    [
+      [
+        "   fbefcf71f35ff529dc9df12a9acdf3c994a11fab",
+        20
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        23
+      ],
+      [
+        " run  ",
+        1
+      ],
+      [
+        "y",
+        23
+      ],
+      [
+        " copy  ",
+        1
+      ],
+      [
+        "esc",
+        23
+      ],
+      [
+        " cancel  ",
+        1
+      ],
+      [
+        "f",
+        23
+      ],
+      [
+        " flags",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

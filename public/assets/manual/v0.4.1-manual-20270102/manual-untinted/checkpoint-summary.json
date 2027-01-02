@@ -1,0 +1,298 @@
+[
+  {
+    "checkpoint": "manual-untinted-squash",
+    "viewport_text": " jk                                                                                                       squash\n * @  rykuutqv demo@example.invalid 2026-01-01 12:00:00 a24316a7\n   \u2502  Squash source\n\u203a  \u25cb  xwkkmztp demo@example.invalid 2026-01-01 12:00:00 2e97405e\n\u00b7  \u2502  Squash destination\n   \u25c6  zzzzzzzz root() 00000000\n\n   show xwkkmztp  Squash destination                                                          J/K scroll  p hide\n\n \u25be destination.txt                                                                                  +1 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new fil jj squash into 2e97405e6ee07e5bda1372ead4bec2f9431d56a4\n    \u22ef   \u2502 destina\n \u258c  1 + \u2502 destina\n                  Source 1: a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84\n                  Destination: 2e97405e6ee07e5bda1372ead4bec2f9431d56a4\n                  Scope: whole changes\n                  Message: keep destination description\n\n                  ! Rewrites local history.\n\n                  Command\n                  jj --repository\n                  /home/runner/work/jk/jk/target/manual-fixtures/squash.ITj0A2/workflows.2BkDT\n                  A/squash squash --from a24316a7fbbba44fee58b4b8d8c8b4dd616b0b84 --into\n                  2e97405e6ee07e5bda1372ead4bec2f9431d56a4 --use-destination-message\n\n\n                  enter run  y copy  esc cancel  f flags\n",
+    "styles": [
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#3a3a3a"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#3a3a3a"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#4e4e4e",
+        "bold": true
+      },
+      {
+        "fg": "#e0e6ee",
+        "bg": "#242c3a"
+      },
+      {
+        "fg": "#65d4cf",
+        "bg": "#242c3a",
+        "bold": true
+      },
+      {
+        "fg": "#8a8a8a"
+      },
+      {
+        "fg": "#4e4e4e"
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#242c3a"
+      },
+      {
+        "fg": "#e0e6ee",
+        "bg": "#242c3a",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-untinted-rebase",
+    "viewport_text": " jk                                                                                                       squash\n * @  rykuutqv demo@example.invalid 2026-01-01 12:00:00 a24316a7\n   \u2502  Squash source\n\u203a* \u25cb  xwkkmztp demo@example.invalid 2026-01-01 12:00:00 2e97405e\n\u00b7  \u2502  Squash destination\n   \u25c6  zzzzzzzz root() 00000000\n\n\n\n\n\n\n\n\n               Choose rebase destination\n\n               Source: a24316a7fbbb, 2e97405e6ee0\n               Scope: revision only (-r)   r revision  b branch  s descendants\n               Place: onto (-o)   o onto  A after  B before\n               Search:\n               \u203a 000000000000\n\n               / find  j/k move  enter preview  esc cancel\n",
+    "styles": [
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#65d4cf",
+        "bg": "#242c3a",
+        "bold": true
+      },
+      {
+        "fg": "#e0e6ee",
+        "bg": "#242c3a"
+      },
+      {
+        "fg": "#a1aebe",
+        "bg": "#242c3a"
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-untinted-undo",
+    "viewport_text": " jk                                                                                                       squash\n * @  rykuutqv demo@example.invalid 2026-01-01 12:00:00 a24316a7\n   \u2502  Squash source\n\u203a* \u25cb  xwkkmztp demo@example.invalid 2026-01-01 12:00:00 2e97405e\n\u00b7  \u2502  Squash destination\n   \u25c6  zzzzzzzz root() 00000000\n\n   show xwkkmztp  Squash destination                                                          J/K scroll  p hide\n\n \u25be destination.txt                                                                                  +1 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0\n        \u2502 new file mode 100644\n    \u22ef   \u2502 destination contents\n \u258c  1 + \u2502 destina jj undo\n\n\n                  Takes back the latest operation, whatever made it.\n\n                  ! Rewrites local history.\n\n                  Command\n                  jj --repository\n                  /home/runner/work/jk/jk/target/manual-fixtures/squash.ITj0A2/workflows.2BkDT\n                  A/squash undo\n\n\n                  enter run  y copy  esc cancel\n",
+    "styles": [
+      {
+        "fg": "#269d9a",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#3a3a3a"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#3a3a3a"
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#3a3a3a",
+        "bold": true
+      },
+      {
+        "fg": "#4e4e4e",
+        "bold": true
+      },
+      {
+        "fg": "#8a8a8a"
+      },
+      {
+        "fg": "#4e4e4e"
+      },
+      {
+        "fg": "#e0e6ee",
+        "bg": "#242c3a"
+      },
+      {
+        "fg": "#65d4cf",
+        "bg": "#242c3a",
+        "bold": true
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#242c3a"
+      },
+      {
+        "fg": "#e0e6ee",
+        "bg": "#242c3a",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

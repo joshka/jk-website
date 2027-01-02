@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.Roxpnx/client",
+  "kind": "refs-tracking",
+  "initial_commit": "bfec9a57d13dcf97188129ec8dc58b7cbf4a22d0",
+  "initial_operation": "fde168d0574f36b9fb9d28523b16798ccb0d47947b29bbc8200f386d76c4e8afbb6681a30f373f300483fb7c0820bfd73f52c58fbe5bd0fe12dcb4d6dd85da63",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

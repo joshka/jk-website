@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-orient",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.fZcmmK/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "139152305e6dbd1830dc81db18bd5bd0003e19d3",
+      "expected": "139152305e6dbd1830dc81db18bd5bd0003e19d3"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n139152305e6dbd1830dc81db18bd5bd0003e19d3\nbd460ee7e0c4a175a36560bae756ce8a48c4730d\ncbf7db5cee37f7bfdf829416b8875f107c2a1a07\ndb4c24208fc3e848e3c6f1e2b2ae98c367cb1714",
+      "expected": "0000000000000000000000000000000000000000\n139152305e6dbd1830dc81db18bd5bd0003e19d3\nbd460ee7e0c4a175a36560bae756ce8a48c4730d\ncbf7db5cee37f7bfdf829416b8875f107c2a1a07\ndb4c24208fc3e848e3c6f1e2b2ae98c367cb1714"
+    }
+  ]
+}

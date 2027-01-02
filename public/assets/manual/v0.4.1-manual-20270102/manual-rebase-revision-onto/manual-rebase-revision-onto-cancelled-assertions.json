@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-rebase-revision-onto",
+  "stage": "manual-rebase-revision-onto-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.8erWW8/workflows.ebhRWD/rebase",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "bc9dbbe71989c50236372d674a0fffe861d38261",
+      "expected": "bc9dbbe71989c50236372d674a0fffe861d38261"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n3dfe20286de5fe0f5ad4c430f114b2bb716395e7\n4694356d2fbb8a27ab9351e545c51a34681a4807\n5ac4d91557ccde2623618c14119ee9b8bc18bbb9\n7766fa6a482ba73c77eb3d72f131d939bfb18af4\nbc9dbbe71989c50236372d674a0fffe861d38261",
+      "expected": "0000000000000000000000000000000000000000\n3dfe20286de5fe0f5ad4c430f114b2bb716395e7\n4694356d2fbb8a27ab9351e545c51a34681a4807\n5ac4d91557ccde2623618c14119ee9b8bc18bbb9\n7766fa6a482ba73c77eb3d72f131d939bfb18af4\nbc9dbbe71989c50236372d674a0fffe861d38261"
+    }
+  ]
+}

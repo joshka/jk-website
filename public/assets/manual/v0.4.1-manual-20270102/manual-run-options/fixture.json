@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options.Ym9slO/workflows.dcjSI1/rebase",
+  "kind": "run-options",
+  "initial_commit": "408ed386992224d2b897ac09d0841e21618eef2f",
+  "initial_operation": "598bbb34e4922a02b77c98e953d700faa6c2f10e7638d767bceea9ffd61e1a79a5aad87190b9bfb476e23214f601063899fbc5668f0ae338d06e24072614510f",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

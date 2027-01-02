@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-dialog-light",
+  "stage": "manual-dialog-light",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.3DxNZ4",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "21c4934ea8db3516cf932ed08bae4cc3eaeab19c",
+      "expected": "21c4934ea8db3516cf932ed08bae4cc3eaeab19c"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n150c8aa075936171d588054a045ed8ca52545121\n21c4934ea8db3516cf932ed08bae4cc3eaeab19c\n4244eeefd14462b10be5d8793a713dc4278de73d\nab634633a2e25a0f2cdb8c295f620b5e183e9099",
+      "expected": "0000000000000000000000000000000000000000\n150c8aa075936171d588054a045ed8ca52545121\n21c4934ea8db3516cf932ed08bae4cc3eaeab19c\n4244eeefd14462b10be5d8793a713dc4278de73d\nab634633a2e25a0f2cdb8c295f620b5e183e9099"
+    }
+  ]
+}

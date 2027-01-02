@@ -1,0 +1,474 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 4,
+    "y": 11,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#52aa60",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  workspace list                                                                             default\n▌  * default  /home/runner/work/jk/jk/target/manual-fixtures/container.X8eCYZ/container/default  change x\n\n\n\n   log -r trunk()..default@                                                            J/K scroll  p hide\n\n   @  xyolqoqw alex@example.invalid 2026-01-01 12:00:00 031a5ed9\n   │  (empty) (no description set)\n   ○  tznzppxr alex@example.invalid 2026-01-01 12:00:00 2a5ce993\n   │  Container workspace review\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d diff  a act  v view  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "workspace list",
+        2
+      ],
+      [
+        "                                                                             ",
+        1
+      ],
+      [
+        "default",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "*",
+        6
+      ],
+      [
+        " ",
+        5
+      ],
+      [
+        "default",
+        7
+      ],
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/container.X8eCYZ/container/default  change x",
+        5
+      ]
+    ],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        8
+      ],
+      [
+        "log -r trunk()..default@",
+        9
+      ],
+      [
+        "                                                            ",
+        8
+      ],
+      [
+        "J/K",
+        10
+      ],
+      [
+        " scroll  ",
+        9
+      ],
+      [
+        "p",
+        10
+      ],
+      [
+        " hide",
+        9
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        11
+      ],
+      [
+        "@",
+        12
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        "x",
+        13
+      ],
+      [
+        "yolqoqw",
+        14
+      ],
+      [
+        " ",
+        15
+      ],
+      [
+        "alex@example.invalid",
+        16
+      ],
+      [
+        " ",
+        15
+      ],
+      [
+        "2026-01-01 12:00:00",
+        17
+      ],
+      [
+        " ",
+        15
+      ],
+      [
+        "03",
+        18
+      ],
+      [
+        "1a5ed9",
+        14
+      ]
+    ],
+    [
+      [
+        "   │  ",
+        11
+      ],
+      [
+        "(empty)",
+        19
+      ],
+      [
+        " ",
+        15
+      ],
+      [
+        "(no description set)",
+        19
+      ]
+    ],
+    [
+      [
+        "   ○  ",
+        11
+      ],
+      [
+        "t",
+        20
+      ],
+      [
+        "znzppxr",
+        21
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "alex@example.invalid",
+        22
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        23
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2",
+        24
+      ],
+      [
+        "a5ce993",
+        21
+      ]
+    ],
+    [
+      [
+        "   │  Container workspace review",
+        11
+      ]
+    ],
+    [
+      [
+        "   ~",
+        11
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        3
+      ],
+      [
+        "d",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff  ",
+        3
+      ],
+      [
+        "a",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        3
+      ],
+      [
+        "v",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        3
+      ],
+      [
+        "g",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        25
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

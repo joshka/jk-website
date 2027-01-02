@@ -1,0 +1,380 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 41,
+    "y": 42,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  bookmark list                                                                               client\n▌  demo: pomxmmly c6e7ca88 Review cache publication\n   review-keep: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-a: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-b: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-c: nnyvmsow 93a8d1c6 Prepare remote workflow\n\n   jj bookmark create\n\n\n   ! Changes local repository metadata.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.z8CSfK/client\n   bookmark create --revision @- -- 'review-*'\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "bookmark list",
+        2
+      ],
+      [
+        "                                                                               ",
+        1
+      ],
+      [
+        "client",
+        3
+      ]
+    ],
+    [
+      [
+        "▌",
+        4
+      ],
+      [
+        "  ",
+        5
+      ],
+      [
+        "demo",
+        6
+      ],
+      [
+        ": ",
+        5
+      ],
+      [
+        "p",
+        7
+      ],
+      [
+        "omxmmly",
+        8
+      ],
+      [
+        " ",
+        9
+      ],
+      [
+        "c",
+        4
+      ],
+      [
+        "6e7ca88",
+        8
+      ],
+      [
+        " Review cache publication",
+        9
+      ]
+    ],
+    [
+      "   ",
+      [
+        "review-keep",
+        10
+      ],
+      ": ",
+      [
+        "n",
+        11
+      ],
+      [
+        "nyvmsow",
+        12
+      ],
+      " ",
+      [
+        "9",
+        13
+      ],
+      [
+        "3a8d1c6",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-a",
+        10
+      ],
+      ": ",
+      [
+        "n",
+        11
+      ],
+      [
+        "nyvmsow",
+        12
+      ],
+      " ",
+      [
+        "9",
+        13
+      ],
+      [
+        "3a8d1c6",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-b",
+        10
+      ],
+      ": ",
+      [
+        "n",
+        11
+      ],
+      [
+        "nyvmsow",
+        12
+      ],
+      " ",
+      [
+        "9",
+        13
+      ],
+      [
+        "3a8d1c6",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-c",
+        10
+      ],
+      ": ",
+      [
+        "n",
+        11
+      ],
+      [
+        "nyvmsow",
+        12
+      ],
+      " ",
+      [
+        "9",
+        13
+      ],
+      [
+        "3a8d1c6",
+        12
+      ],
+      " Prepare remote workflow"
+    ],
+    [],
+    [
+      [
+        "   ",
+        14
+      ],
+      [
+        "jj bookmark create",
+        15
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   ",
+        16
+      ],
+      [
+        "! Changes local repository metadata.",
+        17
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        16
+      ],
+      [
+        "Command",
+        18
+      ]
+    ],
+    [
+      [
+        "   jj --repository",
+        16
+      ]
+    ],
+    [
+      [
+        "   /home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.z8CSfK/client",
+        16
+      ]
+    ],
+    [
+      [
+        "   bookmark create --revision @- -- 'review-*'",
+        16
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        19
+      ],
+      [
+        " run  ",
+        1
+      ],
+      [
+        "y",
+        19
+      ],
+      [
+        " copy  ",
+        1
+      ],
+      [
+        "esc",
+        19
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

@@ -1,0 +1,10 @@
+{
+  "default": {
+    "description": "Workspace lifecycle demo",
+    "commit": "80f91f05b21aebc30763a6526b82bd5b596c64ec"
+  },
+  "scratch": {
+    "description": "",
+    "commit": "c740e08c133ea1945cef541c3275418322fbda7c"
+  }
+}

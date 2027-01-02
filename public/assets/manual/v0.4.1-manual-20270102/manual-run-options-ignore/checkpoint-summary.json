@@ -1,0 +1,374 @@
+[
+  {
+    "checkpoint": "manual-run-options-ignore-operation",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 5dd3a350\n\u258c  \u2502  Rebase source\n   \u2502 \u25cb  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   \u251c\u2500\u256f  Rebase destination\n   \u25cb  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n  Flags \u00b7 this command only\n\n  \u203a Working copy      ignore\n    Operation         latest\n    Immutable commits protected\n\n  Ignore skips both snapshotting and updating working-copy files.\n\n  Repository:\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9\n  Ho/rebase\n  Fixed to the repository that supplied these operands.\n  Options affect this command only. Normal operation integration stays enabled.\n\n  jj --no-pager --color always --repository\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9\n  Ho/rebase --ignore-working-copy rebase -r\n  5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o\n  fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n\n\n  j/k move  space change\n  enter apply to preview  esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#24395d"
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#172135"
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-ignore-preview",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 5dd3a350\n\u258c  \u2502  Rebase source\n   \u2502 \u25cb  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   \u251c\u2500\u256f  Rebase destination\n   \u25cb  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   Rebase revisions\n\n\n   Source: 5dd3a3509a18bf13a56965d4b2df73f1c1df1b50\n   Source role: revision only\n   Moves the selected revision (-r); reconnects descendants to its old parents.\n   Destination: fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n   Placement: onto\n   Makes this revision the new parent (-o).\n\n   ! Rewrites local history.\n   ! Ignores the current working-copy snapshot.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.\n   Ddz9Ho/rebase --ignore-working-copy rebase -r\n   5dd3a3509a18bf13a56965d4b2df73f1c1df1b50 -o\n   fbefcf71f35ff529dc9df12a9acdf3c994a11fab\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel  f flags\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#eab855",
+        "bg": "#172135"
+      },
+      {
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-ignore-completed",
+    "viewport_text": "   jk                                                                                                     rebase\n\u258c  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 790d09cd\n\u258c  \u2502  Rebase source\n   \u25cb  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   \u2502  Rebase destination\n   \u25cb  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   \u2502  Rebase base\n   \u25c6  zzzzzzzz root() 00000000\n\n   show xnpukwrn  Rebase source                                                               J/K scroll  p hide\n\n   Error: The working copy is stale (not updated since operation 739fcdd0a4c5).\n   Hint: Run `jj workspace update-stale` to update it.\n   See https://docs.jj-vcs.dev/latest/working-copy/#stale-working-copy for more information.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                                  \u2713 Completed without updating working-copy files \u00b7 g c history\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "fg": "#269d9a",
+        "bg": "#090c15",
+        "bold": true
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  },
+  {
+    "checkpoint": "manual-run-options-ignore-operation-result",
+    "viewport_text": "   jk  output                                                                                             rebase\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/run-options.zuKCOY/workflows.Ddz9Ho/rebase\n   Rebased 1 commits to destination.\n\n   success, 20 ms\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next row  / find  space page  g go  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      39
+    ]
+  }
+]

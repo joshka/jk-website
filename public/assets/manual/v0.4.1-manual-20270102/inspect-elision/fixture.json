@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.HGGrsQ/repo",
+  "kind": "inspection",
+  "initial_commit": "ed089cb65964140a592d04228cbcdd7f30254dcd",
+  "initial_operation": "036e440fda020fd25a5cc4848ae84389032685674c88cc36c8da05923875c086776100c96a3c4ef5d57d818229284c4a4829ddb2a8986130888e38b7faff2939",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

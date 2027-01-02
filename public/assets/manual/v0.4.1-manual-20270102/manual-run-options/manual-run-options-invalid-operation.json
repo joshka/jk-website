@@ -1,0 +1,505 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 82,
+    "y": 30,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#24395d"
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#ff8782",
+      "bg": "#172135"
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n * @  zqrtrqwx demo@example.invalid 2026-01-01 12:00:00 408ed386\n   │  Rebase source\n▌  │ ○  kkxzvyzo demo@example.invalid 2026-01-01 12:00:00 fdb04319\n▌  ├─╯  Rebase destination\n   ○  vulkzwwx demo@example.invalid 2026-01-01 12:00:00 4dfb73ba\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n  Flags · this command only\n\n    Working copy      ignored (history)\n  › Operation         specific ID below\n    Immutable commits protected\n\n  Enter an operation ID (12+ hex digits), or clear it for latest. Historical edits\n  create concurrent history and leave working-copy files unchanged.\n\n  Repository:\n  /home/runner/work/jk/jk/target/manual-fixtures/run-options.Ym9slO/workflows.dcjS\n  I1/rebase\n  Fixed to the repository that supplied these operands.\n  Options affect this command only. Normal operation integration stays enabled.\n  Operation: bad\n  Working-copy files are ignored. Refresh returns to latest history.\n  Use an operation ID with at least 12 hexadecimal digits.\n\n  Use an operation ID with at least 12 hexadecimal digits.\n\n  j/k move  space change\n  enter apply to preview  esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      " * ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "zq",
+        4
+      ],
+      [
+        "rtrqwx",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "40",
+        9
+      ],
+      [
+        "8ed386",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Rebase source",
+        6
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  │ ○  ",
+        11
+      ],
+      [
+        "k",
+        12
+      ],
+      [
+        "kxzvyzo",
+        13
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "demo@example.invalid",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "f",
+        16
+      ],
+      [
+        "db04319",
+        13
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  ├─╯  Rebase destination",
+        11
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "v",
+        17
+      ],
+      [
+        "ulkzwwx",
+        18
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        19
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        20
+      ],
+      " ",
+      [
+        "4d",
+        21
+      ],
+      [
+        "fb73ba",
+        18
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        8
+      ],
+      "  ",
+      [
+        "zz",
+        17
+      ],
+      [
+        "zzzzzz",
+        18
+      ],
+      " ",
+      [
+        "root()",
+        22
+      ],
+      " ",
+      [
+        "0",
+        21
+      ],
+      [
+        "0000000",
+        18
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        23
+      ],
+      [
+        "Flags",
+        24
+      ],
+      [
+        " · this command only",
+        25
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "  ",
+        27
+      ],
+      [
+        "Working copy      ignored (history)",
+        26
+      ]
+    ],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "› ",
+        28
+      ],
+      [
+        "Operation         specific ID below",
+        26
+      ]
+    ],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "  ",
+        27
+      ],
+      [
+        "Immutable commits protected",
+        26
+      ]
+    ],
+    [],
+    [
+      [
+        "  Enter an operation ID (12+ hex digits), or clear it for latest. Historical edits",
+        26
+      ]
+    ],
+    [
+      [
+        "  create concurrent history and leave working-copy files unchanged.",
+        26
+      ]
+    ],
+    [],
+    [
+      [
+        "  Repository:",
+        26
+      ]
+    ],
+    [
+      [
+        "  /home/runner/work/jk/jk/target/manual-fixtures/run-options.Ym9slO/workflows.dcjS",
+        26
+      ]
+    ],
+    [
+      [
+        "  I1/rebase",
+        26
+      ]
+    ],
+    [
+      [
+        "  Fixed to the repository that supplied these operands.",
+        26
+      ]
+    ],
+    [
+      [
+        "  Options affect this command only. Normal operation integration stays enabled.",
+        26
+      ]
+    ],
+    [
+      [
+        "  Operation: bad",
+        26
+      ]
+    ],
+    [
+      [
+        "  Working-copy files are ignored. Refresh returns to latest history.",
+        26
+      ]
+    ],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "Use an operation ID with at least 12 hexadecimal digits.",
+        29
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "Use an operation ID with at least 12 hexadecimal digits.",
+        29
+      ]
+    ],
+    [],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "j/k",
+        28
+      ],
+      [
+        " move  ",
+        27
+      ],
+      [
+        "space",
+        28
+      ],
+      [
+        " change",
+        27
+      ]
+    ],
+    [
+      [
+        "  ",
+        26
+      ],
+      [
+        "enter",
+        28
+      ],
+      [
+        " apply to preview  ",
+        27
+      ],
+      [
+        "esc",
+        28
+      ],
+      [
+        " cancel",
+        27
+      ]
+    ]
+  ],
+  "scrollback": []
+}

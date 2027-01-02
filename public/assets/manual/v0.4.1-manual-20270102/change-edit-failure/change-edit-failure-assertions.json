@@ -1,0 +1,20 @@
+{
+  "scenario": "change-edit-failure",
+  "stage": "change-edit-failure",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.VHfCRx",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "c38b3aeb0e2e05f2cac1d5747a1b1c163911b250",
+      "expected": "c38b3aeb0e2e05f2cac1d5747a1b1c163911b250"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n164d6296b5b7ad28466177fbe14d300bff50d90e\n1f4290e891cbe88d8e0733d3097dab63ce2524f1\n56b041f2eb4dba9311f45e75e60c5a8740f24149\nc38b3aeb0e2e05f2cac1d5747a1b1c163911b250",
+      "expected": "0000000000000000000000000000000000000000\n164d6296b5b7ad28466177fbe14d300bff50d90e\n1f4290e891cbe88d8e0733d3097dab63ce2524f1\n56b041f2eb4dba9311f45e75e60c5a8740f24149\nc38b3aeb0e2e05f2cac1d5747a1b1c163911b250"
+    }
+  ]
+}

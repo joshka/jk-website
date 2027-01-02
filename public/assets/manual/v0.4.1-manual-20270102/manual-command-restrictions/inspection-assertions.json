@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-command-restrictions",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.ANtn6i/client",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "d62bb1bb33238a45b545b0a29c96c59b8818341d",
+      "expected": "d62bb1bb33238a45b545b0a29c96c59b8818341d"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n20955df7919e4196c3f316c84940410bbf38e918\nd62bb1bb33238a45b545b0a29c96c59b8818341d",
+      "expected": "0000000000000000000000000000000000000000\n20955df7919e4196c3f316c84940410bbf38e918\nd62bb1bb33238a45b545b0a29c96c59b8818341d"
+    }
+  ]
+}

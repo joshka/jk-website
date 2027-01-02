@@ -13,7 +13,7 @@ jk log -r 'trunk()..@' -n 30
 jk -R /path/to/repository
 ```
 
-This manual describes jk 0.4.0 with jj 0.48.0. Check `jk --version` if a key does something else.
+This manual describes jk 0.4.1 with jj 0.48.0. Check `jk --version` if a key does something else.
 Many keys moved in 0.4: the
 [changelog lists the old and new ones](https://github.com/joshka/jk/blob/main/CHANGELOG.md#keys-that-moved).
 
@@ -80,12 +80,11 @@ dialog instead of drawing their result. You can adjust the look:
 
 ## If the wrong repository opens
 
-`jk -R PATH` picks a repository or workspace. You need it in a directory that holds several
-workspaces but has no working copy of its own, because jk
-[doesn't find the workspace by itself](../audit/#ux-18-container-workspace-resolution):
+`jk -R PATH` picks a repository or workspace. In a directory that only holds workspaces, jk opens the
+one named `default`, or the first by name. To open another:
 
 ```sh
-jk -R default
+jk -R my-workspace
 ```
 
 Press `r` after something else changes the repository. The log refreshes in the background, and if

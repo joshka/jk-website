@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-run-options-immutable",
+  "stage": "manual-run-options-immutable-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options-immutable.2jLp94/workflows.P7z4dJ/rebase",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "00748e0f2517d21834537b36f4b0629dcec0d195",
+      "expected": "00748e0f2517d21834537b36f4b0629dcec0d195"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n00748e0f2517d21834537b36f4b0629dcec0d195\n4b2c2976f581621a1aebc3ed050f4dce8df13046\n6860f538714a02439ce9fa73a2ff574a3ae31d09",
+      "expected": "0000000000000000000000000000000000000000\n00748e0f2517d21834537b36f4b0629dcec0d195\n4b2c2976f581621a1aebc3ed050f4dce8df13046\n6860f538714a02439ce9fa73a2ff574a3ae31d09"
+    }
+  ]
+}

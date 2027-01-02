@@ -1,0 +1,525 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 39,
+    "y": 17,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "faint": true,
+      "strikethrough": true
+    },
+    {
+      "fg": "#0f141f",
+      "bg": "#d58bf0"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n   @  wtxqookn demo@example.invalid 2026-01-01 12:00:00 110532a5\n   │  Rebase source\n   │ ◌  lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572   goes into it\n   │    Rebase destination\n▌  ○  rrsyvvtw demo@example.invalid 2026-01-01 12:00:00 e25a1dd8   into this\n▌  │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   Squash\n\n   Squash  lwklxqut  Rebase destination\n   into    rrsyvvtw  Rebase base\n\n   Message  u keep the destination's    b combine them\n\n   $       jj squash --from lwklxqut --into rrsyvvtw -u\n   Result  Rebased 1 descendant commits\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   / find   f flags   enter squash   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "w",
+        4
+      ],
+      [
+        "txqookn",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "1",
+        9
+      ],
+      [
+        "10532a5",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Rebase source",
+        6
+      ]
+    ],
+    [
+      "   │ ",
+      [
+        "◌",
+        10
+      ],
+      "  ",
+      [
+        "lwklxqut demo@example.invalid 2026-01-01 12:00:00 5ae77572",
+        11
+      ],
+      "  ",
+      [
+        " goes into it",
+        12
+      ]
+    ],
+    [
+      "   │ ",
+      [
+        " ",
+        10
+      ],
+      "  ",
+      [
+        "Rebase destination",
+        11
+      ]
+    ],
+    [
+      [
+        "▌",
+        13
+      ],
+      [
+        "  ○  ",
+        14
+      ],
+      [
+        "r",
+        15
+      ],
+      [
+        "rsyvvtw",
+        16
+      ],
+      [
+        " ",
+        14
+      ],
+      [
+        "demo@example.invalid",
+        17
+      ],
+      [
+        " ",
+        14
+      ],
+      [
+        "2026-01-01 12:00:00",
+        18
+      ],
+      [
+        " ",
+        14
+      ],
+      [
+        "e",
+        19
+      ],
+      [
+        "25a1dd8",
+        16
+      ],
+      [
+        "  ",
+        14
+      ],
+      [
+        " into this",
+        0
+      ]
+    ],
+    [
+      [
+        "▌",
+        13
+      ],
+      [
+        "  │  Rebase base",
+        14
+      ]
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        8
+      ],
+      "  ",
+      [
+        "z",
+        20
+      ],
+      [
+        "zzzzzzz",
+        21
+      ],
+      " ",
+      [
+        "root()",
+        22
+      ],
+      " ",
+      [
+        "0",
+        23
+      ],
+      [
+        "0000000",
+        21
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        24
+      ],
+      [
+        "Squash",
+        25
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Squash  ",
+        27
+      ],
+      [
+        "lwklxqut  ",
+        26
+      ],
+      [
+        "Rebase destination",
+        28
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "into    ",
+        27
+      ],
+      [
+        "rrsyvvtw  ",
+        26
+      ],
+      [
+        "Rebase base",
+        28
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Message ",
+        27
+      ],
+      [
+        " ",
+        29
+      ],
+      [
+        "u",
+        30
+      ],
+      [
+        " keep the destination's ",
+        29
+      ],
+      [
+        "  ",
+        26
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "b",
+        31
+      ],
+      [
+        " combine them",
+        27
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "$       ",
+        27
+      ],
+      [
+        "jj squash --from lwklxqut --into rrsyvvtw -u",
+        26
+      ]
+    ],
+    [
+      [
+        "   ",
+        26
+      ],
+      [
+        "Result  ",
+        27
+      ],
+      [
+        "Rebased 1 descendant commits",
+        26
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        32
+      ],
+      [
+        " destination   ",
+        1
+      ],
+      [
+        "/",
+        32
+      ],
+      [
+        " find   ",
+        1
+      ],
+      [
+        "f",
+        32
+      ],
+      [
+        " flags   ",
+        1
+      ],
+      [
+        "enter",
+        32
+      ],
+      [
+        " squash   ",
+        1
+      ],
+      [
+        "esc",
+        32
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

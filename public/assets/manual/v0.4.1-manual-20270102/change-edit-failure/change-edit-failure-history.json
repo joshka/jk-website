@@ -1,0 +1,229 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 78,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  output                                                                               forecast-demo.VHfCRx\n\n   $ jj --repository /home/runner/work/jk/jk/target/forecast-demo.VHfCRx edit zzzzzzzz\n   Error: The root commit 000000000000 is immutable\n\n   exit 1, 20 ms\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  J/K next row  / find  space page  g go  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "output",
+        2
+      ],
+      [
+        "                                                                               ",
+        1
+      ],
+      [
+        "forecast-demo.VHfCRx",
+        3
+      ]
+    ],
+    [],
+    [
+      [
+        "   $ jj --repository /home/runner/work/jk/jk/target/forecast-demo.VHfCRx edit zzzzzzzz",
+        4
+      ]
+    ],
+    [
+      [
+        "   ",
+        4
+      ],
+      [
+        "Error: ",
+        5
+      ],
+      [
+        "The root commit 000000000000 is immutable",
+        6
+      ]
+    ],
+    [],
+    [
+      [
+        "   exit 1, 20 ms",
+        4
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "j/k",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "J/K",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "next row  ",
+        3
+      ],
+      [
+        "/",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "Esc",
+        7
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

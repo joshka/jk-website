@@ -1,0 +1,778 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 22,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#959faf",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#e48383",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#090c15"
+    },
+    {
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#636a77",
+      "bg": "#131d31"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#131d31"
+    },
+    {
+      "bg": "#172926"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#172926"
+    },
+    {
+      "fg": "#253d66",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#132020"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#132020"
+    },
+    {
+      "bg": "#132020"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                       forecast-demo.4rwVdi\n * @  vnyyyqsm demo@example.invalid 2026-01-01 12:00:00 ef84dbfb\n   │  Experiment with forecast caching\n▌* │ ○  ssowqknu alex@example.invalid 2026-01-01 12:00:00 4a0164d2\n▌  ├─╯  Document cache policy\n   ○  rqouynsy demo@example.invalid 2026-01-01 12:00:00 714f4748\n   │  Configure request timeouts\n   ○  mwqyvyyp demo@example.invalid 2026-01-01 12:00:00 272d6ac0\n   │  Add the forecast endpoint\n   ○  kvwkposy alex@example.com 2026-01-01 12:00:00 9affffaf\n   │  Document the forecast service\n   ◆  zzzzzzzz root() 00000000\n\n   show ssowqknu  Document cache policy                                                       J/K scroll  p hide\n\n ▾ cache-policy.md                                                                                  +3 −0 ■■■■■\n        │ new file mode 100644\n    ⋯   │ # Cache policy\n ▌  1 + │ # Cache policy\n ▌  2 + │\n ▌  3 + │ Expire forecasts after two minutes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   mark 2/2  ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                      ",
+        1
+      ],
+      [
+        "forecast-demo.4rwVdi",
+        2
+      ]
+    ],
+    [
+      " * ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "v",
+        4
+      ],
+      [
+        "nyyyqsm",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "e",
+        9
+      ],
+      [
+        "f84dbfb",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Experiment with forecast caching",
+        6
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "* │ ○  ",
+        11
+      ],
+      [
+        "s",
+        12
+      ],
+      [
+        "sowqknu",
+        13
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "alex@example.invalid",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "4",
+        16
+      ],
+      [
+        "a0164d2",
+        13
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  ├─╯  Document cache policy",
+        11
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "r",
+        17
+      ],
+      [
+        "qouynsy",
+        18
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        19
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        20
+      ],
+      " ",
+      [
+        "7",
+        21
+      ],
+      [
+        "14f4748",
+        18
+      ]
+    ],
+    [
+      "   │  Configure request timeouts"
+    ],
+    [
+      "   ○  ",
+      [
+        "m",
+        17
+      ],
+      [
+        "wqyvyyp",
+        18
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        19
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        20
+      ],
+      " ",
+      [
+        "2",
+        21
+      ],
+      [
+        "72d6ac0",
+        18
+      ]
+    ],
+    [
+      "   │  Add the forecast endpoint"
+    ],
+    [
+      "   ○  ",
+      [
+        "k",
+        17
+      ],
+      [
+        "vwkposy",
+        18
+      ],
+      " ",
+      [
+        "alex@example.com",
+        19
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        20
+      ],
+      " ",
+      [
+        "9",
+        21
+      ],
+      [
+        "affffaf",
+        18
+      ]
+    ],
+    [
+      "   │  Document the forecast service"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        8
+      ],
+      "  ",
+      [
+        "z",
+        17
+      ],
+      [
+        "zzzzzzz",
+        18
+      ],
+      " ",
+      [
+        "root()",
+        22
+      ],
+      " ",
+      [
+        "0",
+        21
+      ],
+      [
+        "0000000",
+        18
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        23
+      ],
+      [
+        "show ",
+        24
+      ],
+      [
+        "s",
+        25
+      ],
+      [
+        "sowqknu",
+        26
+      ],
+      [
+        "  ",
+        23
+      ],
+      [
+        "Document cache policy",
+        27
+      ],
+      [
+        "                                                       ",
+        23
+      ],
+      [
+        "J/K",
+        28
+      ],
+      [
+        " scroll  ",
+        24
+      ],
+      [
+        "p",
+        28
+      ],
+      [
+        " hide",
+        24
+      ]
+    ],
+    [],
+    [
+      [
+        " ",
+        23
+      ],
+      [
+        "▾ ",
+        29
+      ],
+      [
+        "cache-policy.md                                                                                  ",
+        27
+      ],
+      [
+        "+3",
+        30
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "−0",
+        31
+      ],
+      [
+        " ",
+        27
+      ],
+      [
+        "■■■■■",
+        30
+      ]
+    ],
+    [
+      [
+        " ",
+        32
+      ],
+      [
+        "       ",
+        33
+      ],
+      [
+        "│",
+        34
+      ],
+      [
+        " new file mode 100644",
+        33
+      ]
+    ],
+    [
+      [
+        " ",
+        35
+      ],
+      [
+        "   ⋯   ",
+        36
+      ],
+      [
+        "│",
+        37
+      ],
+      [
+        " # Cache policy",
+        36
+      ]
+    ],
+    [
+      [
+        " ",
+        38
+      ],
+      [
+        "▌  1 + ",
+        39
+      ],
+      [
+        "│",
+        40
+      ],
+      [
+        " ",
+        41
+      ],
+      [
+        "#",
+        42
+      ],
+      [
+        " ",
+        43
+      ],
+      [
+        "Cache policy",
+        42
+      ]
+    ],
+    [
+      [
+        " ",
+        38
+      ],
+      [
+        "▌  2 + ",
+        39
+      ],
+      [
+        "│",
+        40
+      ]
+    ],
+    [
+      [
+        " ",
+        38
+      ],
+      [
+        "▌  3 + ",
+        39
+      ],
+      [
+        "│",
+        40
+      ],
+      [
+        " ",
+        41
+      ],
+      [
+        "Expire forecasts after two minutes.",
+        43
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   mark 2/2  ",
+        1
+      ],
+      [
+        "?",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        2
+      ],
+      [
+        "enter",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        2
+      ],
+      [
+        "d",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        2
+      ],
+      [
+        "space",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        2
+      ],
+      [
+        "a",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        2
+      ],
+      [
+        "g",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        2
+      ],
+      [
+        "v",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        2
+      ],
+      [
+        "/",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        2
+      ],
+      [
+        ":",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        2
+      ],
+      [
+        "q",
+        44
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

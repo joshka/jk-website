@@ -1,0 +1,557 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 105,
+    "y": 41,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#75cf84",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#6c99de",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#707582",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                repo\n▌  @  uznmovkk demo@example.invalid 2026-01-01 12:00:00 audit-context default@ 80f91f05\n▌  │  (empty) Workspace lifecycle demo\n   │ ○  tnlrqrtt demo@example.invalid 2026-01-01 12:00:00 scratch@ c740e08c\n   ├─╯  (no description set)\n   ◆  zmmpsltl demo@example.invalid 2026-01-01 12:00:00 7c5df3bf\n   │  Add workspace demo files\n   ◆  zzzzzzzz root() 00000000\n\n   show uznmovkk  Workspace lifecycle demo                                             J/K scroll  p hide\n\n   (empty)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                               ",
+        1
+      ],
+      [
+        "repo",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "u",
+        6
+      ],
+      [
+        "znmovkk",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "audit-context",
+        6
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "default@",
+        11
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "8",
+        3
+      ],
+      [
+        "0f91f05",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "(empty)",
+        11
+      ],
+      [
+        " Workspace lifecycle demo",
+        8
+      ]
+    ],
+    [
+      "   │ ○  ",
+      [
+        "t",
+        12
+      ],
+      [
+        "nlrqrtt",
+        13
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "scratch@",
+        16
+      ],
+      " ",
+      [
+        "c",
+        17
+      ],
+      [
+        "740e08c",
+        13
+      ]
+    ],
+    [
+      "   ├─╯  ",
+      [
+        "(no description set)",
+        14
+      ]
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        18
+      ],
+      "  ",
+      [
+        "zm",
+        12
+      ],
+      [
+        "mpsltl",
+        13
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        14
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      " ",
+      [
+        "7",
+        17
+      ],
+      [
+        "c5df3bf",
+        13
+      ]
+    ],
+    [
+      "   │  Add workspace demo files"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        18
+      ],
+      "  ",
+      [
+        "zz",
+        12
+      ],
+      [
+        "zzzzzz",
+        13
+      ],
+      " ",
+      [
+        "root()",
+        16
+      ],
+      " ",
+      [
+        "0",
+        17
+      ],
+      [
+        "0000000",
+        13
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        19
+      ],
+      [
+        "show ",
+        20
+      ],
+      [
+        "u",
+        21
+      ],
+      [
+        "znmovkk",
+        22
+      ],
+      [
+        "  ",
+        19
+      ],
+      [
+        "Workspace lifecycle demo",
+        23
+      ],
+      [
+        "                                             ",
+        19
+      ],
+      [
+        "J/K",
+        24
+      ],
+      [
+        " scroll  ",
+        20
+      ],
+      [
+        "p",
+        24
+      ],
+      [
+        " hide",
+        20
+      ]
+    ],
+    [],
+    [
+      [
+        "   (empty)",
+        25
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        2
+      ],
+      [
+        "enter",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        2
+      ],
+      [
+        "d",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        2
+      ],
+      [
+        "space",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        2
+      ],
+      [
+        "a",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        2
+      ],
+      [
+        "g",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        2
+      ],
+      [
+        "v",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        2
+      ],
+      [
+        "/",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        2
+      ],
+      [
+        ":",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        2
+      ],
+      [
+        "q",
+        26
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

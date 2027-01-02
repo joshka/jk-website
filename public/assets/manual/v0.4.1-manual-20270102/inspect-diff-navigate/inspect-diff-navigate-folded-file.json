@@ -1,0 +1,330 @@
+{
+  "size": [
+    113,
+    36
+  ],
+  "total_rows": 36,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 10,
+    "y": 31,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#c26265",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60",
+      "faint": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#52aa60",
+      "underline": "single"
+    },
+    {
+      "fg": "#c26265"
+    },
+    {
+      "fg": "#c26265",
+      "underline": "single"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#d89191",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  diff -r @ --color-words                                                                              repo\n   Modified regular file README.md:\n       ...    # Forecast service\n      3    3: Reliable forecasts for every city.\n      4    4:\n      5    5: Requests time out after three seconds.\n           6:\n           7: Cache forecasts for two minutes.\n   Modified regular file config.json:\n      1    1: {\n      2    2:   \"requestTimeoutMs\": 3000,\n      3    3:   \"cacheTtlSeconds\": 60120\n      4    4: }\n▌  Modified regular file src/cache.js: | 4 ++--  [file 3/3]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   /cache  1/19  n next  N previous\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "diff -r @ --color-words",
+        2
+      ],
+      [
+        "                                                                              ",
+        1
+      ],
+      [
+        "repo",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file README.md:",
+        4
+      ]
+    ],
+    [
+      "       ...    # Forecast service"
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        5
+      ],
+      " ",
+      [
+        "   3",
+        6
+      ],
+      ": Reliable forecasts for every city."
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        5
+      ],
+      " ",
+      [
+        "   4",
+        6
+      ],
+      ":"
+    ],
+    [
+      "   ",
+      [
+        "   5",
+        5
+      ],
+      " ",
+      [
+        "   5",
+        6
+      ],
+      ": Requests time out after three seconds."
+    ],
+    [
+      "        ",
+      [
+        "   6",
+        7
+      ],
+      ":"
+    ],
+    [
+      "        ",
+      [
+        "   7",
+        7
+      ],
+      ": ",
+      [
+        "Cache forecasts for two minutes.",
+        8
+      ]
+    ],
+    [
+      "   ",
+      [
+        "Modified regular file config.json:",
+        4
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   1",
+        5
+      ],
+      " ",
+      [
+        "   1",
+        6
+      ],
+      ": {"
+    ],
+    [
+      "   ",
+      [
+        "   2",
+        5
+      ],
+      " ",
+      [
+        "   2",
+        6
+      ],
+      ":   \"requestTimeoutMs\": 3000,"
+    ],
+    [
+      "   ",
+      [
+        "   3",
+        9
+      ],
+      " ",
+      [
+        "   3",
+        7
+      ],
+      ":   \"cacheTtlSeconds\": ",
+      [
+        "60",
+        10
+      ],
+      [
+        "120",
+        8
+      ]
+    ],
+    [
+      "   ",
+      [
+        "   4",
+        5
+      ],
+      " ",
+      [
+        "   4",
+        6
+      ],
+      ": }"
+    ],
+    [
+      [
+        "▌",
+        11
+      ],
+      [
+        "  ",
+        12
+      ],
+      [
+        "Modified regular file src/cache.js:",
+        13
+      ],
+      [
+        " | 4 ",
+        12
+      ],
+      [
+        "++",
+        14
+      ],
+      [
+        "--",
+        15
+      ],
+      [
+        "  [file 3/3]",
+        12
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   /cache  1/19  ",
+        1
+      ],
+      [
+        "n",
+        16
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "next  ",
+        3
+      ],
+      [
+        "N",
+        16
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "previous",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

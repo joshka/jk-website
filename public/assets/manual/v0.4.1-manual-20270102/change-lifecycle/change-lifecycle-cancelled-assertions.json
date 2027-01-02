@@ -1,0 +1,20 @@
+{
+  "scenario": "change-lifecycle",
+  "stage": "change-lifecycle-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.szpMJe",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "79380d2c6ee631346d8176c0ea1f01946df4c3c0",
+      "expected": "79380d2c6ee631346d8176c0ea1f01946df4c3c0"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n14d009482e5774937b82055c5bb1b3364670616f\n6b497f48d1be4e0c21104721ddbb87a589907ea5\n79380d2c6ee631346d8176c0ea1f01946df4c3c0\nafdd473ccc2e643c86662c64669b0477df8ded36",
+      "expected": "0000000000000000000000000000000000000000\n14d009482e5774937b82055c5bb1b3364670616f\n6b497f48d1be4e0c21104721ddbb87a589907ea5\n79380d2c6ee631346d8176c0ea1f01946df4c3c0\nafdd473ccc2e643c86662c64669b0477df8ded36"
+    }
+  ]
+}

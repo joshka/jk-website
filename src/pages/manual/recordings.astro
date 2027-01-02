@@ -1,16 +1,26 @@
 ---
 import ManualLayout from '../../layouts/ManualLayout.astro';
 import ManualRecording from '../../components/ManualRecording.astro';
-import { media, recordedVersion, recordingsAreCurrent } from '../../lib/manual-media';
+import { media, recordedVersion, recordingsAreCurrent, type Recording } from '../../lib/manual-media';
 import { commands } from '../../lib/manual-data';
-import { manualLink } from '../../lib/manual';
+import { chapterTitle, manualLink } from '../../lib/manual';
 import { jkVersion } from '../../lib/release';
-const groups = [...new Set(media.scenarios.map((scenario) => scenario.group))];
-const headings = groups.map((group) => ({ depth: 2, slug: group, text: group.replaceAll('-', ' ') }));
+const groupTitles: Record<string, string> = {
+  inspect: 'Read changes',
+  changes: 'Make and edit changes',
+  rewrite: 'Rebase, squash and restore',
+  refs: 'Bookmarks and remotes',
+  workspaces: 'Workspaces',
+  execution: 'Prompt, menus and colors',
+};
+const groupOf = (recording: Recording) => (recording.group === 'audit' ? 'workspaces' : recording.group);
+const groupTitle = (group: string) => groupTitles[group] ?? group.replaceAll('-', ' ');
+const groups = [...new Set([...Object.keys(groupTitles), ...media.scenarios.map(groupOf)])];
+const headings = groups.map((group) => ({ depth: 2, slug: group, text: groupTitle(group) }));
 ---
 
 <ManualLayout title="Recordings" slug="recordings" headings={headings}
-  description="Watch jk do each task in a real repository.">
+  description="Watch jk do each task.">
   {!recordingsAreCurrent && <div class="manual-callout">
     <strong>These show jk {recordedVersion}</strong>
     <p>jk {jkVersion} looks different, and many keys have moved. Use the keys in the <a href={manualLink()}>manual</a> instead.</p>
@@ -23,13 +33,13 @@ const headings = groups.map((group) => ({ depth: 2, slug: group, text: group.rep
   <p aria-live="polite" data-recording-count>{media.scenarios.length} recordings</p>
   {groups.map((group) => (
     <section data-recording-group>
-      <h2 id={group}>{group.replaceAll('-', ' ')}</h2>
-      {media.scenarios.filter((recording) => recording.group === group).map((recording) => (
+      <h2 id={group}>{groupTitle(group)}</h2>
+      {media.scenarios.filter((recording) => groupOf(recording) === group).map((recording) => (
         <section data-recording data-search={`${recording.title} ${recording.id} ${group}`.toLowerCase()}>
           <h3><a href={`#${recording.id}`}>{recording.title}</a></h3>
-          <p>{recording.manual_slugs.map((slug, index) => <>{index ? ' · ' : ''}<a href={manualLink(slug)}>Read {slug.replaceAll('-', ' ')}</a></>)}</p>
+          <p>{recording.manual_slugs.map((slug, index) => <>{index ? ' · ' : ''}<a href={manualLink(slug)}>{chapterTitle(slug)}</a></>)}</p>
           <ManualRecording recording={recording} />
-          <details class="manual-media-details"><summary>Command and form coverage</summary>
+          <details class="manual-media-details"><summary>Commands it shows</summary>
             <ul>{commands.filter((command) => command.scenario_ids.includes(recording.id)).map((command) => (
               <li><a href={`${manualLink('reference')}#${command.id}`}>{command.title}</a> · <code>{command.jj_form}</code></li>
             ))}</ul>

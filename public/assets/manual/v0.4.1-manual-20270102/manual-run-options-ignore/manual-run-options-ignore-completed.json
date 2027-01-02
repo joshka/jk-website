@@ -1,0 +1,549 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 112,
+    "y": 36,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#65b370",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#c26265",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n▌  @  xnpukwrn demo@example.invalid 2026-01-01 12:00:00 790d09cd\n▌  │  Rebase source\n   ○  ytllplov demo@example.invalid 2026-01-01 12:00:00 fbefcf71\n   │  Rebase destination\n   ○  lxqploux demo@example.invalid 2026-01-01 12:00:00 5745f48e\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   show xnpukwrn  Rebase source                                                               J/K scroll  p hide\n\n   Error: The working copy is stale (not updated since operation 739fcdd0a4c5).\n   Hint: Run `jj workspace update-stale` to update it.\n   See https://docs.jj-vcs.dev/latest/working-copy/#stale-working-copy for more information.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                                  ✓ Completed without updating working-copy files · g c history\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "@",
+        5
+      ],
+      [
+        "  ",
+        4
+      ],
+      [
+        "x",
+        6
+      ],
+      [
+        "npukwrn",
+        7
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "demo@example.invalid",
+        9
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "2026-01-01 12:00:00",
+        10
+      ],
+      [
+        " ",
+        8
+      ],
+      [
+        "7",
+        3
+      ],
+      [
+        "90d09cd",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        3
+      ],
+      [
+        "  │  ",
+        4
+      ],
+      [
+        "Rebase source",
+        8
+      ]
+    ],
+    [
+      "   ○  ",
+      [
+        "y",
+        11
+      ],
+      [
+        "tllplov",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "f",
+        15
+      ],
+      [
+        "befcf71",
+        12
+      ]
+    ],
+    [
+      "   │  Rebase destination"
+    ],
+    [
+      "   ○  ",
+      [
+        "l",
+        11
+      ],
+      [
+        "xqploux",
+        12
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        13
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        14
+      ],
+      " ",
+      [
+        "5",
+        15
+      ],
+      [
+        "745f48e",
+        12
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        16
+      ],
+      "  ",
+      [
+        "z",
+        11
+      ],
+      [
+        "zzzzzzz",
+        12
+      ],
+      " ",
+      [
+        "root()",
+        17
+      ],
+      " ",
+      [
+        "0",
+        15
+      ],
+      [
+        "0000000",
+        12
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "show xnpukwrn",
+        19
+      ],
+      [
+        "  ",
+        18
+      ],
+      [
+        "Rebase source",
+        20
+      ],
+      [
+        "                                                               ",
+        18
+      ],
+      [
+        "J/K",
+        21
+      ],
+      [
+        " scroll  ",
+        19
+      ],
+      [
+        "p",
+        21
+      ],
+      [
+        " hide",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "Error: ",
+        23
+      ],
+      [
+        "The working copy is stale (not updated since operation 739fcdd0a4c5).",
+        24
+      ]
+    ],
+    [
+      [
+        "   ",
+        22
+      ],
+      [
+        "Hint: ",
+        25
+      ],
+      [
+        "Run `jj workspace update-stale` to update it.",
+        22
+      ]
+    ],
+    [
+      [
+        "   See https://docs.jj-vcs.dev/latest/working-copy/#stale-working-copy for more information.",
+        22
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "                                                  ",
+        22
+      ],
+      [
+        "✓ Completed without updating working-copy files · g c history",
+        26
+      ]
+    ],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        2
+      ],
+      [
+        "enter",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        2
+      ],
+      [
+        "d",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "files  ",
+        2
+      ],
+      [
+        "space",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "mark  ",
+        2
+      ],
+      [
+        "a",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        2
+      ],
+      [
+        "g",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        2
+      ],
+      [
+        "v",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "view  ",
+        2
+      ],
+      [
+        "/",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        2
+      ],
+      [
+        ":",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        2
+      ],
+      [
+        "q",
+        27
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "quit",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

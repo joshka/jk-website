@@ -1,0 +1,332 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  split -m 'Separate cache policy' config.json                                         forecast-demo.55cnhG\n   $ jj split -m 'Separate cache policy' config.json\n\n   Selected changes : vwwusunz 15b9323b Separate cache policy\n   Remaining changes: spoqpkmw 69ec9b7c Experiment with forecast caching\n   Working copy  (@) now at: spoqpkmw 69ec9b7c Experiment with forecast caching\n   Parent commit (@-)      : vwwusunz 15b9323b Separate cache policy\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "split -m 'Separate cache policy' config.json",
+        2
+      ],
+      [
+        "                                         ",
+        1
+      ],
+      [
+        "forecast-demo.55cnhG",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj split -m 'Separate cache policy' config.json",
+        4
+      ]
+    ],
+    [],
+    [
+      "   Selected changes : ",
+      [
+        "v",
+        5
+      ],
+      [
+        "wwusunz",
+        6
+      ],
+      " ",
+      [
+        "1",
+        7
+      ],
+      [
+        "5b9323b",
+        6
+      ],
+      " Separate cache policy"
+    ],
+    [
+      "   Remaining changes: ",
+      [
+        "sp",
+        8
+      ],
+      [
+        "oqpkmw",
+        9
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "6",
+        11
+      ],
+      [
+        "9ec9b7c",
+        9
+      ],
+      [
+        " Experiment with forecast caching",
+        10
+      ]
+    ],
+    [
+      "   Working copy  (@) now at: ",
+      [
+        "sp",
+        8
+      ],
+      [
+        "oqpkmw",
+        9
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "6",
+        11
+      ],
+      [
+        "9ec9b7c",
+        9
+      ],
+      [
+        " Experiment with forecast caching",
+        10
+      ]
+    ],
+    [
+      "   Parent commit (@-)      : ",
+      [
+        "v",
+        5
+      ],
+      [
+        "wwusunz",
+        6
+      ],
+      " ",
+      [
+        "1",
+        7
+      ],
+      [
+        "5b9323b",
+        6
+      ],
+      " Separate cache policy"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

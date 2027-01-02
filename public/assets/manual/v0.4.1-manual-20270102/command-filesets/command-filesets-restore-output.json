@@ -1,0 +1,288 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 71,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  restore --from @- config.json                                                        forecast-demo.55cnhG\n   $ jj restore --from @- config.json\n\n   Working copy  (@) now at: vwwusunz 01056adf Experiment with forecast caching\n   Parent commit (@-)      : szxtqnoo a0dd439b Configure request timeouts\n   Added 0 files, modified 1 files, removed 0 files\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "restore --from @- config.json",
+        2
+      ],
+      [
+        "                                                        ",
+        1
+      ],
+      [
+        "forecast-demo.55cnhG",
+        3
+      ]
+    ],
+    [
+      [
+        "   $ jj restore --from @- config.json",
+        4
+      ]
+    ],
+    [],
+    [
+      "   Working copy  (@) now at: ",
+      [
+        "v",
+        5
+      ],
+      [
+        "wwusunz",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "01",
+        8
+      ],
+      [
+        "056adf",
+        6
+      ],
+      [
+        " Experiment with forecast caching",
+        7
+      ]
+    ],
+    [
+      "   Parent commit (@-)      : ",
+      [
+        "s",
+        9
+      ],
+      [
+        "zxtqnoo",
+        10
+      ],
+      " ",
+      [
+        "a",
+        11
+      ],
+      [
+        "0dd439b",
+        10
+      ],
+      " Configure request timeouts"
+    ],
+    [
+      "   Added 0 files, modified 1 files, removed 0 files"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "e",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "edit  ",
+        3
+      ],
+      [
+        "j/k",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll  ",
+        3
+      ],
+      [
+        "/",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "find  ",
+        3
+      ],
+      [
+        "space",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "page  ",
+        3
+      ],
+      [
+        "g",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        ":",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "jj  ",
+        3
+      ],
+      [
+        "Esc",
+        12
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

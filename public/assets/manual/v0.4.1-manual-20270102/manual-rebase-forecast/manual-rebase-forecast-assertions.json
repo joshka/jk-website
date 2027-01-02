@@ -1,0 +1,26 @@
+{
+  "scenario": "manual-rebase-forecast",
+  "stage": "manual-rebase-forecast",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase-conflict.7E7o0E/workflows.JOoy2R/rebase",
+  "assertions": [
+    {
+      "name": "source has both chosen parents",
+      "passed": true,
+      "actual": "Rebase destination,Rebase sibling",
+      "expected": "Rebase destination,Rebase sibling"
+    },
+    {
+      "name": "merge has no conflict",
+      "passed": true,
+      "actual": "false",
+      "expected": "false"
+    },
+    {
+      "name": "merge keeps every file",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ]
+}

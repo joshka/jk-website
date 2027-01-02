@@ -1,0 +1,71 @@
+Env JK_SOURCE_REPO "/home/runner/work/jk/jk"
+Env JK_BIN "/home/runner/work/jk/jk/target/manual-build/jk"
+Env JK_MANUAL_ARTIFACT_DIR "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change"
+Env JK_MANUAL_SCENARIO "inspect-read-change"
+Require jj
+Set Shell "bash"
+Set Theme "Aardvark Ink"
+Set FontSize 20
+Set Width 1400
+Set Height 900
+Set Padding 0
+Set Margin 20
+Set WindowBar Colorful
+Set CursorBlink false
+Set Framerate 15
+Set KeyboardOverlay Input
+Set TypingSpeed 80ms
+Set WaitTimeout 45s
+
+Hide
+Type@0ms "source \"${JK_SOURCE_REPO:-$PWD}/scripts/manual-fixture.sh\" changes"
+Enter
+Wait+Screen "JK_MANUAL_FIXTURE_READY"
+Type@0ms "clear; \"$bin\" -R \"$repo\" -n 8"
+Enter
+Wait+Screen "Experiment with forecast caching"
+Show
+Sleep 2s
+Caption "Enter reads the selected change on the whole screen, from its description down."
+Enter
+Wait+Screen "Esc back"
+Sleep 1s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-description.png"
+State "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-description.json"
+Sleep 2s
+Caption "d goes to the first file. Added and removed lines keep the colors of their code."
+Type "d"
+Wait+Screen "src/cache.js"
+Sleep 1s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-files.png"
+State "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-files.json"
+Sleep 2s
+Caption "s puts the old and new text side by side."
+Type "s"
+Sleep 1s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-side-by-side.png"
+State "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-side-by-side.json"
+Sleep 2s
+Type "s"
+Caption "J and K go to the next and previous change without returning to the log."
+Type "J"
+Wait+Screen "Configure request timeouts"
+Sleep 1s
+Screenshot "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-next.png"
+State "/home/runner/work/jk/jk/target/manual-ci/inspect-read-change/inspect-read-change-next.json"
+Sleep 2s
+Type "K"
+Wait+Screen "Experiment with forecast caching"
+Caption "Escape returns to the log. Reading changes nothing."
+Escape
+Wait+Screen "enter read"
+Sleep 2s
+Hide
+Caption ""
+Type "q"
+Wait+Line
+Type@0ms "source \"$source_repo/scripts/manual-assert.sh\" inspect-read-change"
+Enter
+Wait+Screen "MANUAL_ASSERT_OK inspect-read-change"
+Type "exit"
+Enter

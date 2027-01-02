@@ -1,0 +1,685 @@
+{
+  "size": [
+    73,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 68,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#4a515d",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                               forecast-demo.OaMQYp\n   Help\n\n   This screen:                                                         █\n   Enter          read the change                                       █\n   d              read its files                                        █\n   Space          mark                                                  █\n   l/h →/←        unfold, fold                                          █\n   /              find                                                  █\n   n/N            next, prior match                                     █\n   J/K            scroll the pane                                       █\n   p              hide the pane                                         █\n   Move:                                                                █\n   j/k ↓/↑        move                                                  █\n   Ctrl-d/u       half a page                                           █\n   Ctrl-f/b       page                                                  █\n   PgDn/PgUp      page                                                  █\n   g g Home       first row                                             █\n   G End          last row                                              █\n   Ctrl-j/k       scroll a line                                         █\n   Act:                                                                 █\n   a d            describe                                              █\n   a n            new                                                   █\n   a e            edit                                                  █\n   a s            squash                                                █\n   a r            rebase                                                █\n   a a            abandon                                               ▔\n   a t            restore\n   a u            undo\n   a o            redo\n   Go to:\n   g l            log\n   g h            home\n   g s            status\n   g b            bookmarks\n   g w            workspaces\n   1-33 of 47, more below\n\n   j/k scroll   esc close\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                              ",
+        1
+      ],
+      [
+        "forecast-demo.OaMQYp",
+        2
+      ]
+    ],
+    [
+      [
+        "   ",
+        3
+      ],
+      [
+        "Help",
+        4
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "This screen:",
+        6
+      ],
+      [
+        "                                                         ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Enter",
+        8
+      ],
+      [
+        "          read the change                                       ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "d",
+        8
+      ],
+      [
+        "              read its files                                        ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Space",
+        8
+      ],
+      [
+        "          mark                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "l/h →/←",
+        8
+      ],
+      [
+        "        unfold, fold                                          ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "/",
+        8
+      ],
+      [
+        "              find                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "n/N",
+        8
+      ],
+      [
+        "            next, prior match                                     ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "J/K",
+        8
+      ],
+      [
+        "            scroll the pane                                       ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "p",
+        8
+      ],
+      [
+        "              hide the pane                                         ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Move:",
+        6
+      ],
+      [
+        "                                                                ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "j/k ↓/↑",
+        8
+      ],
+      [
+        "        move                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-d/u",
+        8
+      ],
+      [
+        "       half a page                                           ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-f/b",
+        8
+      ],
+      [
+        "       page                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "PgDn/PgUp",
+        8
+      ],
+      [
+        "      page                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g g Home",
+        8
+      ],
+      [
+        "       first row                                             ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "G End",
+        8
+      ],
+      [
+        "          last row                                              ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Ctrl-j/k",
+        8
+      ],
+      [
+        "       scroll a line                                         ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Act:",
+        6
+      ],
+      [
+        "                                                                 ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a d",
+        8
+      ],
+      [
+        "            describe                                              ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a n",
+        8
+      ],
+      [
+        "            new                                                   ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a e",
+        8
+      ],
+      [
+        "            edit                                                  ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a s",
+        8
+      ],
+      [
+        "            squash                                                ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a r",
+        8
+      ],
+      [
+        "            rebase                                                ",
+        5
+      ],
+      [
+        "█",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a a",
+        8
+      ],
+      [
+        "            abandon                                               ",
+        5
+      ],
+      [
+        "▔",
+        7
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a t",
+        8
+      ],
+      [
+        "            restore",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a u",
+        8
+      ],
+      [
+        "            undo",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "a o",
+        8
+      ],
+      [
+        "            redo",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "Go to:",
+        6
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g l",
+        8
+      ],
+      [
+        "            log",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g h",
+        8
+      ],
+      [
+        "            home",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g s",
+        8
+      ],
+      [
+        "            status",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g b",
+        8
+      ],
+      [
+        "            bookmarks",
+        5
+      ]
+    ],
+    [
+      [
+        "   ",
+        5
+      ],
+      [
+        "g w",
+        8
+      ],
+      [
+        "            workspaces",
+        5
+      ]
+    ],
+    [
+      [
+        "   1-33 of 47, more below",
+        5
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        9
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "scroll",
+        2
+      ],
+      [
+        "   ",
+        1
+      ],
+      [
+        "esc",
+        9
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "close",
+        2
+      ]
+    ]
+  ],
+  "scrollback": []
+}

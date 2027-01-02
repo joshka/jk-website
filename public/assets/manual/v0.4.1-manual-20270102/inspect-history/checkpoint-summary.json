@@ -1,0 +1,295 @@
+[
+  {
+    "checkpoint": "inspect-history-evolog",
+    "viewport_text": "   jk  evolog -r mpvpmwkr                                                                                   repo\n   @  mpvpmwkr alex@example.invalid 2026-01-01 12:00:00 candidate 7e2a098a\n   \u2502  Experiment with forecast caching\n   \u2502  -- operation ce2ffd75397e describe commit 598173affa9013e55d3520f8e40352f29dc086e0\n   \u25cb  mpvpmwkr/1 alex@example.invalid 2026-01-01 12:00:00 598173af (hidden)\n   \u2502  Try a longer cache window\n   \u2502  -- operation 6f0f50042979 snapshot working copy\n   \u25cb  mpvpmwkr/2 alex@example.invalid 2026-01-01 12:00:00 10c3d0ce (hidden)\n      (empty) Try a longer cache window\n      -- operation b63ca710a2bc new empty commit\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  j/k scroll  / find  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#52aa60",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#ad9b49",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#487fd4"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-history-failure",
+    "viewport_text": "   jk  interdiff --from missing-review --to @                                                               repo\n   $ jj interdiff --from missing-review --to @\n   exit 1\n\n   Error: Revision `missing-review` doesn't exist\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#dfe5ee",
+        "bg": "#782d32"
+      },
+      {
+        "fg": "#c26265",
+        "bold": true
+      },
+      {
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-history-interdiff",
+    "viewport_text": "   jk  interdiff --from @- --to @                                                                           repo\n   $ jj interdiff --from @- --to @                                                                              \u2588\n                                                                                                                \u2588\n   Modified JJ-COMMIT-DESCRIPTION:                                                                              \u2588\n      1     : Configure request timeouts                                                                        \u2588\n           1: Experiment with forecast caching                                                                  \u2588\n   Modified regular file README.md:                                                                             \u2588\n       ...    # Forecast service                                                                                \u2588\n      3    3: Reliable forecasts for every city.                                                                \u2588\n      4    4:                                                                                                   \u2588\n      5    5: Requests time out after three seconds.                                                            \u2588\n           6:                                                                                                   \u2588\n           7: Cache forecasts for two minutes.                                                                  \u2588\n   Modified regular file config.json:                                                                           \u2588\n      1    1: {                                                                                                 \u2588\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       \u2588\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        \u2588\n      4    4: }                                                                                                 \u2588\n   Modified regular file src/cache.js:                                                                          \u2588\n      1    1: export const cacheWindow1 = 1;                                                                    \u2588\n      2    2: export const cacheWindow2 = 2;                                                                    \u2588\n      3    3: export const cacheWindow3 = 3;                                                                    \u2588\n      4     : export const cacheWindow4 = 4;                                                                    \u2588\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.                                      \u2588\n      5    5: export const cacheWindow5 = 5;                                                                    \u2588\n      6    6: export const cacheWindow6 = 6;                                                                    \u2588\n      7    7: export const cacheWindow7 = 7;                                                                    \u2588\n       ...                                                                                                      \u2588\n     27   27: export const cacheWindow27 = 27;                                                                  \u2588\n     28   28: export const cacheWindow28 = 28;                                                                  \u2588\n     29   29: export const cacheWindow29 = 29;                                                                  \u2588\n     30     : export const cacheWindow30 = 30;                                                                  \u2588\n          30: export const cacheLimit = 256; // Bound memory usage.                                             \u2588\n     31   31: export const cacheWindow31 = 31;\n     32   32: export const cacheWindow32 = 32;\n   ? help  e edit  j/k scroll  / find  space page  g go  : jj  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#4a515d"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#c26265"
+      },
+      {
+        "fg": "#c26265",
+        "underline": "single"
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "fg": "#52aa60",
+        "underline": "single"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#c26265",
+        "faint": true
+      },
+      {
+        "fg": "#52aa60",
+        "faint": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-history-history",
+    "viewport_text": "   jk  command history                                                                                      repo\n\u258c  $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @- -\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from miss\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo evolog -r @ --no-grap\n\n   output                                                                                     J/K scroll  p hide\n\n   $ jj --repository /home/runner/work/jk/jk/target/manual-fixtures/inspection.p92zXb/repo interdiff --from @-  \u2588\n   Modified JJ-COMMIT-DESCRIPTION:                                                                              \u2588\n      1     : Configure request timeouts                                                                        \u2588\n           1: Experiment with forecast caching                                                                  \u2588\n   Modified regular file README.md:                                                                             \u2588\n       ...    # Forecast service                                                                                \u2588\n      3    3: Reliable forecasts for every city.                                                                \u2588\n      4    4:                                                                                                   \u2588\n      5    5: Requests time out after three seconds.                                                            \u2588\n           6:                                                                                                   \u2588\n           7: Cache forecasts for two minutes.                                                                  \u2588\n   Modified regular file config.json:                                                                           \u2588\n      1    1: {                                                                                                 \u2588\n      2    2:   \"requestTimeoutMs\": 3000,                                                                       \u2588\n      3    3:   \"cacheTtlSeconds\": 60120                                                                        \u2588\n      4    4: }                                                                                                 \u2588\n   Modified regular file src/cache.js:                                                                          \u2588\n      1    1: export const cacheWindow1 = 1;                                                                    \u2588\n      2    2: export const cacheWindow2 = 2;                                                                    \u2588\n      3    3: export const cacheWindow3 = 3;                                                                    \ud83e\udf84\n      4     : export const cacheWindow4 = 4;\n           4: export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n      5    5: export const cacheWindow5 = 5;\n      6    6: export const cacheWindow6 = 6;\n      7    7: export const cacheWindow7 = 7;\n       ...\n     27   27: export const cacheWindow27 = 27;\n\n   ? help  enter output  y copy  v view  space page  g go  r refresh  Esc back\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#223556"
+      },
+      {
+        "fg": "#8f96a4"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15",
+        "underline": "single"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "underline": "single"
+      },
+      {
+        "fg": "#ad9b49",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#c26265",
+        "bg": "#090c15",
+        "faint": true
+      },
+      {
+        "fg": "#52aa60",
+        "bg": "#090c15",
+        "faint": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  }
+]

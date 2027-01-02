@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/run-options-immutable.2jLp94/workflows.P7z4dJ/rebase",
+  "kind": "run-options-immutable",
+  "initial_commit": "00748e0f2517d21834537b36f4b0629dcec0d195",
+  "initial_operation": "cc2d1e30fdad3353b722cbb47eb92caea9296038ea0ce19e7100e0278bf0ce168b61cd99978328755223e4123b576b4e7a64dacee5dbfd630356cb376efb6b98",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

@@ -1,0 +1,20 @@
+{
+  "scenario": "abandon-review",
+  "stage": "abandon-review-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.1EmPyW",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "e3f4b1ebd779580c1acaa67354c96f57ac13922a",
+      "expected": "e3f4b1ebd779580c1acaa67354c96f57ac13922a"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n208b53b61e5e69be444cd080e6057c013a32e347\n38e20e713658f955baa6bff619a54a62896ad18e\n4467704c1c076042e3fe0711ada6f74fa9ef6a7a\ne3f4b1ebd779580c1acaa67354c96f57ac13922a\ne83a26f349f3207fcd4642305e37c9a9d3dec0bb\nef93a506368e422cc845277ed98f59562555d007",
+      "expected": "0000000000000000000000000000000000000000\n208b53b61e5e69be444cd080e6057c013a32e347\n38e20e713658f955baa6bff619a54a62896ad18e\n4467704c1c076042e3fe0711ada6f74fa9ef6a7a\ne3f4b1ebd779580c1acaa67354c96f57ac13922a\ne83a26f349f3207fcd4642305e37c9a9d3dec0bb\nef93a506368e422cc845277ed98f59562555d007"
+    }
+  ]
+}

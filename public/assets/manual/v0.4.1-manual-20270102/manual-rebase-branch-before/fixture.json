@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.ExcPkS/workflows.4k7FOc/rebase",
+  "kind": "rebase",
+  "initial_commit": "52843ab9583f6023a6ac75a2e43a04e6898f3681",
+  "initial_operation": "364102309c24e95569180a2de40d139fb5bb4c7cd1b76ca35b88c1cb6785707cc2cce4d2e2ac62e4bbbe88ec2a346a5e4a518b464c49bfd7da39b7e3488a2ce4",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

@@ -1,0 +1,409 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 41,
+    "y": 38,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52aa60",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#eab855",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                    restore\n   @  oomnwrsv demo@example.invalid 2026-01-01 12:00:00 1f932e87\n   │  Restore working content\n▌  ○  rzlownyn demo@example.invalid 2026-01-01 12:00:00 3f0f8654\n▌  │  Restore base\n   ◆  zzzzzzzz root() 00000000\n\n   Restore all paths\n\n\n   Source: 3f0f86540fb6ee543d07eba93043d9e6dba41281\n   Destination: @ (working copy)\n   Affected content: all paths\n\n   ! Changes local files or history.\n\n   Command\n   jj --repository\n   /home/runner/work/jk/jk/target/manual-fixtures/restore.VpNBda/workflows.rWwY\n   FC/restore restore --from 3f0f86540fb6ee543d07eba93043d9e6dba41281 --into @\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   enter run  y copy  esc cancel  f flags\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                   ",
+        1
+      ],
+      [
+        "restore",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "o",
+        4
+      ],
+      [
+        "omnwrsv",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        8
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "1",
+        9
+      ],
+      [
+        "f932e87",
+        5
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Restore working content",
+        6
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  ○  ",
+        11
+      ],
+      [
+        "r",
+        12
+      ],
+      [
+        "zlownyn",
+        13
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "demo@example.invalid",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "3",
+        16
+      ],
+      [
+        "f0f8654",
+        13
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  │  Restore base",
+        11
+      ]
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        8
+      ],
+      "  ",
+      [
+        "z",
+        17
+      ],
+      [
+        "zzzzzzz",
+        18
+      ],
+      " ",
+      [
+        "root()",
+        19
+      ],
+      " ",
+      [
+        "0",
+        20
+      ],
+      [
+        "0000000",
+        18
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        21
+      ],
+      [
+        "Restore all paths",
+        22
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "   Source: 3f0f86540fb6ee543d07eba93043d9e6dba41281",
+        23
+      ]
+    ],
+    [
+      [
+        "   Destination: @ (working copy)",
+        23
+      ]
+    ],
+    [
+      [
+        "   Affected content: all paths",
+        23
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        23
+      ],
+      [
+        "! Changes local files or history.",
+        24
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        23
+      ],
+      [
+        "Command",
+        25
+      ]
+    ],
+    [
+      [
+        "   jj --repository",
+        23
+      ]
+    ],
+    [
+      [
+        "   /home/runner/work/jk/jk/target/manual-fixtures/restore.VpNBda/workflows.rWwY",
+        23
+      ]
+    ],
+    [
+      [
+        "   FC/restore restore --from 3f0f86540fb6ee543d07eba93043d9e6dba41281 --into @",
+        23
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "enter",
+        26
+      ],
+      [
+        " run  ",
+        1
+      ],
+      [
+        "y",
+        26
+      ],
+      [
+        " copy  ",
+        1
+      ],
+      [
+        "esc",
+        26
+      ],
+      [
+        " cancel  ",
+        1
+      ],
+      [
+        "f",
+        26
+      ],
+      [
+        " flags",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

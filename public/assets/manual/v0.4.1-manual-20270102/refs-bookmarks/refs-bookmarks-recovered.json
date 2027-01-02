@@ -1,0 +1,548 @@
+{
+  "size": [
+    106,
+    43
+  ],
+  "total_rows": 43,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 105,
+    "y": 41,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "bg": "#162033",
+      "bold": true
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#af5bd1"
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#1c2b44"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#1c2b44",
+      "bold": true
+    },
+    {
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#487fd4",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#ad9b49",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#269d9a",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15"
+    },
+    {
+      "fg": "#af5bd1",
+      "bg": "#090c15",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk  bookmark list                                                                               client\n   demo: pomxmmly c6e7ca88 Review cache publication\n   review-*: pomxmmly c6e7ca88 Review cache publication\n▌  review-keep: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-a: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-b: nnyvmsow 93a8d1c6 Prepare remote workflow\n   stable-c: nnyvmsow 93a8d1c6 Prepare remote workflow\n\n   log -r trunk()..review-keep                                                         J/K scroll  p hide\n\n   ○  nnyvmsow demo@example.invalid 2026-01-01 12:00:00 review-keep stable-a stable-b stable-c 93a8d1c6\n   │  Prepare remote workflow\n   ~\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   ? help  enter read  a act  g go  r refresh  Esc back\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "bookmark list",
+        2
+      ],
+      [
+        "                                                                               ",
+        1
+      ],
+      [
+        "client",
+        3
+      ]
+    ],
+    [
+      "   ",
+      [
+        "demo",
+        4
+      ],
+      ": ",
+      [
+        "p",
+        5
+      ],
+      [
+        "omxmmly",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "c",
+        8
+      ],
+      [
+        "6e7ca88",
+        6
+      ],
+      [
+        " Review cache publication",
+        7
+      ]
+    ],
+    [
+      "   ",
+      [
+        "review-*",
+        4
+      ],
+      ": ",
+      [
+        "p",
+        5
+      ],
+      [
+        "omxmmly",
+        6
+      ],
+      [
+        " ",
+        7
+      ],
+      [
+        "c",
+        8
+      ],
+      [
+        "6e7ca88",
+        6
+      ],
+      [
+        " Review cache publication",
+        7
+      ]
+    ],
+    [
+      [
+        "▌",
+        9
+      ],
+      [
+        "  ",
+        10
+      ],
+      [
+        "review-keep",
+        11
+      ],
+      [
+        ": ",
+        10
+      ],
+      [
+        "n",
+        12
+      ],
+      [
+        "nyvmsow",
+        13
+      ],
+      [
+        " ",
+        10
+      ],
+      [
+        "9",
+        14
+      ],
+      [
+        "3a8d1c6",
+        13
+      ],
+      [
+        " Prepare remote workflow",
+        10
+      ]
+    ],
+    [
+      "   ",
+      [
+        "stable-a",
+        4
+      ],
+      ": ",
+      [
+        "n",
+        15
+      ],
+      [
+        "nyvmsow",
+        16
+      ],
+      " ",
+      [
+        "9",
+        17
+      ],
+      [
+        "3a8d1c6",
+        16
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-b",
+        4
+      ],
+      ": ",
+      [
+        "n",
+        15
+      ],
+      [
+        "nyvmsow",
+        16
+      ],
+      " ",
+      [
+        "9",
+        17
+      ],
+      [
+        "3a8d1c6",
+        16
+      ],
+      " Prepare remote workflow"
+    ],
+    [
+      "   ",
+      [
+        "stable-c",
+        4
+      ],
+      ": ",
+      [
+        "n",
+        15
+      ],
+      [
+        "nyvmsow",
+        16
+      ],
+      " ",
+      [
+        "9",
+        17
+      ],
+      [
+        "3a8d1c6",
+        16
+      ],
+      " Prepare remote workflow"
+    ],
+    [],
+    [
+      [
+        "   ",
+        18
+      ],
+      [
+        "log -r trunk()..review-keep",
+        19
+      ],
+      [
+        "                                                         ",
+        18
+      ],
+      [
+        "J/K",
+        20
+      ],
+      [
+        " scroll  ",
+        19
+      ],
+      [
+        "p",
+        20
+      ],
+      [
+        " hide",
+        19
+      ]
+    ],
+    [],
+    [
+      [
+        "   ○  ",
+        21
+      ],
+      [
+        "n",
+        22
+      ],
+      [
+        "nyvmsow",
+        23
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "demo@example.invalid",
+        24
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "2026-01-01 12:00:00",
+        25
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "review-keep stable-a stable-b stable-c",
+        26
+      ],
+      [
+        " ",
+        21
+      ],
+      [
+        "9",
+        27
+      ],
+      [
+        "3a8d1c6",
+        23
+      ]
+    ],
+    [
+      [
+        "   │  Prepare remote workflow",
+        21
+      ]
+    ],
+    [
+      [
+        "   ~",
+        21
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "?",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "help  ",
+        3
+      ],
+      [
+        "enter",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "read  ",
+        3
+      ],
+      [
+        "a",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "act  ",
+        3
+      ],
+      [
+        "g",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "go  ",
+        3
+      ],
+      [
+        "r",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "refresh  ",
+        3
+      ],
+      [
+        "Esc",
+        28
+      ],
+      [
+        " ",
+        1
+      ],
+      [
+        "back",
+        3
+      ]
+    ]
+  ],
+  "scrollback": []
+}

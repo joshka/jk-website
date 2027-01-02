@@ -1,0 +1,841 @@
+[
+  {
+    "checkpoint": "inspect-log-options-selector",
+    "viewport_text": "   jk  log                                                                                                  repo\n\u258c  @  kyttwwns alex@example.invalid 2026-01-01 12:00:00 candidate 3cf403fd\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  qwlmrwol alex@example.invalid 2026-01-01 12:00:00 f7de31ef\n   \u2502  Configure request timeouts\n   \u25cb  wuromlvw alex@example.invalid 2026-01-01 12:00:00 3fd60bbe\n   \u2502  Add the forecast endpoint\n   \u25cb  oqzxqqqt alex@example.invalid 2026-01-01 12:00:00 main 2ef060b8\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   Log template\n\n\u258c  configured         jj configured template\n   comfortable        builtin_log_comfortable\n   compact            builtin_log_compact\n   full description   builtin_log_compact_full_description\n   detailed           builtin_log_detailed\n   oneline            builtin_log_oneline\n   redacted           builtin_log_redacted\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k move   enter apply   esc cancel\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#24395d"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#24395d",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#284069",
+        "bold": true
+      },
+      {
+        "bg": "#284069"
+      },
+      {
+        "bg": "#172135"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#172135",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-log-options-full-description",
+    "viewport_text": "   jk  log -T builtin_log_compact_full_description                                                          repo\n\u258c  @  kyttwwns alex@example.invalid 2026-01-01 12:00:00 candidate 3cf403fd\n\u258c  \u2502  Experiment with forecast caching\n\u258c  \u2502\n   \u25cb  qwlmrwol alex@example.invalid 2026-01-01 12:00:00 f7de31ef\n   \u2502  Configure request timeouts\n   \u2502\n   \u25cb  wuromlvw alex@example.invalid 2026-01-01 12:00:00 3fd60bbe\n   \u2502  Add the forecast endpoint\n   \u2502\n   \u25cb  oqzxqqqt alex@example.invalid 2026-01-01 12:00:00 main 2ef060b8\n   \u2502  Document the forecast service\n   \u2502\n   \u25c6  zzzzzzzz root() 00000000\n\n\n   show kyttwwns  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be README.md                                                                                        +2 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n      \u22ef   \u2502 2 unchanged lines \u00b7 # Forecast service                                                              \u2588\n   3  3   \u2502 Reliable forecasts for every city.                                                                  \u2588\n   4  4   \u2502                                                                                                     \u2588\n   5  5   \u2502 Requests time out after three seconds.                                                              \u2588\n \u258c    6 + \u2502                                                                                                     \u2588\n \u258c    7 + \u2502 Cache forecasts for two minutes.                                                                    \u2588\n \u25be config.json                                                                                      +1 \u22121 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 {                                                                                                   \ud83e\udf82\n   2  2   \u2502   \"requestTimeoutMs\": 3000,\n \u258c 3    - \u2502   \"cacheTtlSeconds\": 60\n \u258c    3 + \u2502   \"cacheTtlSeconds\": 120\n   4  4   \u2502 }\n \u25be src/cache.js                                                                                     +2 \u22122 \u25a0\u25a0\u25a0\u25a0\u25a0\n   1  1   \u2502 export const cacheWindow1 = 1;\n   2  2   \u2502 export const cacheWindow2 = 2;\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#302027"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#302027"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#241a22"
+      },
+      {
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4e2e35"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#224031"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-log-options-oneline",
+    "viewport_text": "   jk  log -T builtin_log_oneline                                                                           repo\n\u258c  @  kyttwwns alex 2026-01-01 12:00:00 candidate 3cf403fd Experiment with forecast caching\n   \u25cb  qwlmrwol alex 2026-01-01 12:00:00 f7de31ef Configure request timeouts\n   \u25cb  wuromlvw alex 2026-01-01 12:00:00 3fd60bbe Add the forecast endpoint\n   \u25cb  oqzxqqqt alex 2026-01-01 12:00:00 main 2ef060b8 Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show kyttwwns  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be README.md                                                                                        +2 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n      \u22ef   \u2502 2 unchanged lines \u00b7 # Forecast service                                                              \u2588\n   3  3   \u2502 Reliable forecasts for every city.                                                                  \u2588\n   4  4   \u2502                                                                                                     \u2588\n   5  5   \u2502 Requests time out after three seconds.                                                              \u2588\n \u258c    6 + \u2502                                                                                                     \u2588\n \u258c    7 + \u2502 Cache forecasts for two minutes.                                                                    \u2588\n \u25be config.json                                                                                      +1 \u22121 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 {                                                                                                   \u2588\n   2  2   \u2502   \"requestTimeoutMs\": 3000,                                                                         \u2588\n \u258c 3    - \u2502   \"cacheTtlSeconds\": 60                                                                             \u2588\n \u258c    3 + \u2502   \"cacheTtlSeconds\": 120                                                                            \u2588\n   4  4   \u2502 }                                                                                                   \u2588\n \u25be src/cache.js                                                                                     +2 \u22122 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 export const cacheWindow1 = 1;                                                                      \u2588\n   2  2   \u2502 export const cacheWindow2 = 2;                                                                      \u2588\n   3  3   \u2502 export const cacheWindow3 = 3;                                                                      \u2588\n \u258c 4    - \u2502 export const cacheWindow4 = 4;                                                                      \u2588\n \u258c    4 + \u2502 export const cacheTtlSeconds = 120; // Keep forecasts fresh.                                        \u2588\n   5  5   \u2502 export const cacheWindow5 = 5;                                                                      \u2588\n   6  6   \u2502 export const cacheWindow6 = 6;                                                                      \u2594\n   7  7   \u2502 export const cacheWindow7 = 7;\n      \u22ef   \u2502 19 unchanged lines\n  27 27   \u2502 export const cacheWindow27 = 27;\n  28 28   \u2502 export const cacheWindow28 = 28;\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#302027"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#302027"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#241a22"
+      },
+      {
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4e2e35"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#224031"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  },
+  {
+    "checkpoint": "inspect-log-options-configured",
+    "viewport_text": "   jk  log                                                                                                  repo\n\u258c  @  kyttwwns alex@example.invalid 2026-01-01 12:00:00 candidate 3cf403fd\n\u258c  \u2502  Experiment with forecast caching\n   \u25cb  qwlmrwol alex@example.invalid 2026-01-01 12:00:00 f7de31ef\n   \u2502  Configure request timeouts\n   \u25cb  wuromlvw alex@example.invalid 2026-01-01 12:00:00 3fd60bbe\n   \u2502  Add the forecast endpoint\n   \u25cb  oqzxqqqt alex@example.invalid 2026-01-01 12:00:00 main 2ef060b8\n   \u2502  Document the forecast service\n   \u25c6  zzzzzzzz root() 00000000\n\n   show kyttwwns  Experiment with forecast caching                                            J/K scroll  p hide\n\n \u25be README.md                                                                                        +2 \u22120 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n      \u22ef   \u2502 2 unchanged lines \u00b7 # Forecast service                                                              \u2588\n   3  3   \u2502 Reliable forecasts for every city.                                                                  \u2588\n   4  4   \u2502                                                                                                     \u2588\n   5  5   \u2502 Requests time out after three seconds.                                                              \u2588\n \u258c    6 + \u2502                                                                                                     \u2588\n \u258c    7 + \u2502 Cache forecasts for two minutes.                                                                    \u2588\n \u25be config.json                                                                                      +1 \u22121 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 {                                                                                                   \u2588\n   2  2   \u2502   \"requestTimeoutMs\": 3000,                                                                         \u2588\n \u258c 3    - \u2502   \"cacheTtlSeconds\": 60                                                                             \u2588\n \u258c    3 + \u2502   \"cacheTtlSeconds\": 120                                                                            \u2588\n   4  4   \u2502 }                                                                                                   \u2588\n \u25be src/cache.js                                                                                     +2 \u22122 \u25a0\u25a0\u25a0\u25a0\u25a0 \u2588\n   1  1   \u2502 export const cacheWindow1 = 1;                                                                      \u2594\n   2  2   \u2502 export const cacheWindow2 = 2;\n   3  3   \u2502 export const cacheWindow3 = 3;\n \u258c 4    - \u2502 export const cacheWindow4 = 4;\n \u258c    4 + \u2502 export const cacheTtlSeconds = 120; // Keep forecasts fresh.\n   5  5   \u2502 export const cacheWindow5 = 5;\n   6  6   \u2502 export const cacheWindow6 = 6;\n\n   ? help  enter read  d files  space mark  a act  g go  v view  / find  : jj  q quit\n",
+    "styles": [
+      {
+        "fg": "#0f141f",
+        "bg": "#76a8f2",
+        "bold": true
+      },
+      {
+        "bg": "#162033"
+      },
+      {
+        "bg": "#162033",
+        "bold": true
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#162033"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556"
+      },
+      {
+        "fg": "#65b370",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#838893",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#b5a55d",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#52c4c0",
+        "bg": "#223556",
+        "bold": true
+      },
+      {
+        "fg": "#487fd4",
+        "bold": true
+      },
+      {
+        "fg": "#3a4152"
+      },
+      {
+        "fg": "#ad9b49"
+      },
+      {
+        "fg": "#269d9a"
+      },
+      {
+        "fg": "#af5bd1",
+        "bold": true
+      },
+      {
+        "fg": "#af5bd1"
+      },
+      {
+        "fg": "#52c4c0",
+        "bold": true
+      },
+      {
+        "fg": "#52aa60"
+      },
+      {
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#8f96a4",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#6c99de",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#707582",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#959faf",
+        "bg": "#1c2b44"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#1c2b44",
+        "bold": true
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#1c2b44"
+      },
+      {
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#131d31"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#131d31"
+      },
+      {
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#636a77",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#172926"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#172926"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#132020"
+      },
+      {
+        "bg": "#132020"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#090c15"
+      },
+      {
+        "bg": "#302027"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#302027"
+      },
+      {
+        "fg": "#253d66",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e48383",
+        "bg": "#241a22"
+      },
+      {
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#e8908f",
+        "bg": "#4e2e35"
+      },
+      {
+        "fg": "#4a515d",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#c7b461",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#75cf84",
+        "bg": "#224031"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#090c15"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#241a22"
+      },
+      {
+        "fg": "#d58bf0",
+        "bg": "#132020"
+      },
+      {
+        "fg": "#76a8f2",
+        "bg": "#162033",
+        "bold": true
+      }
+    ],
+    "size": [
+      113,
+      36
+    ]
+  }
+]

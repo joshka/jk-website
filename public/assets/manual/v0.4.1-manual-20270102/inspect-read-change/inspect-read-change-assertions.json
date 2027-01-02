@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-read-change",
+  "stage": "inspect-read-change",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/forecast-demo.R6u4R2",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "b01c3245ce28e70dfa54f84f45eb70b2f1cb896a",
+      "expected": "b01c3245ce28e70dfa54f84f45eb70b2f1cb896a"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n5ba6e632a1975b83c3847ddc79a04da54f0cc27f\n5d448c7eb6350afea3afa80edd14d0d63630307b\n9be8d1066a0dc87aae5fe5a0338f56f7576b9ccd\nb01c3245ce28e70dfa54f84f45eb70b2f1cb896a",
+      "expected": "0000000000000000000000000000000000000000\n5ba6e632a1975b83c3847ddc79a04da54f0cc27f\n5d448c7eb6350afea3afa80edd14d0d63630307b\n9be8d1066a0dc87aae5fe5a0338f56f7576b9ccd\nb01c3245ce28e70dfa54f84f45eb70b2f1cb896a"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scenario": "inspect-diff-navigate",
+  "stage": "inspection",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/inspection.MeKZWT/repo",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "6ff718ffe60edac00286bef247f2aeb9fceb4112",
+      "expected": "6ff718ffe60edac00286bef247f2aeb9fceb4112"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n0c6c8c1c50252b01d88114c2545599b8ea0ab99a\n3094801d0f01dabe61c8ab6257b80695f741e336\n6ff718ffe60edac00286bef247f2aeb9fceb4112\nc97d1f8eb8d2b6b2ba0f830bdac73a0cee5d1a13",
+      "expected": "0000000000000000000000000000000000000000\n0c6c8c1c50252b01d88114c2545599b8ea0ab99a\n3094801d0f01dabe61c8ab6257b80695f741e336\n6ff718ffe60edac00286bef247f2aeb9fceb4112\nc97d1f8eb8d2b6b2ba0f830bdac73a0cee5d1a13"
+    }
+  ]
+}

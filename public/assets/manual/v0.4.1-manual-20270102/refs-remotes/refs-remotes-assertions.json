@@ -1,0 +1,26 @@
+{
+  "scenario": "refs-remotes",
+  "stage": "refs-remotes",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/dogfood-artifacts/fixtures/refs.mDoeo7/client",
+  "assertions": [
+    {
+      "name": "fetch imports incoming remote bookmark",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "push dry-run leaves remote graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n9f5373e66bfbef3f0a8384b5715334e1423582b0",
+      "expected": "0000000000000000000000000000000000000000\n9f5373e66bfbef3f0a8384b5715334e1423582b0"
+    },
+    {
+      "name": "push dry-run does not create remote demo",
+      "passed": true,
+      "actual": "",
+      "expected": ""
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "size": [
+    113,
+    39
+  ],
+  "total_rows": 39,
+  "scrollback_rows": 0,
+  "cursor": {
+    "x": 30,
+    "y": 19,
+    "visible": false
+  },
+  "default_style": {
+    "fg": "#b4bcca",
+    "bg": "#0f141f"
+  },
+  "styles": [
+    {
+      "fg": "#0f141f",
+      "bg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "bg": "#162033"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#162033"
+    },
+    {
+      "fg": "#52c4c0",
+      "bold": true
+    },
+    {
+      "fg": "#d58bf0",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152",
+      "bold": true
+    },
+    {
+      "bold": true
+    },
+    {
+      "fg": "#ad9b49",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bold": true
+    },
+    {
+      "fg": "#0f141f",
+      "bg": "#d58bf0"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "bg": "#223556"
+    },
+    {
+      "fg": "#7ea6e3",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#838893",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#b5a55d",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#5fb1ad",
+      "bg": "#223556"
+    },
+    {
+      "fg": "#c88ee1",
+      "bg": "#223556",
+      "bold": true
+    },
+    {
+      "fg": "#487fd4",
+      "bold": true
+    },
+    {
+      "fg": "#3a4152"
+    },
+    {
+      "fg": "#ad9b49"
+    },
+    {
+      "fg": "#269d9a"
+    },
+    {
+      "fg": "#af5bd1",
+      "bold": true
+    },
+    {
+      "fg": "#52aa60"
+    },
+    {
+      "bg": "#24395d"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#24395d",
+      "bold": true
+    },
+    {
+      "bg": "#172135"
+    },
+    {
+      "fg": "#8f96a4",
+      "bg": "#172135"
+    },
+    {
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "bg": "#284069"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#284069",
+      "bold": true
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#172135",
+      "bold": true
+    },
+    {
+      "fg": "#ff8782",
+      "bg": "#172135"
+    },
+    {
+      "fg": "#76a8f2",
+      "bg": "#162033",
+      "bold": true
+    }
+  ],
+  "viewport_text": "   jk                                                                                                     rebase\n   @  sumllnlz demo@example.invalid 2026-01-01 12:00:00 00748e0f   moves\n   │  Rebase source\n▌  │ ○  vpollqzt demo@example.invalid 2026-01-01 12:00:00 4b2c2976   onto this\n▌  ├─╯  Rebase destination\n   ◆  rlwvqnuw demo@example.invalid 2026-01-01 12:00:00 6860f538\n   │  Rebase base\n   ◆  zzzzzzzz root() 00000000\n\n   Rebase\n\n   Move    sumllnlz  Rebase source\n   onto    vpollqzt  Rebase destination\n\n   What     r this change    b its branch    s with descendants\n   Where    o onto    A after    B before\n\n   $       jj rebase -r sumllnlz -o vpollqzt\n   Result  Commit 00748e0f2517 is immutable\n   /       Rebase destination\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   j/k destination   space add another   / find   f flags   enter rebase   esc cancel\n",
+  "scrollback_text": "",
+  "viewport": [
+    [
+      [
+        "   jk ",
+        0
+      ],
+      [
+        "                                                                                                    ",
+        1
+      ],
+      [
+        "rebase",
+        2
+      ]
+    ],
+    [
+      "   ",
+      [
+        "@",
+        3
+      ],
+      "  ",
+      [
+        "s",
+        4
+      ],
+      [
+        "umllnlz",
+        5
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "demo@example.invalid",
+        7
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "2026-01-01 12:00:00",
+        3
+      ],
+      [
+        " ",
+        6
+      ],
+      [
+        "007",
+        8
+      ],
+      [
+        "48e0f",
+        5
+      ],
+      "  ",
+      [
+        " moves",
+        9
+      ]
+    ],
+    [
+      "   │  ",
+      [
+        "Rebase source",
+        6
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  │ ○  ",
+        11
+      ],
+      [
+        "v",
+        12
+      ],
+      [
+        "pollqzt",
+        13
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "demo@example.invalid",
+        14
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "2026-01-01 12:00:00",
+        15
+      ],
+      [
+        " ",
+        11
+      ],
+      [
+        "4",
+        16
+      ],
+      [
+        "b2c2976",
+        13
+      ],
+      [
+        "  ",
+        11
+      ],
+      [
+        " onto this",
+        0
+      ]
+    ],
+    [
+      [
+        "▌",
+        10
+      ],
+      [
+        "  ├─╯  Rebase destination",
+        11
+      ]
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        3
+      ],
+      "  ",
+      [
+        "r",
+        17
+      ],
+      [
+        "lwvqnuw",
+        18
+      ],
+      " ",
+      [
+        "demo@example.invalid",
+        19
+      ],
+      " ",
+      [
+        "2026-01-01 12:00:00",
+        20
+      ],
+      " ",
+      [
+        "6",
+        21
+      ],
+      [
+        "860f538",
+        18
+      ]
+    ],
+    [
+      "   │  Rebase base"
+    ],
+    [
+      "   ",
+      [
+        "◆",
+        3
+      ],
+      "  ",
+      [
+        "z",
+        17
+      ],
+      [
+        "zzzzzzz",
+        18
+      ],
+      " ",
+      [
+        "root()",
+        22
+      ],
+      " ",
+      [
+        "000",
+        21
+      ],
+      [
+        "00000",
+        18
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        23
+      ],
+      [
+        "Rebase",
+        24
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "Move    ",
+        26
+      ],
+      [
+        "sumllnlz  ",
+        25
+      ],
+      [
+        "Rebase source",
+        27
+      ]
+    ],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "onto    ",
+        26
+      ],
+      [
+        "vpollqzt  ",
+        25
+      ],
+      [
+        "Rebase destination",
+        27
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "What    ",
+        26
+      ],
+      [
+        " ",
+        28
+      ],
+      [
+        "r",
+        29
+      ],
+      [
+        " this change ",
+        28
+      ],
+      [
+        "  ",
+        25
+      ],
+      [
+        " ",
+        26
+      ],
+      [
+        "b",
+        30
+      ],
+      [
+        " its branch ",
+        26
+      ],
+      [
+        "  ",
+        25
+      ],
+      [
+        " ",
+        26
+      ],
+      [
+        "s",
+        30
+      ],
+      [
+        " with descendants",
+        26
+      ]
+    ],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "Where   ",
+        26
+      ],
+      [
+        " ",
+        28
+      ],
+      [
+        "o",
+        29
+      ],
+      [
+        " onto ",
+        28
+      ],
+      [
+        "  ",
+        25
+      ],
+      [
+        " ",
+        26
+      ],
+      [
+        "A",
+        30
+      ],
+      [
+        " after ",
+        26
+      ],
+      [
+        "  ",
+        25
+      ],
+      [
+        " ",
+        26
+      ],
+      [
+        "B",
+        30
+      ],
+      [
+        " before",
+        26
+      ]
+    ],
+    [],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "$       ",
+        26
+      ],
+      [
+        "jj rebase -r sumllnlz -o vpollqzt",
+        25
+      ]
+    ],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "Result  ",
+        26
+      ],
+      [
+        "Commit 00748e0f2517 is immutable",
+        31
+      ]
+    ],
+    [
+      [
+        "   ",
+        25
+      ],
+      [
+        "/       ",
+        30
+      ],
+      [
+        "Rebase destination",
+        25
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "   ",
+        1
+      ],
+      [
+        "j/k",
+        32
+      ],
+      [
+        " destination   ",
+        1
+      ],
+      [
+        "space",
+        32
+      ],
+      [
+        " add another   ",
+        1
+      ],
+      [
+        "/",
+        32
+      ],
+      [
+        " find   ",
+        1
+      ],
+      [
+        "f",
+        32
+      ],
+      [
+        " flags   ",
+        1
+      ],
+      [
+        "enter",
+        32
+      ],
+      [
+        " rebase   ",
+        1
+      ],
+      [
+        "esc",
+        32
+      ],
+      [
+        " cancel",
+        1
+      ]
+    ]
+  ],
+  "scrollback": []
+}

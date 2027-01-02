@@ -1,0 +1,8 @@
+{
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/rebase.zIRFDE/workflows.YknVTa/rebase",
+  "kind": "rebase",
+  "initial_commit": "eede7bdeaf730d0f579d309a4e788f472f7b1ef0",
+  "initial_operation": "0c6719e0efb063b1a2e3c439d3cea609fed1f1a3b284d301492c93b4d48d5761fb0b1d41e758249b11093e9bfe5cb1ff142eef024134abb3c1707c64ebc05d37",
+  "binary": "/home/runner/work/jk/jk/target/manual-build/jk",
+  "isolated_jj_config": "/dev/null"
+}

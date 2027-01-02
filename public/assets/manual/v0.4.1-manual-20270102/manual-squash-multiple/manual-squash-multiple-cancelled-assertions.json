@@ -1,0 +1,20 @@
+{
+  "scenario": "manual-squash-multiple",
+  "stage": "manual-squash-multiple-cancelled",
+  "status": "passed",
+  "repository": "/home/runner/work/jk/jk/target/manual-fixtures/squash-multiple.RB2IbZ/workflows.X8J4gH/squash",
+  "assertions": [
+    {
+      "name": "working-copy commit unchanged",
+      "passed": true,
+      "actual": "ae423f7caf5ea71fd5018f512495b99e5f34e66a",
+      "expected": "ae423f7caf5ea71fd5018f512495b99e5f34e66a"
+    },
+    {
+      "name": "visible repository graph unchanged",
+      "passed": true,
+      "actual": "0000000000000000000000000000000000000000\n5fe506985d178a0d5279314142f82b24dc5e9326\nae423f7caf5ea71fd5018f512495b99e5f34e66a\nd93d7c6ac8b58131e1bca3a6c90b2f736c548c15",
+      "expected": "0000000000000000000000000000000000000000\n5fe506985d178a0d5279314142f82b24dc5e9326\nae423f7caf5ea71fd5018f512495b99e5f34e66a\nd93d7c6ac8b58131e1bca3a6c90b2f736c548c15"
+    }
+  ]
+}
